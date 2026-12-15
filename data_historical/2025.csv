@@ -71994,23 +71994,23 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-14,Yotala,32.0,10.0,,,
 2025-12-14,Zudañez,33.0,12.0,,,
 2025-12-14,Ñoquejza,19.8,4.2,,,
-2025-12-15, Paniagua_M (GPRS),23.45,22.32,95.63,58.23,
+2025-12-15, Paniagua_M (GPRS),23.45,22.32,95.63,58.23,2.7
 2025-12-15,4 Esquinas (GPRS),6.13,4.27,66.87,36.71,
 2025-12-15,Abapo_H (SAT),,,,,6.2
 2025-12-15,Acasio,31.0,11.0,,,
 2025-12-15,Achiri,23.5,-1.5,,,
 2025-12-15,Achumani,28.5,9.0,,,
-2025-12-15,Aguadas (GPRS),5.7,3.62,73.16,36.32,
+2025-12-15,Aguadas (GPRS),5.7,3.62,73.16,36.32,13.0
 2025-12-15,Aguaraycito,38.0,25.0,,,
-2025-12-15,Aiquile (GPRS),16.6,13.73,67.51,36.44,
+2025-12-15,Aiquile (GPRS),16.6,13.73,67.51,36.44,0.5
 2025-12-15,Alcantarí_Aeropuerto,26.8,11.6,,,
 2025-12-15,Alto Peñas (GPRS),8.92,5.72,29.78,20.27,
 2025-12-15,Andamarca,25.5,2.0,,,
-2025-12-15,Anzaldo_M (GPRS),13.29,11.28,57.87,31.4,
+2025-12-15,Anzaldo_M (GPRS),13.29,11.28,57.87,31.4,19.6
 2025-12-15,Apolo_M (GPRS),19.46,18.07,82.41,61.21,
-2025-12-15,Arani,34.0,,,,
+2025-12-15,Arani,34.0,20.0,,,
 2025-12-15,Ayoma,29.0,2.1,,,
-2025-12-15,Azurduy,,,,,1.0
+2025-12-15,Azurduy,22.0,9.0,,,1.0
 2025-12-15,Cabaña Forestal Oruro,23.9,0.9,,,
 2025-12-15,Caiza D,29.9,4.0,,,
 2025-12-15,Camargo_M (GPRS),21.25,15.49,43.64,6.69,
@@ -72020,12 +72020,12 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,Capinota,30.0,14.2,,,
 2025-12-15,Carabuco,,4.5,,,
 2025-12-15,Caranavi,29.0,21.5,,,14.0
-2025-12-15,Carura_M - Guanay (GPRS),24.69,23.52,92.57,58.59,
+2025-12-15,Carura_M - Guanay (GPRS),24.69,23.52,92.57,58.59,0.1
 2025-12-15,Cayarani,,,,,1.4
 2025-12-15,Cañas,31.0,18.0,,,
 2025-12-15,Chacala Iniaf (GPRS),4.1,0.5,11.1,7.0,
 2025-12-15,Chaqui,24.0,5.7,,,
-2025-12-15,Chillca,,4.2,,,
+2025-12-15,Chillca,19.0,4.2,,,
 2025-12-15,Chinoli,24.2,8.0,,,
 2025-12-15,Chipaya - GPRS,23.1,0.7,,,
 2025-12-15,Chirapaca,18.0,2.0,,,
@@ -72046,8 +72046,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,Cotagaita Mosoj Llajta,35.0,7.0,,,
 2025-12-15,Covendo_M (GPRS),24.83,24.32,94.28,74.03,
 2025-12-15,Cruzpata (Escoma),,,,,1.1
-2025-12-15,Cuatro Cañadas - CEA-2 (GPRS),27.22,26.49,81.3,70.22,
-2025-12-15,Cuatro Cañadas - Colonia Chihuahua (GPRS),27.73,26.29,79.75,70.89,
+2025-12-15,Cuatro Cañadas - CEA-2 (GPRS),27.22,26.49,81.3,70.22,32.8
+2025-12-15,Cuatro Cañadas - Colonia Chihuahua (GPRS),27.73,26.29,79.75,70.89,21.8
 2025-12-15,Culpina,26.0,5.9,,,
 2025-12-15,Culta Challapata,23.5,1.0,,,
 2025-12-15,Culta San Pedro de Totora,17.0,-1.0,,,
@@ -72055,13 +72055,13 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,El Belen,22.0,0.0,,,
 2025-12-15,El Puente_H (GPRS),,,,,1.0
 2025-12-15,El Villar,28.5,15.0,,,
-2025-12-15,Guajara-Mirim - Guayaramerín,,,,,6.2
+2025-12-15,Guajara-Mirim - Guayaramerín,32.6,24.4,,,6.2
 2025-12-15,Guanay_H (GPRS),,,,,2.7
 2025-12-15,Guayaramerin_M (GPRS),24.65,24.34,94.99,87.59,
 2025-12-15,Hichucota,18.0,2.0,,,
 2025-12-15,Huancane Corapata_M (GPRS),8.5,5.28,24.11,16.38,
 2025-12-15,Huarisuyo (GPRS),5.0,0.93,35.44,21.27,
-2025-12-15,Huayllamarca,,5.0,,,
+2025-12-15,Huayllamarca,18.6,5.0,,,
 2025-12-15,Huayrocondo,21.9,-1.6,,,
 2025-12-15,Incapampa - Coroico_M (GPRS),18.13,17.59,99.84,65.51,0.1
 2025-12-15,Isla Del Sol,18.0,7.0,,,
@@ -72075,22 +72075,23 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,La Barranca  (Chuquisaca),22.0,4.0,,,
 2025-12-15,La Merced,30.0,14.0,,,
 2025-12-15,La Torre,34.0,16.0,,,
+2025-12-15,La Violeta,31.0,16.0,,,
 2025-12-15,Laguna Colorada (GPRS),3.66,0.38,9.54,4.56,
 2025-12-15,Laykacota,26.4,8.0,,,
 2025-12-15,Llallagua,22.0,6.1,,,
-2025-12-15,MONTERO GUABIRA CIMAR,,,,,1.5
+2025-12-15,MONTERO GUABIRA CIMAR,32.5,23.0,,,1.5
 2025-12-15,Mataral,,,,,30.5
 2025-12-15,Mecapaca_M (GPRS),16.02,13.15,33.43,20.9,
-2025-12-15,Minero (Unagro),,,,,56.0
-2025-12-15,Mizque - SDC (GPRS),19.03,15.39,67.43,38.94,
+2025-12-15,Minero (Unagro),32.3,26.0,,,56.0
+2025-12-15,Mizque - SDC (GPRS),19.03,15.39,67.43,38.94,26.3
 2025-12-15,Mojo,26.0,6.3,,,
 2025-12-15,Narvaez,,,,,24.0
 2025-12-15,Okinawa I,31.0,21.0,,,
-2025-12-15,Omereque - SDC (GPRS),26.02,21.59,85.3,79.3,
+2025-12-15,Omereque - SDC (GPRS),26.02,21.59,85.3,79.3,13.4
 2025-12-15,Opoqueri,20.0,3.0,,,
 2025-12-15,Oronkota PTI,35.5,22.4,,,
-2025-12-15,Padilla,,,,,2.7
-2025-12-15,Pairumani,,,,,20.4
+2025-12-15,Padilla,27.0,12.0,,,2.7
+2025-12-15,Pairumani,26.0,12.0,,,20.4
 2025-12-15,Palca_LP,29.0,6.0,,,
 2025-12-15,Palos Blancos,,,,,4.2
 2025-12-15,Palos Blancos_M (GPRS),24.69,24.22,99.95,65.99,
@@ -72098,17 +72099,17 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,Patacamaya Iniaf (GPRS),7.5,2.8,18.4,9.7,
 2025-12-15,Peña Amarilla_H (SAT),,,,,0.2
 2025-12-15,Pico de loro_H- SDC (GPRS),,,,,1.4
-2025-12-15,Pocona - SDC (GPRS),18.41,14.21,63.94,53.13,
-2025-12-15,Pojo - SDC (GPRS),18.52,16.43,72.3,60.06,
+2025-12-15,Pocona - SDC (GPRS),18.41,14.21,63.94,53.13,24.4
+2025-12-15,Pojo - SDC (GPRS),18.52,16.43,72.3,60.06,28.0
 2025-12-15,Porco,22.0,6.0,,,
 2025-12-15,Porvenir - PSM,,,,,5.0
 2025-12-15,Porvenir_H (SAT),,,,,0.2
 2025-12-15,Potolo,,,,,4.0
 2025-12-15,Potosi Los Pinos,27.0,3.5,,,
-2025-12-15,Presa Misicuni (GPRS),8.53,6.01,89.7,33.03,
+2025-12-15,Presa Misicuni (GPRS),8.53,6.01,89.7,33.03,4.2
 2025-12-15,Puente Abra_H- SDC (GPRS),,,,,14.1
 2025-12-15,Puna,20.0,6.5,,,
-2025-12-15,Putucuni Calientes (GPRS),5.94,4.57,53.97,35.22,
+2025-12-15,Putucuni Calientes (GPRS),5.94,4.57,53.97,35.22,0.1
 2025-12-15,Quetenas (GPRS),4.43,-1.08,13.22,6.59,
 2025-12-15,Ravelo,25.0,5.0,,,
 2025-12-15,Ravelo_M (GPRS),,,247.7,247.6,
@@ -72119,7 +72120,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,Sacacani_M (GPRS),9.46,-0.06,18.87,11.69,
 2025-12-15,Salinas Iniaf (GPRS),9.9,4.4,13.1,10.5,
 2025-12-15,Salo_M (GPRS),15.09,1.5,12.35,2.02,
-2025-12-15,Samasa,,,,,3.2
+2025-12-15,Samasa,27.0,6.2,,,3.2
 2025-12-15,San Andres,32.0,18.0,,,
 2025-12-15,San Andres de Machaca_M (GPRS),,,18.56,8.81,
 2025-12-15,San Antonio,,,,,1.0
@@ -72127,45 +72128,46 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,San Benito,31.0,10.0,,,
 2025-12-15,San Calixto,22.6,7.8,,,
 2025-12-15,San Jacinto Sud,31.0,19.0,,,
-2025-12-15,San Jacinto_M (GPRS),19.8,17.72,73.15,48.68,
+2025-12-15,San Jacinto_M (GPRS),19.8,17.72,73.15,48.68,0.7
 2025-12-15,San Juan de Yapacaní,,,,,2.8
 2025-12-15,San Julian - Comunidad Los Angeles (GPRS),27.22,26.09,80.6,66.45,0.1
-2025-12-15,San Julian - Nucleo 32 (GPRS),28.04,26.53,83.5,73.42,
+2025-12-15,San Julian - Nucleo 32 (GPRS),28.04,26.53,83.5,73.42,40.8
 2025-12-15,San Lucas,29.0,12.0,,,
 2025-12-15,San Martin,22.0,2.0,,,
 2025-12-15,San Pablo de Lipez,16.2,-5.0,,,
 2025-12-15,San Pablo de Lipez (GPRS),3.04,-0.64,9.63,7.58,
-2025-12-15,San Pedro - Río Victoria (GPRS),27.17,26.42,84.1,77.55,
+2025-12-15,San Pedro - Río Victoria (GPRS),27.17,26.42,84.1,77.55,38.6
 2025-12-15,San Pedro - San Antonio (GPRS),26.94,26.08,88.1,82.0,
 2025-12-15,San Pedro de Buena Vista,29.8,12.0,,,
-2025-12-15,San Pedro de Buena Vista (GPRS),18.71,15.84,66.6,35.59,
+2025-12-15,San Pedro de Buena Vista (GPRS),18.71,15.84,66.6,35.59,7.4
 2025-12-15,San Pedro de Macha,28.0,7.0,,,
 2025-12-15,San Pedro de Tiquina_M (GPRS),10.38,8.62,37.58,24.93,
 2025-12-15,Santiago de Huata,20.0,2.0,,,
 2025-12-15,Sara Ana,38.0,25.0,,,
-2025-12-15,Sauce Pilapata - SDC (GPRS),15.82,12.73,,,
+2025-12-15,Sarco,32.8,15.5,,,
+2025-12-15,Sauce Pilapata - SDC (GPRS),15.82,12.73,96.2,54.94,29.6
 2025-12-15,Saykan Perulas,,,,,28.6
 2025-12-15,Sella Quebrada,28.5,14.5,,,
 2025-12-15,Serranía Acheral,,,,,8.1
 2025-12-15,Sorata,29.0,12.0,,,
 2025-12-15,Sucre SENAMHI,29.5,16.0,,,
-2025-12-15,Sultaca_M (GPRS),11.36,9.33,59.04,12.8,
-2025-12-15,Sunjani (GPRS),3.83,2.94,73.09,38.08,
+2025-12-15,Sultaca_M (GPRS),11.36,9.33,59.04,12.8,0.1
+2025-12-15,Sunjani (GPRS),3.83,2.94,73.09,38.08,4.9
 2025-12-15,Talula_Tako Tako,27.0,12.5,,,
-2025-12-15,Tarabuco,,,,,6.3
+2025-12-15,Tarabuco,17.9,9.2,,,6.3
 2025-12-15,Tarapaya,31.4,4.2,,,
-2025-12-15,Tarata,,,,,19.3
-2025-12-15,Templo (GPRS),6.84,5.18,62.39,33.06,
+2025-12-15,Tarata,31.2,12.2,,,19.3
+2025-12-15,Templo (GPRS),6.84,5.18,62.39,33.06,11.1
 2025-12-15,Temporal - SDC (GPRS),16.4,15.04,33.19,0.03,
 2025-12-15,Tinguipaya,28.1,6.2,,,
 2025-12-15,Tiraque,27.0,10.0,,,
-2025-12-15,Tiraque_M (GPRS),11.77,10.77,56.43,40.56,
+2025-12-15,Tiraque_M (GPRS),11.77,10.77,56.43,40.56,19.9
 2025-12-15,Todos Santos_Or,18.0,1.5,,,
 2025-12-15,Toledo (GPRS),5.25,1.66,16.95,11.63,
 2025-12-15,Toma Ravelo_M (GPRS),,,92.5,39.34,
 2025-12-15,Tomave,26.0,5.0,,,
-2025-12-15,Toralapa Iniaf (GPRS),12.2,7.4,57.7,42.1,
-2025-12-15,Totora Qhocha_M,10.72,7.05,61.41,43.89,
+2025-12-15,Toralapa Iniaf (GPRS),12.2,7.4,57.7,42.1,25.2
+2025-12-15,Totora Qhocha_M,10.72,7.05,61.41,43.89,24.2
 2025-12-15,Totora i_M (GPRS),14.13,8.81,29.46,3.84,
 2025-12-15,Trancas,26.0,22.0,,,
 2025-12-15,Tucumillas,27.0,12.0,,,
@@ -72173,18 +72175,18 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-15,Turumayo,33.0,17.0,,,
 2025-12-15,Uyuni,21.0,2.5,,,
 2025-12-15,Viacha_M (GPRS),8.98,4.52,28.88,14.77,
-2025-12-15,Vila Vila - SDC (GPRS),18.35,14.36,63.13,40.56,
+2025-12-15,Vila Vila - SDC (GPRS),18.35,14.36,63.13,40.56,23.3
 2025-12-15,Villa Puni,19.0,4.5,,,
-2025-12-15,Villa Rivero_M (GPRS),18.38,13.16,59.53,22.45,
-2025-12-15,Villa Serrano,,,,,8.0
+2025-12-15,Villa Rivero_M (GPRS),18.38,13.16,59.53,22.45,9.0
+2025-12-15,Villa Serrano,31.0,14.0,,,8.0
 2025-12-15,Villa Tunari_H (GPRS),,,,,140.9
 2025-12-15,Villazon,25.1,5.3,,,
 2025-12-15,Viscachas Chirage (GPRS),6.26,4.65,73.05,34.69,0.7
 2025-12-15,Vitichi,31.2,9.2,,,
-2025-12-15,Vivero Chimboco - SDC (GPRS),20.56,14.43,41.91,27.2,
-2025-12-15,Vivero Viloma - SDC (GPRS),21.15,16.48,16.18,0.13,
+2025-12-15,Vivero Chimboco - SDC (GPRS),20.56,14.43,41.91,27.2,13.6
+2025-12-15,Vivero Viloma - SDC (GPRS),21.15,16.48,16.18,0.13,11.9
 2025-12-15,Yesera Norte,23.0,12.0,,,
-2025-12-15,Yesera Sur,27.0,,,,
+2025-12-15,Yesera Sur,27.0,10.0,,,
 2025-12-15,Yocalla,26.4,12.0,,,
 2025-12-15,Yotala,28.0,13.0,,,
 2025-12-15,Zudañez,32.0,13.0,,,
@@ -72198,16 +72200,16 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-16,Aguadas (GPRS),7.2,6.41,89.9,86.4,0.1
 2025-12-16,Aguaraycito,28.0,21.0,,,
 2025-12-16,Aiquile (GPRS),18.73,13.97,95.6,94.7,
-2025-12-16,Alcantarí_Aeropuerto,,,,,3.8
+2025-12-16,Alcantarí_Aeropuerto,11.8,9.7,,,3.8
 2025-12-16,Alto Peñas (GPRS),7.6,5.8,81.9,52.92,
 2025-12-16,Andamarca,26.1,3.0,,,
 2025-12-16,Anzaldo,,,,,3.1
 2025-12-16,Anzaldo_M (GPRS),16.01,10.99,99.99,89.5,0.2
-2025-12-16,Apolo_M (GPRS),18.72,17.72,88.19,58.6,
-2025-12-16,Arani,16.0,,,,18.2
-2025-12-16,Ayoma,,,,,2.5
+2025-12-16,Apolo_M (GPRS),18.72,17.72,88.19,58.6,24.1
+2025-12-16,Arani,16.0,11.0,,,18.2
+2025-12-16,Ayoma,19.0,6.0,,,2.5
 2025-12-16,Azurduy,23.0,9.5,,,
-2025-12-16,Cabaña Forestal Oruro,,4.9,,,
+2025-12-16,Cabaña Forestal Oruro,19.5,4.9,,,
 2025-12-16,Cabezas SC,,,,,11.0
 2025-12-16,Cachimayu,,,,,4.6
 2025-12-16,Caiza D,30.0,5.0,,,
@@ -72219,7 +72221,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-16,Carabuco,,7.7,,,
 2025-12-16,Caranavi,30.5,21.0,,,7.5
 2025-12-16,Caranavi_H (GPRS),,,,,5.7
-2025-12-16,Carura_M - Guanay (GPRS),25.43,23.15,98.61,78.05,
+2025-12-16,Carura_M - Guanay (GPRS),25.43,23.15,98.61,78.05,0.2
 2025-12-16,Cayarani,,,,,28.4
 2025-12-16,Cañas,33.0,12.0,,,
 2025-12-16,Chacala Iniaf (GPRS),3.3,0.9,11.8,8.3,
@@ -72231,7 +72233,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-16,Chirapaca,19.0,3.0,,,
 2025-12-16,Chojñapata,,,,,5.6
 2025-12-16,Chua Cocani_M (GPRS),10.19,6.33,85.1,56.49,4.5
-2025-12-16,Chuqui Chuqui,,,,,19.3
+2025-12-16,Chuqui Chuqui,21.0,18.0,,,19.3
 2025-12-16,Chuquiago,24.0,14.2,,,
 2025-12-16,Circuata,,,,,8.5
 2025-12-16,Ckochas,27.1,9.1,,,
@@ -72263,32 +72265,32 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-16,Entre Rios (TJA),,,,,55.0
 2025-12-16,Guajara-Mirim - Guayaramerín,32.0,19.4,,,
 2025-12-16,Guanay_H (GPRS),,,,,1.0
-2025-12-16,Guayaramerin_M (GPRS),25.86,25.21,99.66,85.79,
+2025-12-16,Guayaramerin_M (GPRS),25.86,25.21,99.66,85.79,18.4
 2025-12-16,Hichucota,15.0,3.0,,,
 2025-12-16,Huancane Corapata_M (GPRS),8.47,5.14,75.14,45.58,
 2025-12-16,Huarisuyo (GPRS),8.31,5.04,81.5,46.59,
-2025-12-16,Huayllamarca,,,,,1.5
+2025-12-16,Huayllamarca,19.0,1.0,,,1.5
 2025-12-16,Huayrocondo,21.7,-1.8,,,
 2025-12-16,Incachaca EPSAS,,,,,0.1
-2025-12-16,Incapampa - Coroico_M (GPRS),18.53,17.94,99.82,76.9,
+2025-12-16,Incapampa - Coroico_M (GPRS),18.53,17.94,99.82,76.9,0.1
 2025-12-16,Isla Del Sol,15.0,9.0,,,2.8
-2025-12-16,Isla Suriqui_M (GPRS),12.15,9.21,70.38,59.07,
+2025-12-16,Isla Suriqui_M (GPRS),12.15,9.21,70.38,59.07,0.2
 2025-12-16,Itau,,,,,8.0
-2025-12-16,Ixiamas S.(GPRS),25.6,25.1,95.3,87.2,
+2025-12-16,Ixiamas S.(GPRS),25.6,25.1,95.3,87.2,37.0
 2025-12-16,Ixiamas_M (GPRS),24.13,23.47,98.84,93.92,5.0
 2025-12-16,Jesús de Machaca_M (GPRS),3.6,-2.78,43.17,17.8,
 2025-12-16,La Asunta,33.0,,,,
 2025-12-16,La Asunta_H (GPRS),,,,,3.1
 2025-12-16,La Barranca  (Chuquisaca),23.0,2.0,,,
-2025-12-16,La Merced,,,,,2.5
+2025-12-16,La Merced,24.0,13.0,,,2.5
 2025-12-16,La Torre,25.0,14.0,,,
-2025-12-16,La Violeta,,,,,20.5
+2025-12-16,La Violeta,30.0,12.0,,,20.5
 2025-12-16,Laguna Colorada (GPRS),0.18,-8.23,24.63,9.99,
 2025-12-16,Laykacota,23.4,9.3,,,
-2025-12-16,Llallagua,,,,,11.0
-2025-12-16,MONTERO GUABIRA CIMAR,,,,,43.1
-2025-12-16,Mecapaca_M (GPRS),16.2,13.16,95.96,44.75,
-2025-12-16,Minero (Unagro),,,,,6.0
+2025-12-16,Llallagua,12.8,7.1,,,11.0
+2025-12-16,MONTERO GUABIRA CIMAR,21.0,17.0,,,43.1
+2025-12-16,Mecapaca_M (GPRS),16.2,13.16,95.96,44.75,1.2
+2025-12-16,Minero (Unagro),25.4,19.8,,,6.0
 2025-12-16,Misicuni,,,,,10.0
 2025-12-16,Mizque - SDC (GPRS),21.33,14.41,93.9,92.7,2.4
 2025-12-16,Mojo,19.0,8.0,,,
@@ -72298,7 +72300,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-16,Opoqueri,18.0,3.3,,,
 2025-12-16,Oronkota PTI,26.4,15.2,,,
 2025-12-16,Padilla,15.0,9.0,,,
-2025-12-16,Pairumani,,,,,6.0
+2025-12-16,Pairumani,26.0,11.0,,,6.0
 2025-12-16,Pajonal,,,,,55.0
 2025-12-16,Palca_LP,20.0,9.0,,,
 2025-12-16,Palmar Grande,,,,,0.1
@@ -72317,21 +72319,21 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-16,Porvenir - PSM,,,,,2.0
 2025-12-16,Porvenir_H (SAT),,,,,0.6
 2025-12-16,Potolo,,,,,8.0
-2025-12-16,Potosi Los Pinos,,,,,5.0
+2025-12-16,Potosi Los Pinos,16.5,7.0,,,5.0
 2025-12-16,Presa Misicuni (GPRS),9.67,7.79,86.2,77.72,0.3
 2025-12-16,Puente Sucre,,,,,9.0
 2025-12-16,Puna,17.0,5.0,,,
 2025-12-16,Punilla,,,,,15.6
-2025-12-16,Putucuni Calientes (GPRS),6.1,3.96,97.9,97.9,
+2025-12-16,Putucuni Calientes (GPRS),6.1,3.96,97.9,97.9,1.0
 2025-12-16,Quetenas (GPRS),1.54,-2.15,10.35,4.02,
-2025-12-16,Ravelo,,,,,51.2
+2025-12-16,Ravelo,17.0,8.0,,,51.2
 2025-12-16,Ravelo_M (GPRS),,,247.6,247.6,
 2025-12-16,Redencion Pampa,29.0,12.0,,,
 2025-12-16,Rosario del Ingre,,,,,21.0
 2025-12-16,Río Chilenas (GPRS),15.46,-8.91,74.3,8.38,
 2025-12-16,Sacabaya,23.5,2.0,,,
 2025-12-16,Sacaca,23.6,4.6,,,1.2
-2025-12-16,Sacacani_M (GPRS),8.74,3.88,66.05,48.35,
+2025-12-16,Sacacani_M (GPRS),8.74,3.88,66.05,48.35,0.1
 2025-12-16,Sachapera,,,,,3.5
 2025-12-16,Salinas Iniaf (GPRS),7.8,3.4,11.3,5.2,
 2025-12-16,Salo_M (GPRS),12.6,11.05,67.14,46.7,0.5
@@ -72342,73 +72344,73 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-16,San Antonio - Los Ángeles (GPRS),26.5,19.46,92.8,87.4,
 2025-12-16,San Benito,15.0,10.0,,,14.0
 2025-12-16,San Calixto,17.4,9.2,,,
-2025-12-16,San Jacinto Sud,,,,,3.3
+2025-12-16,San Jacinto Sud,26.5,13.0,,,3.3
 2025-12-16,San Jacinto_M (GPRS),12.05,11.02,91.9,59.12,
 2025-12-16,San Josecito,,,,,16.5
 2025-12-16,San Juan de Yapacaní,,,,,94.8
 2025-12-16,San Julian,,,,,25.0
-2025-12-16,San Julian - Comunidad Los Angeles (GPRS),26.55,19.99,99.9,96.4,
+2025-12-16,San Julian - Comunidad Los Angeles (GPRS),26.55,19.99,99.9,96.4,16.1
 2025-12-16,San Julian - Nucleo 32 (GPRS),27.58,20.31,97.4,95.0,9.0
-2025-12-16,San Lucas,,,,,4.0
+2025-12-16,San Lucas,20.0,13.0,,,4.0
 2025-12-16,San Martin,20.1,2.1,,,
 2025-12-16,San Pablo de Lipez,15.0,-4.1,,,
 2025-12-16,San Pablo de Lipez (GPRS),4.25,1.33,37.71,21.89,
 2025-12-16,San Pedro - Río Victoria (GPRS),26.69,20.15,92.1,86.9,8.6
-2025-12-16,San Pedro de Buena Vista,,,,,20.0
-2025-12-16,San Pedro de Buena Vista (GPRS),16.44,12.22,99.6,87.9,
-2025-12-16,San Pedro de Macha,,,,,11.5
+2025-12-16,San Pedro de Buena Vista,30.0,13.0,,,20.0
+2025-12-16,San Pedro de Buena Vista (GPRS),16.44,12.22,99.6,87.9,0.5
+2025-12-16,San Pedro de Macha,20.0,6.0,,,11.5
 2025-12-16,San Pedro de Tiquina_M (GPRS),10.06,8.09,77.41,48.78,0.5
 2025-12-16,Santa Cruz SENAMHI,,,,,20.8
 2025-12-16,Santiago de Huata,19.0,5.0,,,
 2025-12-16,Sara Ana,31.0,22.0,,,8.5
-2025-12-16,Sarco,,,,,9.9
+2025-12-16,Sarco,16.0,11.1,,,9.9
 2025-12-16,Sauce Pilapata - SDC (GPRS),13.93,10.07,99.8,99.6,4.1
-2025-12-16,Sella Quebrada,,,,,3.0
+2025-12-16,Sella Quebrada,19.0,10.5,,,3.0
 2025-12-16,Sena_H (SAT),,,,,29.8
 2025-12-16,Senkata-D8,,,,,1.4
 2025-12-16,Sopachuy,,,,,8.3
 2025-12-16,Sorata,22.0,8.0,,,12.4
-2025-12-16,Sucre SENAMHI,,,,,12.0
+2025-12-16,Sucre SENAMHI,15.4,11.8,,,12.0
 2025-12-16,Sultaca_M (GPRS),7.45,6.57,84.05,72.04,
-2025-12-16,Sunjani (GPRS),7.9,7.03,91.4,91.4,
-2025-12-16,Talula_Tako Tako,,,,,1.8
+2025-12-16,Sunjani (GPRS),7.9,7.03,91.4,91.4,1.5
+2025-12-16,Talula_Tako Tako,15.8,12.0,,,1.8
 2025-12-16,Tarabuco,10.1,8.1,,,
-2025-12-16,Tarapaya,,,,,5.7
-2025-12-16,Tarata,,,,,0.1
-2025-12-16,Templo (GPRS),6.01,4.75,95.3,95.3,
+2025-12-16,Tarapaya,19.8,5.0,,,5.7
+2025-12-16,Tarata,25.5,9.8,,,0.1
+2025-12-16,Templo (GPRS),6.01,4.75,95.3,95.3,2.1
 2025-12-16,Temporal - SDC (GPRS),18.32,10.68,96.9,88.3,
 2025-12-16,Tinguipaya,21.2,7.1,,,
 2025-12-16,Tiraque,24.0,4.0,,,27.0
 2025-12-16,Tiraque_M (GPRS),13.74,10.38,89.3,81.2,1.9
-2025-12-16,Todos Santos_Or,,3.0,,,
+2025-12-16,Todos Santos_Or,19.0,3.0,,,6.2
 2025-12-16,Toledo (GPRS),6.81,2.75,20.64,10.19,
 2025-12-16,Toma Ravelo_M (GPRS),,,93.2,74.72,30.6
 2025-12-16,Tomave,25.5,2.5,,,
 2025-12-16,Toralapa Iniaf (GPRS),11.6,7.3,100.0,94.5,2.6
 2025-12-16,Totora Qhocha_M,9.73,6.2,98.2,92.7,2.8
 2025-12-16,Totora i_M (GPRS),16.71,14.16,58.7,39.55,
-2025-12-16,Trancas,,,,,40.0
+2025-12-16,Trancas,19.0,12.0,,,40.0
 2025-12-16,Tucumillas,21.0,13.0,,,
 2025-12-16,Tupiza,19.0,11.6,,,
 2025-12-16,Tupiza_1_H (GPRS),,,,,0.3
-2025-12-16,Turumayo,,,,,12.6
+2025-12-16,Turumayo,24.0,11.0,,,12.6
 2025-12-16,Uyuni,22.2,0.5,,,
-2025-12-16,Viacha_M (GPRS),9.17,3.57,80.6,45.88,
+2025-12-16,Viacha_M (GPRS),9.17,3.57,80.6,45.88,0.1
 2025-12-16,Vila Vila - SDC (GPRS),17.21,12.52,89.4,78.71,0.7
 2025-12-16,Villa Puni,17.5,7.5,,,
 2025-12-16,Villa Rivero_M (GPRS),18.81,15.45,99.7,89.0,1.0
-2025-12-16,Villa Serrano,,,,,8.0
+2025-12-16,Villa Serrano,25.2,13.0,,,8.0
 2025-12-16,Villa Tunari_H (GPRS),,,,,12.5
 2025-12-16,Villazon,22.4,4.4,,,
 2025-12-16,Viscachas Chirage (GPRS),9.69,7.49,87.7,82.9,0.1
 2025-12-16,Vitichi,22.8,12.4,,,
 2025-12-16,Vivero Chimboco - SDC (GPRS),19.28,12.98,99.4,84.5,0.2
-2025-12-16,Vivero Viloma - SDC (GPRS),19.59,11.33,97.6,79.9,
-2025-12-16,Yesera Norte,,,,,37.3
-2025-12-16,Yesera Sur,20.0,,,,
+2025-12-16,Vivero Viloma - SDC (GPRS),19.59,11.33,97.6,79.9,0.6
+2025-12-16,Yesera Norte,16.0,12.0,,,37.3
+2025-12-16,Yesera Sur,20.0,9.0,,,23.0
 2025-12-16,Yocalla,29.0,14.1,,,
 2025-12-16,Yotala,18.0,14.0,,,5.5
-2025-12-16,Zudañez,,,,,8.5
+2025-12-16,Zudañez,26.0,11.0,,,8.5
 2025-12-16,Ñoquejza,18.6,5.0,,,
 2025-12-16,Ñucchu,,,,,3.0
 2025-12-17, Paniagua_M (GPRS),18.42,18.0,97.59,79.94,
@@ -72416,30 +72418,30 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Acasio,25.0,15.0,,,
 2025-12-17,Achiri,22.0,3.5,,,
 2025-12-17,Achocalla,,,,,1.5
-2025-12-17,Achumani,,,,,0.5
+2025-12-17,Achumani,22.0,10.0,,,0.5
 2025-12-17,Aguadas (GPRS),5.18,3.78,74.8,54.38,
 2025-12-17,Aguaraycito,33.0,28.0,,,
-2025-12-17,Aiquile (GPRS),12.45,12.01,53.26,39.68,
-2025-12-17,Alcantarí_Aeropuerto,,,,,2.0
+2025-12-17,Aiquile (GPRS),12.45,12.01,53.26,39.68,0.2
+2025-12-17,Alcantarí_Aeropuerto,20.2,7.5,,,2.0
 2025-12-17,Alto Obrajes_Barrio Magisterio,,,,,4.8
-2025-12-17,Alto Peñas (GPRS),6.7,5.78,78.11,51.82,
+2025-12-17,Alto Peñas (GPRS),6.7,5.78,78.11,51.82,4.0
 2025-12-17,Ancoraimes,,,,,4.0
 2025-12-17,Andamarca,25.2,5.2,,,
 2025-12-17,Anzaldo,,,,,10.2
 2025-12-17,Anzaldo_M (GPRS),9.02,7.89,62.29,48.8,
 2025-12-17,Apolo_M (GPRS),16.27,15.93,99.01,66.34,0.3
-2025-12-17,Arani,30.0,,,,0.5
+2025-12-17,Arani,30.0,14.0,,,0.5
 2025-12-17,Ayoma,21.0,7.3,,,
 2025-12-17,Azurduy,24.0,10.0,,,
 2025-12-17,Cabaña Forestal Oruro,24.2,6.4,,,
 2025-12-17,Caiza D,28.0,6.0,,,
 2025-12-17,Camargo_M (GPRS),14.66,8.87,28.03,21.96,
-2025-12-17,Camata,,,,,8.7
+2025-12-17,Camata,29.0,15.5,,,8.7
 2025-12-17,Campanario,22.0,-1.0,,,
 2025-12-17,Capinota,29.0,13.0,,,
 2025-12-17,Carabuco,,4.9,,,7.1
 2025-12-17,Caranavi,32.0,21.5,,,4.5
-2025-12-17,Carura_M - Guanay (GPRS),20.17,19.72,98.54,76.34,
+2025-12-17,Carura_M - Guanay (GPRS),20.17,19.72,98.54,76.34,0.3
 2025-12-17,Cayarani,,,,,1.2
 2025-12-17,Cañas,32.0,14.0,,,
 2025-12-17,Chacala Iniaf (GPRS),8.9,4.9,49.6,39.0,
@@ -72463,7 +72465,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Colomi,11.0,7.0,,,1.0
 2025-12-17,Colquechaca_Potosí,20.1,3.3,,,
 2025-12-17,Comarapa,,,,,6.5
-2025-12-17,Coripata,,,,,5.2
+2025-12-17,Coripata,29.0,15.5,,,5.2
 2025-12-17,Cosapa,11.5,5.5,,,1.0
 2025-12-17,Cotagaita (GPRS),14.16,9.63,34.44,28.62,
 2025-12-17,Cotagaita Mosoj Llajta,33.0,6.0,,,
@@ -72474,11 +72476,11 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Culpina,23.8,2.3,,,
 2025-12-17,Culta Challapata,21.5,1.0,,,
 2025-12-17,Culta San Pedro de Totora,16.0,,,,
-2025-12-17,Desaguadero_M,9.98,8.29,67.97,62.31,
+2025-12-17,Desaguadero_M,9.98,8.29,67.97,62.31,5.4
 2025-12-17,El Belen,16.0,6.0,,,0.6
 2025-12-17,El Tejar (La Paz),,,,,3.1
 2025-12-17,El Villar,17.0,11.1,,,
-2025-12-17,Guajara-Mirim - Guayaramerín,,,,,16.3
+2025-12-17,Guajara-Mirim - Guayaramerín,28.6,22.4,,,16.3
 2025-12-17,Guayaramerin_M (GPRS),21.62,20.5,100.0,91.67,0.9
 2025-12-17,Hampaturi EPSAS,,,,,5.4
 2025-12-17,Hichucota,14.0,4.0,,,
@@ -72492,21 +72494,22 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Isla Suriqui_M (GPRS),8.94,7.97,71.69,64.66,
 2025-12-17,Ixiamas S.(GPRS),20.2,20.0,98.4,81.1,
 2025-12-17,Ixiamas_M (GPRS),19.51,19.18,98.75,63.02,0.1
-2025-12-17,Jesús de Machaca_M (GPRS),9.59,5.23,62.58,38.62,
+2025-12-17,Jesús de Machaca_M (GPRS),9.59,5.23,62.58,38.62,0.4
 2025-12-17,Jihuacuta,,,,,0.1
 2025-12-17,La Asunta,32.0,,,,
 2025-12-17,La Barranca  (Chuquisaca),25.0,3.0,,,
 2025-12-17,La Merced,30.0,11.0,,,
 2025-12-17,La Torre,36.0,9.0,,,
+2025-12-17,La Violeta,29.0,12.0,,,
 2025-12-17,Laguna Colorada (GPRS),2.62,-2.69,41.6,22.71,
-2025-12-17,Laykacota,,,,,8.6
+2025-12-17,Laykacota,20.2,7.9,,,8.6
 2025-12-17,Llallagua,19.0,6.0,,,
-2025-12-17,MONTERO GUABIRA CIMAR,,,,,5.8
+2025-12-17,MONTERO GUABIRA CIMAR,30.0,17.0,,,5.8
 2025-12-17,Mecapaca,,,,,2.0
 2025-12-17,Mecapaca_M (GPRS),13.24,11.99,99.5,60.51,
 2025-12-17,Milluni EPSAS,,,,,2.5
 2025-12-17,Minero (Unagro),30.1,20.5,,,
-2025-12-17,Mizque - SDC (GPRS),14.34,12.46,73.98,34.47,
+2025-12-17,Mizque - SDC (GPRS),14.34,12.46,73.98,34.47,0.2
 2025-12-17,Mojo,23.6,1.1,,,
 2025-12-17,Okinawa I,30.0,21.0,,,
 2025-12-17,Omereque - SDC (GPRS),16.67,16.0,93.0,86.2,
@@ -72514,9 +72517,9 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Oronkota PTI,32.2,14.2,,,
 2025-12-17,"PLM-T4, Pura pura",,,,,11.0
 2025-12-17,Padilla,21.0,11.0,,,
-2025-12-17,Pairumani,,,,,5.2
+2025-12-17,Pairumani,27.0,12.0,,,5.2
 2025-12-17,Palca,,,,,3.2
-2025-12-17,Palca_LP,,,,,2.4
+2025-12-17,Palca_LP,24.0,8.0,,,2.4
 2025-12-17,Palos Blancos_M (GPRS),21.11,20.82,99.17,74.6,
 2025-12-17,Pampas de Lequezana,23.0,13.0,,,
 2025-12-17,Paracti,,,,,2.0
@@ -72529,15 +72532,15 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Porvenir - PSM,,,,,52.0
 2025-12-17,Porvenir_H (SAT),,,,,0.8
 2025-12-17,Potolo,,,,,3.0
-2025-12-17,Potosi Los Pinos,,,,,3.5
+2025-12-17,Potosi Los Pinos,21.0,4.5,,,3.5
 2025-12-17,Presa Misicuni (GPRS),7.44,6.04,79.99,68.57,
 2025-12-17,Puna,18.0,2.6,,,
 2025-12-17,Punilla,,,,,11.4
 2025-12-17,Putucuni Calientes (GPRS),3.32,2.23,97.0,95.8,
 2025-12-17,Quetenas (GPRS),7.18,4.69,62.63,27.14,
-2025-12-17,Ravelo,,,,,2.6
+2025-12-17,Ravelo,19.0,5.0,,,2.6
 2025-12-17,Ravelo_M (GPRS),,,247.6,247.6,0.4
-2025-12-17,Redencion Pampa,,,,,8.0
+2025-12-17,Redencion Pampa,23.0,13.0,,,8.0
 2025-12-17,Riberalta_H (GPRS),,,,,0.3
 2025-12-17,Río Chilenas (GPRS),16.95,-0.3,64.59,5.98,
 2025-12-17,Sacabaya,22.8,1.5,,,
@@ -72570,16 +72573,18 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Santiago de Huata,18.0,4.0,,,2.4
 2025-12-17,Santiago de Machaca,,,,,6.5
 2025-12-17,Sara Ana,35.0,21.0,,,
+2025-12-17,Sarco,31.7,11.1,,,
 2025-12-17,Sauce Pilapata - SDC (GPRS),10.19,9.24,63.09,47.77,
 2025-12-17,Sella Quebrada,28.0,6.0,,,
 2025-12-17,Sena_H (SAT),,,,,3.2
 2025-12-17,Sorata,19.0,6.0,,,2.1
-2025-12-17,Sucre SENAMHI,,,,,3.6
+2025-12-17,Sucre SENAMHI,23.0,10.0,,,3.6
 2025-12-17,Sultaca_M (GPRS),5.8,3.73,41.0,31.07,
 2025-12-17,Sunjani (GPRS),5.15,3.95,83.8,81.7,
-2025-12-17,Talula_Tako Tako,,,,,0.6
+2025-12-17,Talula_Tako Tako,22.0,8.0,,,0.6
 2025-12-17,Tarabuco,16.3,6.1,,,
-2025-12-17,Tarapaya,,,,,1.5
+2025-12-17,Tarapaya,25.0,5.2,,,1.5
+2025-12-17,Tarata,23.2,9.0,,,
 2025-12-17,Templo (GPRS),3.25,2.09,93.0,76.16,
 2025-12-17,Temporal - SDC (GPRS),11.91,11.08,56.61,32.87,
 2025-12-17,Terrazas de Achumani,,,,,2.6
@@ -72605,14 +72610,14 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-17,Villa Puni,14.5,5.0,,,19.2
 2025-12-17,Villa Rivero_M (GPRS),10.54,8.28,65.79,43.56,
 2025-12-17,Villa Serrano,25.7,10.2,,,
-2025-12-17,Villazon,,,,,1.3
+2025-12-17,Villazon,24.2,4.1,,,1.3
 2025-12-17,Vino Tinto,,,,,8.4
 2025-12-17,Viscachas Chirage (GPRS),6.3,4.95,86.0,71.51,0.3
 2025-12-17,Vitichi,27.2,8.6,,,
 2025-12-17,Vivero Chimboco - SDC (GPRS),12.89,11.73,64.65,47.96,
 2025-12-17,Vivero Viloma - SDC (GPRS),11.83,11.45,64.99,1.68,
 2025-12-17,Yesera Norte,24.0,5.0,,,
-2025-12-17,Yesera Sur,25.0,,,,
+2025-12-17,Yesera Sur,25.0,6.0,,,
 2025-12-17,Yocalla,30.2,11.0,,,
 2025-12-17,Yotala,25.0,11.0,,,
 2025-12-17,Zudañez,27.0,9.0,,,
@@ -72622,16 +72627,16 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,Acasio,24.0,11.0,,,8.5
 2025-12-18,Achiri,22.5,0.5,,,0.6
 2025-12-18,Achumani,24.5,10.0,,,
-2025-12-18,Aguadas (GPRS),4.39,2.42,93.4,44.28,
+2025-12-18,Aguadas (GPRS),4.39,2.42,93.4,44.28,1.1
 2025-12-18,Aguaraycito,38.0,25.0,,,
 2025-12-18,Aiquile (GPRS),13.72,11.29,67.05,42.76,
 2025-12-18,Alcantarí_Aeropuerto,22.1,8.5,,,
-2025-12-18,Alto Peñas (GPRS),6.17,3.79,75.21,49.52,
+2025-12-18,Alto Peñas (GPRS),6.17,3.79,75.21,49.52,1.9
 2025-12-18,Andamarca,26.1,6.4,,,
 2025-12-18,Anzaldo,,,,,12.2
 2025-12-18,Anzaldo_M (GPRS),11.86,11.08,79.19,52.95,
 2025-12-18,Apolo_M (GPRS),15.92,14.68,79.66,55.63,
-2025-12-18,Arani,32.0,,,,
+2025-12-18,Arani,32.0,19.0,,,
 2025-12-18,Ayoma,27.2,4.3,,,
 2025-12-18,Azurduy,23.5,9.0,,,
 2025-12-18,Cabaña Forestal Oruro,24.5,4.6,,,
@@ -72646,13 +72651,13 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,Caranavi,35.5,20.0,,,
 2025-12-18,Carura_M - Guanay (GPRS),19.69,19.18,93.39,61.85,0.1
 2025-12-18,Cañas,34.0,16.0,,,
-2025-12-18,Chacala Iniaf (GPRS),7.7,2.1,31.5,19.0,
+2025-12-18,Chacala Iniaf (GPRS),7.7,2.1,31.5,19.0,2.0
 2025-12-18,Chaqui,22.3,4.0,,,
 2025-12-18,Chasqui (Escoma),,,,,3.6
 2025-12-18,Chillca,19.2,2.0,,,
 2025-12-18,Chinchaya,,,,,10.8
 2025-12-18,Chinoli,23.0,7.8,,,
-2025-12-18,Chipaya - GPRS,,,,,0.2
+2025-12-18,Chipaya - GPRS,24.5,6.1,,,0.2
 2025-12-18,Chirapaca,18.0,3.0,,,
 2025-12-18,Chojñapata,,,,,2.1
 2025-12-18,Chua Cocani_M (GPRS),8.22,4.95,74.2,57.86,
@@ -72677,27 +72682,28 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,Culpina,23.0,3.5,,,
 2025-12-18,Culta Challapata,20.5,1.0,,,7.6
 2025-12-18,Culta San Pedro de Totora,17.0,0.0,,,
-2025-12-18,Desaguadero_M,7.31,5.55,82.3,46.46,
+2025-12-18,Desaguadero_M,7.31,5.55,82.3,46.46,3.5
 2025-12-18,El Belen,17.0,3.0,,,
 2025-12-18,El Villar,24.5,10.0,,,
 2025-12-18,Guajara-Mirim - Guayaramerín,33.0,22.4,,,
 2025-12-18,Guayaramerin_M (GPRS),23.03,21.61,97.49,77.68,
 2025-12-18,Hichucota,15.0,2.0,,,
-2025-12-18,Huancane Corapata_M (GPRS),6.8,2.26,69.33,42.81,
-2025-12-18,Huarisuyo (GPRS),5.32,1.08,85.6,46.84,
-2025-12-18,Huayllamarca,,,,,1.3
+2025-12-18,Huancane Corapata_M (GPRS),6.8,2.26,69.33,42.81,2.2
+2025-12-18,Huarisuyo (GPRS),5.32,1.08,85.6,46.84,2.1
+2025-12-18,Huayllamarca,19.3,1.5,,,1.3
 2025-12-18,Huayrocondo,21.0,1.5,,,0.5
 2025-12-18,Incapampa - Coroico_M (GPRS),15.38,14.79,99.83,66.06,
 2025-12-18,Isla Del Sol,16.0,8.0,,,
 2025-12-18,Isla Suriqui_M (GPRS),8.62,6.65,71.43,57.57,
 2025-12-18,Ixiamas S.(GPRS),20.3,19.7,71.0,57.1,
 2025-12-18,Ixiamas_M (GPRS),18.36,17.59,81.66,53.52,
-2025-12-18,Jesús de Machaca_M (GPRS),5.94,0.73,77.61,43.75,
+2025-12-18,Jesús de Machaca_M (GPRS),5.94,0.73,77.61,43.75,1.1
 2025-12-18,Jihuacuta,,,,,0.3
 2025-12-18,La Asunta,34.0,,,,
-2025-12-18,La Barranca  (Chuquisaca),,,,,2.0
+2025-12-18,La Barranca  (Chuquisaca),21.0,4.0,,,2.0
 2025-12-18,La Merced,30.0,12.0,,,
 2025-12-18,La Torre,35.0,12.0,,,
+2025-12-18,La Violeta,30.0,13.0,,,
 2025-12-18,Laguna Colorada (GPRS),1.36,-4.68,28.61,10.8,
 2025-12-18,Laykacota,24.2,7.8,,,
 2025-12-18,Llallagua,20.0,5.0,,,
@@ -72711,7 +72717,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,Opoqueri,16.0,5.0,,,2.4
 2025-12-18,Oronkota PTI,30.1,13.4,,,
 2025-12-18,Padilla,25.0,10.0,,,
-2025-12-18,Pairumani,,,,,3.2
+2025-12-18,Pairumani,28.0,13.0,,,3.2
 2025-12-18,Palca_LP,26.0,7.0,,,
 2025-12-18,Palos Blancos_M (GPRS),21.81,21.12,98.53,63.6,
 2025-12-18,Pampas de Lequezana,24.5,10.2,,,
@@ -72719,7 +72725,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,Patacamaya Iniaf (GPRS),8.8,4.5,59.8,28.4,
 2025-12-18,Peña Amarilla_H (SAT),,,,,1.0
 2025-12-18,Pocona - SDC (GPRS),10.29,7.84,84.0,54.72,
-2025-12-18,Pojo - SDC (GPRS),14.79,12.76,70.14,55.03,
+2025-12-18,Pojo - SDC (GPRS),14.79,12.76,70.14,55.03,2.8
 2025-12-18,Porco,23.0,6.0,,,
 2025-12-18,Porvenir - PSM,,,,,1.0
 2025-12-18,Porvenir_H (SAT),,,,,0.2
@@ -72737,10 +72743,10 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,Río Chilenas (GPRS),17.99,-2.98,76.21,7.55,
 2025-12-18,Sacabaya,23.5,1.0,,,
 2025-12-18,Sacaca,20.2,3.8,,,
-2025-12-18,Sacacani_M (GPRS),4.71,0.66,65.65,41.36,
+2025-12-18,Sacacani_M (GPRS),4.71,0.66,65.65,41.36,1.0
 2025-12-18,Sacani Santiago (Catacora),,,,,0.7
 2025-12-18,Salinas Iniaf (GPRS),12.1,10.2,15.0,10.7,
-2025-12-18,Salo_M (GPRS),10.88,7.11,48.68,22.4,
+2025-12-18,Salo_M (GPRS),10.88,7.11,48.68,22.4,3.6
 2025-12-18,Samasa,24.2,8.2,,,
 2025-12-18,San Andres,28.5,9.0,,,
 2025-12-18,San Andres de Machaca_M (GPRS),,,83.4,29.15,5.0
@@ -72757,21 +72763,23 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,San Pablo de Lipez,17.2,0.0,,,
 2025-12-18,San Pablo de Lipez (GPRS),7.86,3.22,43.91,12.23,
 2025-12-18,San Pedro - Río Victoria (GPRS),20.9,19.88,84.6,67.56,
-2025-12-18,San Pedro de Buena Vista,,,,,7.0
-2025-12-18,San Pedro de Buena Vista (GPRS),14.09,12.7,77.12,48.87,
+2025-12-18,San Pedro de Buena Vista,23.9,10.0,,,7.0
+2025-12-18,San Pedro de Buena Vista (GPRS),14.09,12.7,77.12,48.87,0.3
 2025-12-18,San Pedro de Macha,28.0,7.0,,,
 2025-12-18,San Pedro de Tiquina_M (GPRS),8.55,7.89,72.97,58.06,
 2025-12-18,Santiago de Huata,19.0,3.0,,,
 2025-12-18,Santiago de Machaca,,,,,1.5
 2025-12-18,Sara Ana,35.0,21.0,,,
+2025-12-18,Sarco,32.2,15.0,,,
 2025-12-18,Sella Quebrada,25.5,8.5,,,
 2025-12-18,Sorata,23.0,7.0,,,
 2025-12-18,Sucre SENAMHI,24.0,11.8,,,
 2025-12-18,Sultaca_M (GPRS),7.7,6.1,64.88,25.06,
-2025-12-18,Sunjani (GPRS),4.74,2.93,90.6,46.35,
+2025-12-18,Sunjani (GPRS),4.74,2.93,90.6,46.35,0.1
 2025-12-18,Talula_Tako Tako,24.0,9.0,,,
 2025-12-18,Tarabuco,14.1,7.2,,,
-2025-12-18,Tarapaya,,,,,5.0
+2025-12-18,Tarapaya,26.3,5.0,,,5.0
+2025-12-18,Tarata,26.5,10.5,,,
 2025-12-18,Templo (GPRS),3.88,2.37,88.0,52.18,
 2025-12-18,Temporal - SDC (GPRS),14.24,12.9,49.81,0.05,
 2025-12-18,Tinguipaya,23.2,6.2,,,
@@ -72801,7 +72809,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-18,Vivero Chimboco - SDC (GPRS),14.45,12.42,66.29,45.51,
 2025-12-18,Vivero Viloma - SDC (GPRS),15.64,12.83,52.51,0.25,
 2025-12-18,Yesera Norte,25.0,9.0,,,
-2025-12-18,Yesera Sur,27.0,,,,
+2025-12-18,Yesera Sur,27.0,10.0,,,
 2025-12-18,Yocalla,26.3,10.3,,,
 2025-12-18,Yotala,25.0,9.0,,,
 2025-12-18,Zudañez,27.0,10.0,,,
@@ -72820,15 +72828,15 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,Andamarca,25.4,6.1,,,7.8
 2025-12-19,Anzaldo_M (GPRS),12.79,11.87,90.06,30.44,19.5
 2025-12-19,Apolo_M (GPRS),17.55,16.69,92.11,50.74,0.3
-2025-12-19,Arani,30.0,,,,
+2025-12-19,Arani,30.0,16.0,,,
 2025-12-19,Ayoma,26.0,10.0,,,
-2025-12-19,Azurduy,,,,,3.1
+2025-12-19,Azurduy,23.0,9.5,,,3.1
 2025-12-19,Cabaña Forestal Oruro,23.7,9.7,,,11.4
 2025-12-19,Caiza D,29.0,8.0,,,
 2025-12-19,Calachaka Jahuira,,,,,1.0
 2025-12-19,Camargo_H (GPRS),,,,,3.1
 2025-12-19,Camargo_M (GPRS),18.96,17.01,88.05,13.21,3.0
-2025-12-19,Camata,,,,,24.0
+2025-12-19,Camata,30.0,16.0,,,24.0
 2025-12-19,Campanario,22.0,4.0,,,
 2025-12-19,Capinota,28.5,13.2,,,5.3
 2025-12-19,Carabuco,,6.0,,,
@@ -72840,7 +72848,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,Chillca,18.5,4.5,,,2.5
 2025-12-19,Chinchaya,,,,,6.0
 2025-12-19,Chinoli,22.4,8.0,,,
-2025-12-19,Chipaya - GPRS,,,,,3.6
+2025-12-19,Chipaya - GPRS,23.6,9.1,,,3.6
 2025-12-19,Chirapaca,18.0,4.0,,,
 2025-12-19,Chocolatal,,,,,1.0
 2025-12-19,Chojñapata,,,,,1.0
@@ -72863,7 +72871,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,Cuesta del Zorro (Catacora),,,,,5.0
 2025-12-19,Culpina,24.9,10.3,,,
 2025-12-19,Culta Challapata,15.0,0.5,,,
-2025-12-19,Culta San Pedro de Totora,,,,,2.4
+2025-12-19,Culta San Pedro de Totora,16.0,1.0,,,2.4
 2025-12-19,Desaguadero_M,10.97,6.65,87.9,46.41,4.9
 2025-12-19,El Belen,18.0,4.0,,,
 2025-12-19,El Villar,25.0,15.0,,,
@@ -72886,7 +72894,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,La Asunta,33.0,,,,
 2025-12-19,La Barranca  (Chuquisaca),24.0,8.0,,,
 2025-12-19,La Merced,32.0,12.0,,,
-2025-12-19,La Torre,,,,,7.0
+2025-12-19,La Torre,31.0,16.0,,,7.0
+2025-12-19,La Violeta,30.0,15.0,,,
 2025-12-19,Laguna Colorada (GPRS),4.22,1.39,36.29,14.46,
 2025-12-19,Laykacota,23.6,8.5,,,
 2025-12-19,Llallagua,18.2,8.0,,,
@@ -72900,7 +72909,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,Opoqueri,16.0,2.5,,,3.5
 2025-12-19,Oronkota PTI,31.2,16.3,,,
 2025-12-19,Padilla,27.0,12.0,,,
-2025-12-19,Pairumani,,12.0,,,
+2025-12-19,Pairumani,27.0,12.0,,,
 2025-12-19,Palca_LP,27.0,8.0,,,
 2025-12-19,Palos Blancos_M (GPRS),20.36,19.55,100.0,51.2,
 2025-12-19,Pampas de Lequezana,22.4,12.6,,,
@@ -72931,7 +72940,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,Sacani Santiago (Catacora),,,,,10.0
 2025-12-19,Salinas Iniaf (GPRS),11.1,10.0,56.5,8.0,
 2025-12-19,Salo_M (GPRS),13.3,10.59,79.25,25.57,0.4
-2025-12-19,Samasa,,,,,16.4
+2025-12-19,Samasa,23.2,8.4,,,16.4
 2025-12-19,San Andres,30.0,10.5,,,
 2025-12-19,San Andres de Machaca_M (GPRS),,,83.5,30.26,0.1
 2025-12-19,San Antonio,,,,,1.0
@@ -72950,12 +72959,13 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,San Pedro - Río Victoria (GPRS),23.0,22.46,92.6,62.36,
 2025-12-19,San Pedro de Buena Vista,24.0,12.8,,,
 2025-12-19,San Pedro de Buena Vista (GPRS),15.67,13.49,90.5,41.41,7.1
-2025-12-19,San Pedro de Macha,,,,,12.5
+2025-12-19,San Pedro de Macha,28.2,6.0,,,12.5
 2025-12-19,San Pedro de Tiquina_M (GPRS),9.53,8.42,81.2,50.89,11.2
 2025-12-19,Santa Cruz SENAMHI,,,,,1.2
 2025-12-19,Santiago de Huata,21.0,4.0,,,
 2025-12-19,Santiago de Machaca,,,,,6.5
 2025-12-19,Sara Ana,37.0,20.0,,,
+2025-12-19,Sarco,33.3,16.0,,,
 2025-12-19,Sella Quebrada,29.5,12.0,,,
 2025-12-19,Sena_H (SAT),,,,,8.2
 2025-12-19,Senkata-D8,,,,,0.2
@@ -72966,6 +72976,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,Talula_Tako Tako,24.0,13.0,,,
 2025-12-19,Tarabuco,17.2,9.3,,,
 2025-12-19,Tarapaya,26.7,6.1,,,
+2025-12-19,Tarata,27.0,12.5,,,
 2025-12-19,Templo (GPRS),5.24,3.76,97.2,56.09,
 2025-12-19,Temporal - SDC (GPRS),16.83,14.91,64.6,0.06,
 2025-12-19,Tinguipaya,24.1,8.2,,,
@@ -72995,41 +73006,41 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-19,Vivero Chimboco - SDC (GPRS),16.88,14.16,65.87,32.65,
 2025-12-19,Vivero Viloma - SDC (GPRS),17.81,15.28,57.84,0.11,0.4
 2025-12-19,Yesera Norte,25.0,10.0,,,
-2025-12-19,Yesera Sur,26.0,,,,
+2025-12-19,Yesera Sur,26.0,15.0,,,
 2025-12-19,Yocalla,27.4,12.4,,,
 2025-12-19,Yotala,25.0,13.0,,,
 2025-12-19,Zudañez,29.0,11.0,,,
 2025-12-19,Ñoquejza,20.0,8.0,,,19.0
-2025-12-20, Paniagua_M (GPRS),21.64,20.57,87.63,60.71,
+2025-12-20, Paniagua_M (GPRS),21.64,20.57,87.63,60.71,36.4
 2025-12-20,4 Esquinas (GPRS),8.31,6.54,79.2,56.63,
 2025-12-20,Acasio,29.0,17.0,,,13.8
 2025-12-20,Achiri,21.0,3.0,,,1.0
 2025-12-20,Achocalla,,,,,1.1
-2025-12-20,Achumani,,,,,0.4
-2025-12-20,Aguadas (GPRS),8.39,6.11,78.77,48.17,
+2025-12-20,Achumani,22.5,11.0,,,0.4
+2025-12-20,Aguadas (GPRS),8.39,6.11,78.77,48.17,5.9
 2025-12-20,Aguaraycito,40.0,23.0,,,
 2025-12-20,Aiquile (GPRS),16.93,15.16,71.95,35.65,
 2025-12-20,Alcantarí_Aeropuerto,25.0,12.8,,,
 2025-12-20,Alto Obrajes_Barrio Magisterio,,,,,1.9
-2025-12-20,Alto Peñas (GPRS),7.11,5.12,85.0,67.5,
+2025-12-20,Alto Peñas (GPRS),7.11,5.12,85.0,67.5,6.6
 2025-12-20,Ancoraimes,,,,,9.5
 2025-12-20,Andamarca,26.1,5.4,,,10.4
-2025-12-20,Anzaldo_M (GPRS),14.63,9.77,81.64,43.61,
+2025-12-20,Anzaldo_M (GPRS),14.63,9.77,81.64,43.61,3.6
 2025-12-20,Apolo_M (GPRS),18.61,17.63,90.35,50.28,
-2025-12-20,Arani,24.0,,,,
-2025-12-20,Ayoma,26.2,7.2,,,
+2025-12-20,Arani,24.0,17.0,,,
+2025-12-20,Ayoma,26.2,7.2,,,26.5
 2025-12-20,Azurduy,24.0,10.0,,,
 2025-12-20,Cabaña Forestal Oruro,18.4,5.7,,,
 2025-12-20,Caiza D,30.0,8.0,,,10.0
 2025-12-20,Calachaka Jahuira,,,,,13.9
 2025-12-20,Camargo_H (GPRS),,,,,0.3
-2025-12-20,Camargo_M (GPRS),16.41,13.38,52.61,25.66,
+2025-12-20,Camargo_M (GPRS),16.41,13.38,52.61,25.66,0.4
 2025-12-20,Camata,30.5,16.5,,,
 2025-12-20,Campanario,24.0,4.5,,,
 2025-12-20,Capinota,28.0,3.5,,,2.6
 2025-12-20,Carabuco,,5.5,,,22.8
 2025-12-20,Caranavi,31.0,21.5,,,8.5
-2025-12-20,Carura_M - Guanay (GPRS),21.91,20.75,93.11,60.75,
+2025-12-20,Carura_M - Guanay (GPRS),21.91,20.75,93.11,60.75,0.5
 2025-12-20,Catacora,,,,,6.7
 2025-12-20,Cayarani,,,,,18.1
 2025-12-20,Chacala Iniaf (GPRS),7.9,7.2,46.5,11.3,
@@ -73040,7 +73051,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-20,Chipaya - GPRS,22.7,5.4,,,
 2025-12-20,Chirapaca,17.0,5.0,,,9.8
 2025-12-20,Chojñapata,,,,,5.6
-2025-12-20,Chua Cocani_M (GPRS),10.32,5.35,85.7,49.7,
+2025-12-20,Chua Cocani_M (GPRS),10.32,5.35,85.7,49.7,0.2
 2025-12-20,Chuqui Chuqui,34.0,22.0,,,
 2025-12-20,Chuquiago,32.2,10.0,,,
 2025-12-20,Chuquiaguillo_LP,,,,,4.5
@@ -73051,25 +73062,25 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-20,Collana,18.0,4.0,,,
 2025-12-20,Colomi,17.0,9.0,,,3.4
 2025-12-20,Colquechaca_Potosí,21.0,3.8,,,0.8
-2025-12-20,Coripata,,,,,2.1
+2025-12-20,Coripata,31.0,16.0,,,2.1
 2025-12-20,Cosapa,14.2,5.0,,,3.7
 2025-12-20,Cotagaita (GPRS),16.66,13.39,51.73,24.34,
 2025-12-20,Cotagaita Mosoj Llajta,28.0,13.0,,,
 2025-12-20,Covendo_M (GPRS),22.82,21.74,92.94,66.83,
 2025-12-20,Cuatro Cañadas - CEA-2 (GPRS),26.43,24.39,87.5,74.46,
 2025-12-20,Cuatro Cañadas - Colonia Chihuahua (GPRS),25.71,24.59,85.6,70.12,
-2025-12-20,Culpina,,,,,2.3
+2025-12-20,Culpina,26.9,9.0,,,2.3
 2025-12-20,Culta Challapata,30.5,3.0,,,2.5
-2025-12-20,Culta San Pedro de Totora,,,,,3.5
-2025-12-20,Desaguadero_M,8.48,4.62,71.87,43.23,
+2025-12-20,Culta San Pedro de Totora,17.0,2.0,,,3.5
+2025-12-20,Desaguadero_M,8.48,4.62,71.87,43.23,0.5
 2025-12-20,El Belen,15.0,6.0,,,7.0
 2025-12-20,El Puente_H (GPRS),,,,,0.1
 2025-12-20,El Tejar (La Paz),,,,,5.8
 2025-12-20,El Tejar (Tarija),,,,,4.3
 2025-12-20,El Villar,26.5,15.1,,,
 2025-12-20,Emborozu,,,,,30.0
-2025-12-20,Guajara-Mirim - Guayaramerín,,,,,37.6
-2025-12-20,Guayaramerin_M (GPRS),25.44,24.51,98.89,75.77,
+2025-12-20,Guajara-Mirim - Guayaramerín,34.2,23.4,,,37.6
+2025-12-20,Guayaramerin_M (GPRS),25.44,24.51,98.89,75.77,1.1
 2025-12-20,Hampaturi EPSAS,,,,,0.4
 2025-12-20,Hichucota,12.0,3.0,,,9.0
 2025-12-20,Huancane Corapata_M (GPRS),6.86,5.22,85.7,55.02,0.1
@@ -73082,17 +73093,17 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-20,Isla Suriqui_M (GPRS),10.06,5.96,77.16,50.93,
 2025-12-20,Ixiamas S.(GPRS),23.7,22.7,93.4,71.1,
 2025-12-20,Ixiamas_M (GPRS),23.05,22.12,95.46,78.68,
-2025-12-20,Jesús de Machaca_M (GPRS),7.44,3.67,57.81,31.63,
+2025-12-20,Jesús de Machaca_M (GPRS),7.44,3.67,57.81,31.63,2.2
 2025-12-20,Jihuacuta,,,,,5.2
 2025-12-20,Juntas,,,,,0.6
 2025-12-20,La Asunta,32.0,,,,
 2025-12-20,La Barranca  (Chuquisaca),24.4,6.0,,,
 2025-12-20,La Merced,33.0,15.0,,,
 2025-12-20,La Torre,30.0,15.0,,,
-2025-12-20,La Violeta,,,,,3.0
-2025-12-20,Laguna Colorada (GPRS),2.73,-0.47,36.11,9.25,
+2025-12-20,La Violeta,30.0,15.0,,,3.0
+2025-12-20,Laguna Colorada (GPRS),2.73,-0.47,36.11,9.25,0.4
 2025-12-20,Laykacota,23.2,7.2,,,
-2025-12-20,Llallagua,,,,,5.2
+2025-12-20,Llallagua,15.0,6.2,,,5.2
 2025-12-20,MONTERO GUABIRA CIMAR,32.5,21.0,,,
 2025-12-20,Mecapaca,,,,,6.7
 2025-12-20,Mecapaca_M (GPRS),15.95,11.22,74.63,34.84,
@@ -73108,7 +73119,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-20,Oronkota PTI,32.3,14.3,,,
 2025-12-20,"PLM-T4, Pura pura",,,,,5.3
 2025-12-20,Padilla,29.0,13.0,,,
-2025-12-20,Pairumani,,13.0,,,
+2025-12-20,Pairumani,28.0,13.0,,,
 2025-12-20,Palca Grande,,,,,5.0
 2025-12-20,Palca_LP,25.0,9.0,,,
 2025-12-20,Palos Blancos_M (GPRS),21.87,20.82,99.99,63.41,
@@ -73126,12 +73137,12 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-20,Porvenir - PSM,,,,,6.0
 2025-12-20,Porvenir_H (SAT),,,,,0.2
 2025-12-20,Potolo,,,,,3.0
-2025-12-20,Potosi Los Pinos,,,,,21.0
+2025-12-20,Potosi Los Pinos,20.3,6.3,,,21.0
 2025-12-20,Presa Misicuni (GPRS),9.26,7.64,76.4,62.64,
 2025-12-20,Pucarani,,,,,8.3
 2025-12-20,Puente Abra_H- SDC (GPRS),,,,,3.9
 2025-12-20,Puna,19.1,5.1,,,
-2025-12-20,Putucuni Calientes (GPRS),5.62,4.02,78.54,67.58,
+2025-12-20,Putucuni Calientes (GPRS),5.62,4.02,78.54,67.58,5.5
 2025-12-20,Quetenas (GPRS),6.4,3.47,20.47,12.22,
 2025-12-20,Ravelo,23.0,10.0,,,
 2025-12-20,Ravelo_M (GPRS),,,247.7,247.6,
@@ -73152,70 +73163,70 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-20,San Benito,27.0,10.0,,,
 2025-12-20,San Buenaventura_M (GPRS),24.46,23.13,99.16,73.9,
 2025-12-20,San Calixto,19.6,7.4,,,2.2
-2025-12-20,San Jacinto Sud,,,,,6.5
-2025-12-20,San Jacinto_M (GPRS),18.28,14.43,85.3,48.9,
+2025-12-20,San Jacinto Sud,33.5,14.5,,,6.5
+2025-12-20,San Jacinto_M (GPRS),18.28,14.43,85.3,48.9,0.3
 2025-12-20,San Juan de Yapacaní,,,,,0.6
 2025-12-20,San Julian - Comunidad Los Angeles (GPRS),26.43,25.09,88.0,75.24,
 2025-12-20,San Julian - Nucleo 32 (GPRS),25.88,25.22,91.8,75.63,
-2025-12-20,San Lucas,,,,,15.3
+2025-12-20,San Lucas,27.0,15.0,,,15.3
 2025-12-20,San Martin,19.0,3.1,,,
 2025-12-20,San Pablo de Lipez,16.5,1.0,,,
 2025-12-20,San Pablo de Lipez (GPRS),5.28,2.87,32.85,16.94,
-2025-12-20,San Pedro - Río Victoria (GPRS),24.83,23.62,89.4,77.23,
-2025-12-20,San Pedro de Buena Vista,,,,,10.0
-2025-12-20,San Pedro de Buena Vista (GPRS),11.53,10.19,81.2,53.6,
+2025-12-20,San Pedro - Río Victoria (GPRS),24.83,23.62,89.4,77.23,3.4
+2025-12-20,San Pedro de Buena Vista,29.4,15.0,,,10.0
+2025-12-20,San Pedro de Buena Vista (GPRS),11.53,10.19,81.2,53.6,6.0
 2025-12-20,San Pedro de Macha,23.0,7.0,,,
 2025-12-20,San Pedro de Tiquina_M (GPRS),8.88,5.85,74.93,66.14,
 2025-12-20,Santa Cruz SENAMHI,,,,,0.8
 2025-12-20,Santiago de Huata,17.0,5.0,,,15.4
 2025-12-20,Sara Ana,36.0,21.0,,,
-2025-12-20,Sarco,,,,,0.4
+2025-12-20,Sarco,29.4,13.7,,,0.4
 2025-12-20,Saykan Perulas,,,,,18.9
 2025-12-20,Sella Quebrada,32.0,14.0,,,
 2025-12-20,Sena_H (SAT),,,,,7.2
 2025-12-20,Senkata-D8,,,,,1.8
 2025-12-20,Sorata,26.0,8.0,,,
 2025-12-20,Sucre SENAMHI,25.0,12.4,,,
-2025-12-20,Sultaca_M (GPRS),8.67,8.05,76.88,46.5,
+2025-12-20,Sultaca_M (GPRS),8.67,8.05,76.88,46.5,6.3
 2025-12-20,Sunjani (GPRS),8.41,6.33,85.7,68.52,
-2025-12-20,Talula_Tako Tako,,,,,1.3
+2025-12-20,Talula_Tako Tako,27.0,12.0,,,1.3
 2025-12-20,Tarabuco,19.1,11.1,,,
-2025-12-20,Tarapaya,,,,,6.0
-2025-12-20,Tarata,,,,,3.0
-2025-12-20,Templo (GPRS),6.21,4.38,84.2,73.19,
+2025-12-20,Tarapaya,27.0,5.3,,,6.0
+2025-12-20,Tarata,28.0,12.2,,,3.0
+2025-12-20,Templo (GPRS),6.21,4.38,84.2,73.19,0.3
 2025-12-20,Temporal - SDC (GPRS),18.24,12.92,59.88,42.71,
 2025-12-20,Terrazas de Achumani,,,,,0.6
 2025-12-20,Tinguipaya,23.1,7.3,,,3.2
 2025-12-20,Tiraque,26.0,8.0,,,7.0
-2025-12-20,Tiraque_M (GPRS),11.39,10.86,70.11,47.55,
+2025-12-20,Tiraque_M (GPRS),11.39,10.86,70.11,47.55,1.1
 2025-12-20,Todos Santos_Or,19.5,5.5,,,
-2025-12-20,Toledo (GPRS),5.66,4.57,74.86,49.25,
+2025-12-20,Toledo (GPRS),5.66,4.57,74.86,49.25,8.4
 2025-12-20,Toma Ravelo_M (GPRS),,,80.1,34.08,3.9
 2025-12-20,Tomave,22.0,6.8,,,16.0
 2025-12-20,Toralapa Iniaf (GPRS),10.5,9.1,70.6,59.5,
-2025-12-20,Totora Qhocha_M,8.96,7.44,71.69,59.07,
-2025-12-20,Totora i_M (GPRS),13.36,10.0,57.65,20.94,
-2025-12-20,Trancas,,,,,10.0
-2025-12-20,Tucumillas,,,,,0.5
+2025-12-20,Totora Qhocha_M,8.96,7.44,71.69,59.07,0.4
+2025-12-20,Totora i_M (GPRS),13.36,10.0,57.65,20.94,0.5
+2025-12-20,Trancas,31.0,19.0,,,10.0
+2025-12-20,Tucumillas,30.0,13.0,,,0.5
 2025-12-20,Tuni EPSAS,,,,,3.6
-2025-12-20,Tupiza,,,,,7.0
-2025-12-20,Turumayo,,,,,6.1
+2025-12-20,Tupiza,29.4,10.4,,,7.0
+2025-12-20,Turumayo,33.0,14.0,,,6.1
 2025-12-20,Uyuni,22.0,5.0,,,
 2025-12-20,Viacha_M (GPRS),9.44,5.7,73.12,45.49,
 2025-12-20,Vila Vila - SDC (GPRS),16.98,16.25,49.71,36.35,
 2025-12-20,Villa Copacabana,,,,,1.7
 2025-12-20,Villa Puni,15.0,6.0,,,
-2025-12-20,Villa Rivero_M (GPRS),17.58,14.96,73.94,41.02,
+2025-12-20,Villa Rivero_M (GPRS),17.58,14.96,73.94,41.02,1.7
 2025-12-20,Villa Serrano,30.0,16.0,,,
 2025-12-20,Villa Tunari_H (GPRS),,,,,15.8
 2025-12-20,Villazon,26.0,5.4,,,
 2025-12-20,Vino Tinto,,,,,2.6
 2025-12-20,Viscachas Chirage (GPRS),8.81,7.46,83.3,73.94,0.1
-2025-12-20,Vitichi,,,,,21.8
-2025-12-20,Vivero Chimboco - SDC (GPRS),17.41,14.08,68.78,42.46,
+2025-12-20,Vitichi,29.4,9.6,,,21.8
+2025-12-20,Vivero Chimboco - SDC (GPRS),17.41,14.08,68.78,42.46,8.8
 2025-12-20,Vivero Viloma - SDC (GPRS),19.33,12.9,67.68,23.79,
-2025-12-20,Yesera Norte,,,,,4.0
-2025-12-20,Yesera Sur,29.0,,,,
+2025-12-20,Yesera Norte,28.0,15.0,,,4.0
+2025-12-20,Yesera Sur,29.0,14.0,,,
 2025-12-20,Yocalla,28.1,13.1,,,
 2025-12-20,Yotala,28.0,13.0,,,
 2025-12-20,Zudañez,30.0,9.0,,,
@@ -73225,17 +73236,17 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-21,Acasio,28.0,11.0,,,18.5
 2025-12-21,Achiri,21.0,2.5,,,1.3
 2025-12-21,Achumani,23.5,10.0,,,
-2025-12-21,Aguadas (GPRS),5.86,4.34,89.7,75.02,
+2025-12-21,Aguadas (GPRS),5.86,4.34,89.7,75.02,19.2
 2025-12-21,Aguaraycito,40.0,24.0,,,
-2025-12-21,Aiquile (GPRS),17.28,15.25,82.0,72.08,
+2025-12-21,Aiquile (GPRS),17.28,15.25,82.0,72.08,4.7
 2025-12-21,Alcantarí_Aeropuerto,23.0,10.9,,,
 2025-12-21,Alto Peñas (GPRS),6.67,4.28,90.5,60.05,
 2025-12-21,Ancoraimes,,,,,10.0
 2025-12-21,Andamarca,25.4,6.1,,,
 2025-12-21,Anzaldo_M (GPRS),14.91,13.6,95.9,82.25,2.6
-2025-12-21,Apolo_M (GPRS),18.91,18.22,86.64,68.22,
-2025-12-21,Arani,32.0,,,,0.5
-2025-12-21,Ayoma,24.3,6.1,,,
+2025-12-21,Apolo_M (GPRS),18.91,18.22,86.64,68.22,0.3
+2025-12-21,Arani,32.0,18.0,,,0.5
+2025-12-21,Ayoma,24.3,6.1,,,10.5
 2025-12-21,Azurduy,25.5,11.0,,,
 2025-12-21,Cabaña Forestal Oruro,20.5,4.8,,,
 2025-12-21,Caiza D,29.0,9.0,,,
@@ -73248,7 +73259,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-21,Capinota,28.2,14.0,,,
 2025-12-21,Carabuco,,6.0,,,2.2
 2025-12-21,Caranavi,32.5,21.0,,,
-2025-12-21,Carura_M - Guanay (GPRS),24.84,23.51,98.53,86.17,
+2025-12-21,Carura_M - Guanay (GPRS),24.84,23.51,98.53,86.17,0.2
 2025-12-21,Catacora,,,,,1.5
 2025-12-21,Cayarani,,,,,1.0
 2025-12-21,Cañas,32.0,14.0,,,
@@ -73261,8 +73272,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-21,Chirapaca,18.0,4.0,,,
 2025-12-21,Chocolatal,,,,,2.0
 2025-12-21,Chojñapata,,,,,7.0
-2025-12-21,Chua Cocani_M (GPRS),9.47,5.47,84.6,51.66,
-2025-12-21,Chuqui Chuqui,,,,,5.8
+2025-12-21,Chua Cocani_M (GPRS),9.47,5.47,84.6,51.66,0.1
+2025-12-21,Chuqui Chuqui,36.0,22.0,,,5.8
 2025-12-21,Chuquiago,32.0,10.2,,,
 2025-12-21,Chuquiaguillo_LP,,,,,0.1
 2025-12-21,Ckochas,24.1,9.1,,,5.2
@@ -73273,29 +73284,29 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-21,Colquechaca_Potosí,21.2,4.2,,,5.0
 2025-12-21,Coripata,28.5,18.5,,,
 2025-12-21,Cosapa,10.4,4.6,,,6.3
-2025-12-21,Cotagaita (GPRS),15.89,13.1,46.18,25.74,
+2025-12-21,Cotagaita (GPRS),15.89,13.1,46.18,25.74,2.4
 2025-12-21,Cotagaita Mosoj Llajta,28.0,10.0,,,
 2025-12-21,Cotagaita_H (GPRS),,,,,5.0
 2025-12-21,Covendo_M (GPRS),25.41,24.22,99.82,65.39,
 2025-12-21,Cruzpata (Escoma),,,,,3.0
-2025-12-21,Cuatro Cañadas - CEA-2 (GPRS),25.38,24.79,85.6,74.46,
+2025-12-21,Cuatro Cañadas - CEA-2 (GPRS),25.38,24.79,85.6,74.46,0.4
 2025-12-21,Cuatro Cañadas - Colonia Chihuahua (GPRS),25.58,24.92,82.0,73.12,
 2025-12-21,Culpina,25.0,11.1,,,
 2025-12-21,Culta Challapata,17.5,2.5,,,
-2025-12-21,Culta San Pedro de Totora,,,,,2.5
+2025-12-21,Culta San Pedro de Totora,18.0,3.0,,,2.5
 2025-12-21,Desaguadero_M,8.68,6.0,78.19,38.25,
 2025-12-21,El Belen,17.0,4.0,,,
 2025-12-21,El Puente_H (GPRS),,,,,1.5
 2025-12-21,El Tejar (La Paz),,,,,5.6
 2025-12-21,El Villar,30.1,17.0,,,
 2025-12-21,Emborozu,,,,,3.5
-2025-12-21,Guajara-Mirim - Guayaramerín,,,,,2.2
+2025-12-21,Guajara-Mirim - Guayaramerín,33.8,23.2,,,2.2
 2025-12-21,Guanay_H (GPRS),,,,,13.9
-2025-12-21,Guayaramerin_M (GPRS),25.99,25.25,100.0,77.13,
+2025-12-21,Guayaramerin_M (GPRS),25.99,25.25,100.0,77.13,0.3
 2025-12-21,Hichucota,13.0,1.0,,,6.6
 2025-12-21,Huancane Corapata_M (GPRS),7.05,4.95,79.12,69.8,
 2025-12-21,Huarisuyo (GPRS),7.54,3.45,87.7,46.7,
-2025-12-21,Huayllamarca,,,,,4.1
+2025-12-21,Huayllamarca,18.3,3.0,,,4.1
 2025-12-21,Huayrocondo,18.8,1.5,,,
 2025-12-21,Incachaca EPSAS,,,,,0.3
 2025-12-21,Incalacaya,,,,,5.8
@@ -73303,54 +73314,54 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-21,Isla Del Sol,15.0,8.0,,,
 2025-12-21,Isla Suriqui_M (GPRS),9.41,7.57,70.18,40.37,
 2025-12-21,Itau,,,,,6.0
-2025-12-21,Ixiamas S.(GPRS),24.9,23.6,86.9,76.1,
-2025-12-21,Ixiamas_M (GPRS),24.5,23.69,88.51,76.9,
+2025-12-21,Ixiamas S.(GPRS),24.9,23.6,86.9,76.1,76.4
+2025-12-21,Ixiamas_M (GPRS),24.5,23.69,88.51,76.9,78.0
 2025-12-21,Jesús de Machaca_M (GPRS),7.24,4.64,68.42,47.92,
 2025-12-21,Jihuacuta,,,,,17.3
 2025-12-21,Juntas,,,,,20.4
 2025-12-21,La Asunta,33.0,,,,
 2025-12-21,La Barranca  (Chuquisaca),24.0,8.0,,,
-2025-12-21,La Merced,,,,,2.5
-2025-12-21,La Torre,,,,,3.0
-2025-12-21,La Violeta,,,,,15.0
+2025-12-21,La Merced,33.0,15.0,,,2.5
+2025-12-21,La Torre,31.0,14.0,,,3.0
+2025-12-21,La Violeta,30.0,11.0,,,15.0
 2025-12-21,Laguna Colorada (GPRS),2.01,-3.5,27.83,10.48,
 2025-12-21,Laykacota,23.0,8.6,,,
 2025-12-21,Llallagua,18.2,6.0,,,
 2025-12-21,MONTERO GUABIRA CIMAR,33.0,23.0,,,
-2025-12-21,Mecapaca_M (GPRS),16.11,12.89,58.92,41.13,
+2025-12-21,Mecapaca_M (GPRS),16.11,12.89,58.92,41.13,3.2
 2025-12-21,Milluni EPSAS,,,,,2.6
 2025-12-21,Minero (Unagro),25.9,25.2,,,
 2025-12-21,Misicuni,,,,,0.1
-2025-12-21,Mizque - SDC (GPRS),17.85,15.43,85.3,77.75,
+2025-12-21,Mizque - SDC (GPRS),17.85,15.43,85.3,77.75,43.2
 2025-12-21,Mojo,25.3,6.0,,,
 2025-12-21,Muyuquiri,,,,,23.3
 2025-12-21,Okinawa I,29.0,19.0,,,
-2025-12-21,Omereque - SDC (GPRS),24.99,21.65,81.5,78.32,
+2025-12-21,Omereque - SDC (GPRS),24.99,21.65,81.5,78.32,3.1
 2025-12-21,Opoqueri,20.0,4.0,,,5.5
 2025-12-21,Oronkota PTI,30.1,14.5,,,
-2025-12-21,Padilla,,,,,3.0
-2025-12-21,Pairumani,,12.0,,,
+2025-12-21,Padilla,24.0,14.0,,,3.0
+2025-12-21,Pairumani,27.0,12.0,,,
 2025-12-21,Palca,,,,,8.1
-2025-12-21,Palca_LP,,,,,9.3
+2025-12-21,Palca_LP,23.0,7.0,,,9.3
 2025-12-21,Palos Blancos_M (GPRS),23.56,22.69,99.52,70.8,
 2025-12-21,Pampas de Lequezana,22.4,10.8,,,
 2025-12-21,Paracti,,,,,10.0
 2025-12-21,Pasankeri ,,,,,1.5
-2025-12-21,Patacamaya Iniaf (GPRS),7.0,4.7,66.8,40.0,
+2025-12-21,Patacamaya Iniaf (GPRS),7.0,4.7,66.8,40.0,0.6
 2025-12-21,Peña Amarilla_H (SAT),,,,,0.2
 2025-12-21,Pico de loro_H- SDC (GPRS),,,,,1.5
 2025-12-21,Pinos Sud,,,,,5.0
 2025-12-21,Pocohota - Jalsuri,,,,,2.1
-2025-12-21,Pocona - SDC (GPRS),17.69,15.38,71.63,56.53,
+2025-12-21,Pocona - SDC (GPRS),17.69,15.38,71.63,56.53,3.0
 2025-12-21,Pojo - SDC (GPRS),17.41,16.04,89.4,82.4,0.1
 2025-12-21,Porco,20.0,7.0,,,1.0
 2025-12-21,Porvenir_H (SAT),,,,,0.2
 2025-12-21,Potolo,,,,,6.0
-2025-12-21,Potosi Los Pinos,,,,,0.2
+2025-12-21,Potosi Los Pinos,19.7,4.5,,,0.2
 2025-12-21,Presa Misicuni (GPRS),9.26,7.57,86.6,63.34,0.6
 2025-12-21,Puente Abra_H- SDC (GPRS),,,,,0.1
-2025-12-21,Puna,,,,,1.5
-2025-12-21,Putucuni Calientes (GPRS),6.51,4.99,93.5,81.7,
+2025-12-21,Puna,18.0,5.8,,,1.5
+2025-12-21,Putucuni Calientes (GPRS),6.51,4.99,93.5,81.7,6.3
 2025-12-21,Quetenas (GPRS),5.01,3.06,14.72,5.5,
 2025-12-21,Ravelo,22.0,8.0,,,
 2025-12-21,Ravelo_M (GPRS),,,247.6,247.6,
@@ -73359,80 +73370,80 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-21,Río Chilenas (GPRS),17.41,-3.52,54.93,10.15,
 2025-12-21,Sacabaya,22.5,3.0,,,3.3
 2025-12-21,Sacaca,20.8,4.9,,,
-2025-12-21,Sacacani_M (GPRS),8.93,4.52,72.29,53.1,
+2025-12-21,Sacacani_M (GPRS),8.93,4.52,72.29,53.1,0.6
 2025-12-21,Salinas Iniaf (GPRS),12.2,9.1,15.4,10.8,
 2025-12-21,Salla,,,,,2.2
 2025-12-21,Salo_M (GPRS),12.39,3.94,43.32,15.86,
-2025-12-21,Samasa,,,,,12.8
+2025-12-21,Samasa,23.2,7.2,,,12.8
 2025-12-21,San Andres,30.0,18.0,,,4.3
 2025-12-21,San Andres de Machaca_M (GPRS),,,79.29,20.22,2.2
 2025-12-21,San Antonio,,,,,2.0
 2025-12-21,San Antonio - Los Ángeles (GPRS),25.61,25.09,94.0,88.5,
 2025-12-21,San Benito,22.0,12.0,,,5.0
-2025-12-21,San Buenaventura_M (GPRS),24.67,23.31,99.41,71.32,
+2025-12-21,San Buenaventura_M (GPRS),24.67,23.31,99.41,71.32,5.2
 2025-12-21,San Calixto,18.2,8.0,,,
-2025-12-21,San Jacinto Sud,,,,,1.0
-2025-12-21,San Jacinto_M (GPRS),19.97,17.83,74.79,51.52,
+2025-12-21,San Jacinto Sud,33.0,17.0,,,1.0
+2025-12-21,San Jacinto_M (GPRS),19.97,17.83,74.79,51.52,8.7
 2025-12-21,San Juan de Yapacaní,,,,,1.6
 2025-12-21,San Julian - Comunidad Los Angeles (GPRS),25.74,25.09,83.6,69.24,
-2025-12-21,San Julian - Nucleo 32 (GPRS),26.66,25.74,85.8,75.96,
-2025-12-21,San Lucas,,,,,2.5
+2025-12-21,San Julian - Nucleo 32 (GPRS),26.66,25.74,85.8,75.96,3.4
+2025-12-21,San Lucas,25.0,16.0,,,2.5
 2025-12-21,San Martin,20.1,2.0,,,3.0
 2025-12-21,San Pablo de Lipez,17.0,2.0,,,
 2025-12-21,San Pablo de Lipez (GPRS),7.73,3.63,36.93,11.83,
 2025-12-21,San Pedro - Río Victoria (GPRS),25.41,25.07,88.2,77.95,0.2
-2025-12-21,San Pedro de Buena Vista,,,,,15.0
+2025-12-21,San Pedro de Buena Vista,29.0,10.0,,,15.0
 2025-12-21,San Pedro de Buena Vista (GPRS),17.2,14.92,76.72,63.75,0.3
-2025-12-21,San Pedro de Macha,,,,,10.2
+2025-12-21,San Pedro de Macha,27.0,5.0,,,10.2
 2025-12-21,San Pedro de Tiquina_M (GPRS),9.51,7.83,63.59,55.71,
 2025-12-21,Santa Cruz SENAMHI,,,,,0.5
 2025-12-21,Santiago de Huata,19.0,2.0,,,
 2025-12-21,Santiago de Machaca,,,,,4.5
 2025-12-21,Sara Ana,35.0,21.0,,,
-2025-12-21,Sarco,,,,,5.1
+2025-12-21,Sarco,27.0,14.5,,,5.1
 2025-12-21,Sella Quebrada,29.0,15.0,,,
 2025-12-21,Senkata-D8,,,,,9.4
 2025-12-21,Serranía Acheral,,,,,6.5
 2025-12-21,Sorata,28.0,10.0,,,
 2025-12-21,Sucre SENAMHI,26.8,14.4,,,
 2025-12-21,Sultaca_M (GPRS),10.86,9.04,69.63,22.1,
-2025-12-21,Sunjani (GPRS),5.5,4.51,88.4,75.59,
+2025-12-21,Sunjani (GPRS),5.5,4.51,88.4,75.59,0.3
 2025-12-21,Talula_Tako Tako,27.0,10.0,,,
 2025-12-21,Tarabuco,15.1,11.5,,,
-2025-12-21,Tarapaya,,,,,0.6
-2025-12-21,Tarata,,,,,4.0
-2025-12-21,Templo (GPRS),6.64,4.88,85.8,70.86,
+2025-12-21,Tarapaya,26.8,6.0,,,0.6
+2025-12-21,Tarata,26.0,13.5,,,4.0
+2025-12-21,Templo (GPRS),6.64,4.88,85.8,70.86,0.7
 2025-12-21,Temporal - SDC (GPRS),16.74,15.43,29.62,0.11,
 2025-12-21,Tinguipaya,24.2,6.4,,,
 2025-12-21,Tiraque,23.0,8.0,,,10.5
 2025-12-21,Tiraque_M (GPRS),12.1,10.9,90.4,76.07,0.3
 2025-12-21,Todos Santos_Or,20.5,4.0,,,
-2025-12-21,Toledo (GPRS),8.02,5.27,80.8,51.08,
+2025-12-21,Toledo (GPRS),8.02,5.27,80.8,51.08,14.7
 2025-12-21,Toma Ravelo_M (GPRS),,,90.5,42.95,
 2025-12-21,Tomave,24.5,7.0,,,
-2025-12-21,Toralapa Iniaf (GPRS),9.4,7.2,94.3,87.6,
+2025-12-21,Toralapa Iniaf (GPRS),9.4,7.2,94.3,87.6,2.2
 2025-12-21,Totora Qhocha_M,9.86,8.42,92.8,85.4,0.2
 2025-12-21,Totora i_M (GPRS),11.45,9.1,35.58,20.06,
-2025-12-21,Trancas,,,,,5.0
+2025-12-21,Trancas,24.0,19.0,,,5.0
 2025-12-21,Tucumillas,27.0,12.0,,,
 2025-12-21,Tuni EPSAS,,,,,1.5
 2025-12-21,Tupiza,29.2,11.6,,,
-2025-12-21,Turumayo,,,,,1.4
+2025-12-21,Turumayo,31.0,16.0,,,1.4
 2025-12-21,Uyuni,22.3,6.0,,,
-2025-12-21,Viacha_M (GPRS),8.33,4.86,68.48,52.79,
-2025-12-21,Vila Vila - SDC (GPRS),16.18,14.9,74.33,47.78,
+2025-12-21,Viacha_M (GPRS),8.33,4.86,68.48,52.79,1.5
+2025-12-21,Vila Vila - SDC (GPRS),16.18,14.9,74.33,47.78,2.5
 2025-12-21,Villa Puni,14.5,5.5,,,18.5
 2025-12-21,Villa Rivero_M (GPRS),15.27,13.53,99.69,82.99,0.7
 2025-12-21,Villa Serrano,31.0,16.2,,,
 2025-12-21,Villa Tunari_H (GPRS),,,,,0.1
-2025-12-21,Villazon,,,,,17.1
+2025-12-21,Villazon,26.6,7.3,,,17.1
 2025-12-21,Vino Tinto,,,,,0.5
 2025-12-21,Viscachas Chirage (GPRS),7.09,6.32,91.8,66.27,0.1
 2025-12-21,Vitichi,26.8,8.4,,,
-2025-12-21,Vivero Chimboco - SDC (GPRS),16.86,14.91,94.5,61.52,
-2025-12-21,Vivero Viloma - SDC (GPRS),18.78,15.01,54.64,0.19,
+2025-12-21,Vivero Chimboco - SDC (GPRS),16.86,14.91,94.5,61.52,3.6
+2025-12-21,Vivero Viloma - SDC (GPRS),18.78,15.01,54.64,0.19,21.1
 2025-12-21,Yesera Norte,26.0,15.0,,,
-2025-12-21,Yesera Sur,28.0,,,,
+2025-12-21,Yesera Sur,28.0,12.0,,,
 2025-12-21,Yocalla,26.3,14.2,,,3.4
 2025-12-21,Yotala,25.0,10.0,,,
 2025-12-21,Zudañez,30.0,14.0,,,
@@ -73445,16 +73456,16 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,Achocalla,,,,,11.7
 2025-12-22,Achumani,26.0,9.0,,,
 2025-12-22,Aguadas (GPRS),7.22,5.67,89.0,62.69,
-2025-12-22,Aguaraycito,30.0,22.0,,,
+2025-12-22,Aguaraycito,30.0,22.0,,,14.0
 2025-12-22,Aiquile (GPRS),19.23,15.17,94.3,91.9,
-2025-12-22,Alcantarí_Aeropuerto,,,,,13.8
+2025-12-22,Alcantarí_Aeropuerto,17.8,10.6,,,13.8
 2025-12-22,Alto Peñas (GPRS),8.23,4.45,76.23,17.92,
 2025-12-22,Andamarca,24.0,4.0,,,
 2025-12-22,Anzaldo,,,,,20.7
 2025-12-22,Anzaldo_M (GPRS),13.61,11.72,99.68,82.63,
 2025-12-22,Apolo_M (GPRS),18.19,17.0,99.52,71.86,
-2025-12-22,Arani,22.0,,,,6.1
-2025-12-22,Ayoma,24.2,8.3,,,
+2025-12-22,Arani,22.0,13.0,,,6.1
+2025-12-22,Ayoma,24.2,8.3,,,0.5
 2025-12-22,Azurduy,25.0,11.0,,,
 2025-12-22,Cabaña Forestal Oruro,22.1,5.2,,,
 2025-12-22,Cachimayu,,,,,7.8
@@ -73468,9 +73479,9 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,Carabuco,,4.9,,,
 2025-12-22,Caranavi,33.5,20.5,,,
 2025-12-22,Caranavi_H (GPRS),,,,,0.7
-2025-12-22,Carura_M - Guanay (GPRS),23.46,22.45,98.36,97.19,
+2025-12-22,Carura_M - Guanay (GPRS),23.46,22.45,98.36,97.19,0.3
 2025-12-22,Cayarani,,,,,6.8
-2025-12-22,Cañas,,,,,24.0
+2025-12-22,Cañas,34.0,15.0,,,24.0
 2025-12-22,Chacala Iniaf (GPRS),6.4,3.2,11.9,7.6,
 2025-12-22,Chaqui,18.4,7.9,,,1.4
 2025-12-22,Chillca,19.0,1.2,,,
@@ -73513,7 +73524,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,Entre Rios (TJA),,,,,82.0
 2025-12-22,Guajara-Mirim - Guayaramerín,34.0,24.0,,,
 2025-12-22,Guanay_H (GPRS),,,,,16.4
-2025-12-22,Guayaramerin_M (GPRS),26.2,24.68,99.53,74.5,
+2025-12-22,Guayaramerin_M (GPRS),26.2,24.68,99.53,74.5,6.1
 2025-12-22,Hichucota,14.0,2.0,,,
 2025-12-22,Huancane Corapata_M (GPRS),7.12,3.38,91.1,37.02,
 2025-12-22,Huarisuyo (GPRS),4.35,0.1,97.4,22.68,
@@ -73526,37 +73537,37 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,Isla Suriqui_M (GPRS),8.88,7.83,66.14,44.45,
 2025-12-22,Itau,,,,,2.0
 2025-12-22,Ixiamas S.(GPRS),24.8,23.5,99.9,78.4,0.2
-2025-12-22,Ixiamas_M (GPRS),23.91,22.28,98.95,74.79,
+2025-12-22,Ixiamas_M (GPRS),23.91,22.28,98.95,74.79,2.1
 2025-12-22,Jesús de Machaca_M (GPRS),3.08,-2.47,76.67,15.0,
 2025-12-22,Jihuacuta,,,,,14.0
 2025-12-22,La Asunta,34.0,,,,
-2025-12-22,La Barranca  (Chuquisaca),,,,,4.0
+2025-12-22,La Barranca  (Chuquisaca),23.0,3.0,,,4.0
 2025-12-22,La Merced,30.0,17.0,,,
 2025-12-22,La Torre,31.0,14.0,,,
-2025-12-22,La Violeta,,,,,14.0
+2025-12-22,La Violeta,29.0,13.0,,,14.0
 2025-12-22,Laguna Colorada (GPRS),2.11,-4.39,33.01,3.25,
-2025-12-22,Laykacota,,,,,2.2
+2025-12-22,Laykacota,23.8,7.5,,,2.2
 2025-12-22,Llallagua,18.0,8.0,,,
 2025-12-22,MONTERO GUABIRA CIMAR,30.0,19.0,,,
 2025-12-22,Mataral,,,,,18.6
 2025-12-22,Mecapaca,,,,,3.1
 2025-12-22,Mecapaca_M (GPRS),13.19,10.89,70.94,41.87,
 2025-12-22,Milluni EPSAS,,,,,2.9
-2025-12-22,Minero (Unagro),,,,,67.2
-2025-12-22,Mizque - SDC (GPRS),19.49,14.14,94.5,92.8,
+2025-12-22,Minero (Unagro),26.8,23.8,,,67.2
+2025-12-22,Mizque - SDC (GPRS),19.49,14.14,94.5,92.8,0.2
 2025-12-22,Mojo,23.2,7.0,,,5.0
 2025-12-22,Narvaez,,,,,10.0
 2025-12-22,Nuevo Mundo,,,,,8.3
 2025-12-22,Okinawa I,28.0,18.0,,,10.2
 2025-12-22,Omereque - SDC (GPRS),25.37,23.29,94.4,86.1,1.1
-2025-12-22,Opoqueri,,5.0,,,
+2025-12-22,Opoqueri,23.0,5.0,,,
 2025-12-22,Oronkota PTI,29.2,16.3,,,
 2025-12-22,"PLM-T4, Pura pura",,,,,5.0
-2025-12-22,Padilla,,,,,6.0
-2025-12-22,Pairumani,,12.0,,,
+2025-12-22,Padilla,22.0,13.0,,,6.0
+2025-12-22,Pairumani,27.0,12.0,,,
 2025-12-22,Pajonal,,,,,82.0
 2025-12-22,Palca,,,,,1.2
-2025-12-22,Palca_LP,,,,,0.7
+2025-12-22,Palca_LP,26.0,7.0,,,0.7
 2025-12-22,Palos Blancos_M (GPRS),24.54,24.22,99.99,87.54,
 2025-12-22,Pampas de Lequezana,20.8,12.5,,,
 2025-12-22,Paracti,,,,,2.5
@@ -73570,14 +73581,14 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,Porvenir - PSM,,,,,1.8
 2025-12-22,Porvenir_H (SAT),,,,,0.2
 2025-12-22,Potolo,,,,,8.0
-2025-12-22,Potosi Los Pinos,,,,,10.0
+2025-12-22,Potosi Los Pinos,19.2,6.0,,,10.0
 2025-12-22,Presa Misicuni (GPRS),8.94,7.81,91.8,67.14,
 2025-12-22,Puente Sucre,,,,,4.5
-2025-12-22,Puna,,,,,15.4
+2025-12-22,Puna,17.1,4.9,,,15.4
 2025-12-22,Punilla,,,,,6.4
 2025-12-22,Putucuni Calientes (GPRS),5.73,3.88,92.3,55.95,
 2025-12-22,Quetenas (GPRS),4.97,1.95,13.64,2.12,
-2025-12-22,Ravelo,,,,,4.5
+2025-12-22,Ravelo,19.0,9.0,,,4.5
 2025-12-22,Ravelo_M (GPRS),,,247.6,247.6,
 2025-12-22,Redencion Pampa,29.0,13.0,,,
 2025-12-22,Riberalta_H (GPRS),,,,,28.2
@@ -73596,35 +73607,36 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,San Benito,21.0,13.0,,,6.0
 2025-12-22,San Buenaventura_M (GPRS),25.33,24.35,99.86,80.43,0.3
 2025-12-22,San Calixto,21.0,7.8,,,1.0
-2025-12-22,San Jacinto Sud,,,,,11.0
+2025-12-22,San Jacinto Sud,30.0,17.0,,,11.0
 2025-12-22,San Jacinto_M (GPRS),19.7,18.74,96.9,64.66,
 2025-12-22,San Josecito,,,,,6.0
 2025-12-22,San Juan de Yapacaní,,,,,60.8
 2025-12-22,San Julian - Comunidad Los Angeles (GPRS),26.51,25.87,100.0,84.6,0.1
 2025-12-22,San Julian - Nucleo 32 (GPRS),27.25,26.14,100.0,95.7,5.8
-2025-12-22,San Lucas,,,,,7.0
+2025-12-22,San Lucas,23.0,12.5,,,7.0
 2025-12-22,San Martin,22.0,4.0,,,
 2025-12-22,San Pablo de Lipez,17.2,3.1,,,
 2025-12-22,San Pablo de Lipez (GPRS),7.63,4.81,41.84,8.27,
 2025-12-22,San Pedro - Río Victoria (GPRS),26.94,26.49,93.7,91.6,3.8
-2025-12-22,San Pedro de Buena Vista,,,,,0.5
-2025-12-22,San Pedro de Buena Vista (GPRS),15.78,11.84,90.1,74.42,
+2025-12-22,San Pedro de Buena Vista,28.0,11.4,,,0.5
+2025-12-22,San Pedro de Buena Vista (GPRS),15.78,11.84,90.1,74.42,0.1
 2025-12-22,San Pedro de Macha,21.0,3.0,,,
 2025-12-22,San Pedro de Tiquina_M (GPRS),9.0,6.0,62.81,49.91,
 2025-12-22,Santiago de Huata,20.0,3.0,,,
 2025-12-22,Sara Ana,36.0,24.0,,,1.0
-2025-12-22,Sarco,,,,,13.4
+2025-12-22,Sarco,26.0,13.3,,,13.4
 2025-12-22,Saykan Perulas,,,,,12.5
 2025-12-22,Sella Quebrada,25.0,15.0,,,
 2025-12-22,Sena_H (SAT),,,,,0.6
 2025-12-22,Sopachuy,,,,,2.8
 2025-12-22,Sorata,26.0,10.0,,,
-2025-12-22,Sucre SENAMHI,,,,,3.8
+2025-12-22,Sucre SENAMHI,21.0,13.0,,,3.8
 2025-12-22,Sultaca_M (GPRS),9.31,7.84,84.94,56.97,
 2025-12-22,Sunjani (GPRS),7.67,6.39,89.8,57.83,
-2025-12-22,Talula_Tako Tako,,,,,20.5
+2025-12-22,Talula_Tako Tako,20.5,11.0,,,20.5
 2025-12-22,Tarabuco,14.1,9.3,,,
-2025-12-22,Tarapaya,,,,,6.5
+2025-12-22,Tarapaya,23.8,8.1,,,6.5
+2025-12-22,Tarata,22.0,12.8,,,
 2025-12-22,Templo (GPRS),6.53,4.79,94.2,42.8,
 2025-12-22,Temporal - SDC (GPRS),17.91,11.85,98.3,72.34,
 2025-12-22,Terrazas de Achumani,,,,,5.2
@@ -73643,14 +73655,14 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,Tuni EPSAS,,,,,8.1
 2025-12-22,Tupiza,28.0,12.0,,,
 2025-12-22,Tupiza_1_H (GPRS),,,,,6.3
-2025-12-22,Turumayo,,,,,2.3
+2025-12-22,Turumayo,29.0,16.0,,,2.3
 2025-12-22,Uyuni,21.0,7.2,,,
 2025-12-22,Viacha_M (GPRS),5.12,2.37,74.98,42.52,
 2025-12-22,Vila Vila - SDC (GPRS),14.83,13.63,89.1,81.8,
 2025-12-22,Villa Alcala,,,,,29.0
 2025-12-22,Villa Puni,19.5,5.0,,,
 2025-12-22,Villa Rivero_M (GPRS),16.96,13.61,99.68,93.53,
-2025-12-22,Villa Serrano,,,,,6.0
+2025-12-22,Villa Serrano,24.0,15.0,,,6.0
 2025-12-22,Villa Tunari_H (GPRS),,,,,0.5
 2025-12-22,Villazon,23.1,1.3,,,
 2025-12-22,Vino Tinto,,,,,0.1
@@ -73658,11 +73670,11 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-22,Vitichi,27.6,4.8,,,
 2025-12-22,Vivero Chimboco - SDC (GPRS),16.41,13.75,93.8,68.43,
 2025-12-22,Vivero Viloma - SDC (GPRS),18.28,13.25,99.2,66.23,
-2025-12-22,Yesera Norte,,,,,2.0
-2025-12-22,Yesera Sur,24.0,,,,
+2025-12-22,Yesera Norte,20.0,15.0,,,2.0
+2025-12-22,Yesera Sur,24.0,10.0,,,
 2025-12-22,Yocalla,29.4,13.1,,,
 2025-12-22,Yotala,22.0,14.0,,,
-2025-12-22,Zudañez,,,,,5.7
+2025-12-22,Zudañez,25.0,14.0,,,5.7
 2025-12-22,Ñoquejza,19.8,8.2,,,
 2025-12-22,Ñucchu,,,,,8.0
 2025-12-23, Paniagua_M (GPRS),22.1,21.15,99.63,81.52,0.8
@@ -73671,7 +73683,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,Acasio,27.0,16.0,,,
 2025-12-23,Achiri,20.5,-2.5,,,
 2025-12-23,Achumani,27.0,9.5,,,
-2025-12-23,Aguadas (GPRS),6.58,5.9,76.99,43.03,
+2025-12-23,Aguadas (GPRS),6.58,5.9,76.99,43.03,1.2
 2025-12-23,Aguaraycito,37.0,24.0,,,
 2025-12-23,Aiquile (GPRS),15.26,13.03,93.9,52.16,
 2025-12-23,Alcantarí_Aeropuerto,22.4,9.3,,,
@@ -73679,14 +73691,14 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,Andamarca,24.4,2.1,,,
 2025-12-23,Anzaldo,,,,,24.3
 2025-12-23,Anzaldo_M (GPRS),11.89,10.17,74.6,46.79,
-2025-12-23,Apolo_M (GPRS),18.43,17.25,85.4,53.21,
-2025-12-23,Arani,30.0,,,,
+2025-12-23,Apolo_M (GPRS),18.43,17.25,85.4,53.21,20.6
+2025-12-23,Arani,30.0,18.0,,,
 2025-12-23,Ayoma,25.1,5.0,,,
 2025-12-23,Azurduy,24.0,10.0,,,
 2025-12-23,Cabaña Forestal Oruro,22.8,2.5,,,
 2025-12-23,Caiza D,27.2,8.0,,,5.3
 2025-12-23,Camargo_H (GPRS),,,,,0.6
-2025-12-23,Camargo_M (GPRS),18.28,17.08,47.03,28.48,
+2025-12-23,Camargo_M (GPRS),18.28,17.08,47.03,28.48,0.6
 2025-12-23,Camata,31.0,18.0,,,
 2025-12-23,Campamento Villa Tunari,,,,,85.0
 2025-12-23,Campanario,19.5,5.5,,,
@@ -73722,7 +73734,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,Cosapa,12.2,5.5,,,
 2025-12-23,Cotagaita (GPRS),18.8,17.54,55.16,29.99,
 2025-12-23,Cotagaita Mosoj Llajta,28.0,15.0,,,
-2025-12-23,Covendo_M (GPRS),24.2,23.36,96.82,68.16,
+2025-12-23,Covendo_M (GPRS),24.2,23.36,96.82,68.16,6.6
 2025-12-23,Cruzpata (Escoma),,,,,3.5
 2025-12-23,Cuatro Cañadas - CEA-2 (GPRS),24.17,23.93,100.0,99.5,24.4
 2025-12-23,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.4,24.08,100.0,100.0,11.2
@@ -73732,11 +73744,11 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,Desaguadero_M,7.5,2.43,48.25,12.12,
 2025-12-23,El Belen,19.0,0.0,,,
 2025-12-23,El Puente_H (GPRS),,,,,0.5
-2025-12-23,El Villar,23.1,13.0,,,
+2025-12-23,El Villar,23.1,13.0,,,19.5
 2025-12-23,Emborozu,,,,,3.0
-2025-12-23,Guajara-Mirim - Guayaramerín,,,,,19.3
+2025-12-23,Guajara-Mirim - Guayaramerín,29.4,23.4,,,19.3
 2025-12-23,Guanay_H (GPRS),,,,,1.3
-2025-12-23,Guayaramerin_M (GPRS),24.29,24.01,100.0,92.2,
+2025-12-23,Guayaramerin_M (GPRS),24.29,24.01,100.0,92.2,34.6
 2025-12-23,Hichucota,16.0,1.0,,,
 2025-12-23,Huancane Corapata_M (GPRS),7.96,0.03,63.92,21.78,
 2025-12-23,Huarisuyo (GPRS),4.37,0.37,64.32,27.26,
@@ -73752,42 +73764,43 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,Juntas,,,,,0.2
 2025-12-23,La Asunta,33.0,,,,
 2025-12-23,La Asunta_H (GPRS),,,,,0.1
-2025-12-23,La Barranca  (Chuquisaca),,,,,18.5
+2025-12-23,La Barranca  (Chuquisaca),23.0,2.0,,,18.5
 2025-12-23,La Merced,31.0,18.0,,,
 2025-12-23,La Torre,30.2,13.0,,,
+2025-12-23,La Violeta,29.0,15.0,,,
 2025-12-23,Laguna Colorada (GPRS),-1.94,-6.7,34.39,10.05,
 2025-12-23,Laykacota,23.8,8.0,,,
 2025-12-23,Llallagua,19.1,6.0,,,
-2025-12-23,MONTERO GUABIRA CIMAR,,,,,84.0
+2025-12-23,MONTERO GUABIRA CIMAR,27.0,20.0,,,84.0
 2025-12-23,Mecapaca_M (GPRS),15.37,12.6,92.34,30.78,
-2025-12-23,Minero (Unagro),,,,,45.6
+2025-12-23,Minero (Unagro),28.7,23.8,,,45.6
 2025-12-23,Misicuni,,,,,0.5
 2025-12-23,Mizque - SDC (GPRS),15.04,13.73,94.8,62.71,
 2025-12-23,Mojo,26.0,6.2,,,1.3
 2025-12-23,Okinawa I,28.0,19.0,,,23.4
 2025-12-23,Omereque - SDC (GPRS),20.74,18.02,92.2,88.8,
 2025-12-23,Opoqueri,22.0,0.0,,,
-2025-12-23,Oronkota PTI,,,,,1.2
-2025-12-23,Padilla,,,,,7.5
-2025-12-23,Pairumani,,11.0,,,27.4
+2025-12-23,Oronkota PTI,31.2,19.8,,,1.2
+2025-12-23,Padilla,24.0,14.0,,,7.5
+2025-12-23,Pairumani,26.0,11.0,,,27.4
 2025-12-23,Palca_LP,27.0,8.0,,,
-2025-12-23,Palos Blancos_M (GPRS),23.94,23.21,99.92,57.45,
+2025-12-23,Palos Blancos_M (GPRS),23.94,23.21,99.92,57.45,3.3
 2025-12-23,Pampas de Lequezana,22.5,10.1,,,
 2025-12-23,Paracti,,,,,6.0
 2025-12-23,Patacamaya Iniaf (GPRS),7.2,2.2,40.3,11.2,
 2025-12-23,Peña Amarilla_H (SAT),,,,,7.0
 2025-12-23,Pico de loro_H- SDC (GPRS),,,,,0.2
-2025-12-23,Pocona - SDC (GPRS),14.15,12.25,91.0,54.68,
+2025-12-23,Pocona - SDC (GPRS),14.15,12.25,91.0,54.68,0.6
 2025-12-23,Pojo - SDC (GPRS),16.04,14.72,80.6,57.69,
 2025-12-23,Porco,22.0,5.0,,,
 2025-12-23,Porvenir - PSM,,,,,3.6
 2025-12-23,Porvenir_H (SAT),,,,,0.4
 2025-12-23,Potolo,,,,,3.0
 2025-12-23,Potosi Los Pinos,22.0,4.0,,,
-2025-12-23,Presa Misicuni (GPRS),9.19,8.32,86.9,45.19,
+2025-12-23,Presa Misicuni (GPRS),9.19,8.32,86.9,45.19,1.0
 2025-12-23,Puente Abra_H- SDC (GPRS),,,,,0.2
 2025-12-23,Puna,20.0,6.0,,,
-2025-12-23,Putucuni Calientes (GPRS),5.78,4.32,91.6,69.09,
+2025-12-23,Putucuni Calientes (GPRS),5.78,4.32,91.6,69.09,7.8
 2025-12-23,Quetenas (GPRS),2.92,-1.92,16.99,10.1,
 2025-12-23,Ravelo,21.0,5.0,,,
 2025-12-23,Ravelo_M (GPRS),,,247.6,247.6,
@@ -73816,39 +73829,41 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,San Juan de Yapacaní,,,,,55.2
 2025-12-23,San Julian,,,,,40.0
 2025-12-23,San Julian - Comunidad Los Angeles (GPRS),24.5,23.97,98.5,91.5,0.1
-2025-12-23,San Julian - Nucleo 32 (GPRS),25.17,24.7,94.7,86.0,
+2025-12-23,San Julian - Nucleo 32 (GPRS),25.17,24.7,94.7,86.0,21.4
 2025-12-23,San Lucas,28.0,16.0,,,
 2025-12-23,San Martin,23.0,1.0,,,
 2025-12-23,San Pablo de Lipez,18.0,2.0,,,
 2025-12-23,San Pablo de Lipez (GPRS),7.13,1.67,42.15,24.0,
 2025-12-23,San Pedro - Río Victoria (GPRS),25.01,24.67,88.6,84.0,
 2025-12-23,San Pedro de Buena Vista,26.8,14.8,,,
-2025-12-23,San Pedro de Buena Vista (GPRS),14.19,12.65,84.2,55.44,
+2025-12-23,San Pedro de Buena Vista (GPRS),14.19,12.65,84.2,55.44,5.7
 2025-12-23,San Pedro de Macha,22.0,5.0,,,
 2025-12-23,San Pedro de Tiquina_M (GPRS),9.86,7.37,55.24,35.3,
 2025-12-23,Santiago de Huata,20.0,2.0,,,
 2025-12-23,Sara Ana,37.0,23.0,,,
+2025-12-23,Sarco,29.0,13.7,,,
 2025-12-23,Sella Quebrada,26.0,15.0,,,
 2025-12-23,Sena_H (SAT),,,,,0.4
 2025-12-23,Sopachuy,,,,,7.0
 2025-12-23,Sorata,27.0,9.0,,,
 2025-12-23,Sucre SENAMHI,25.0,12.0,,,
 2025-12-23,Sultaca_M (GPRS),9.41,8.53,71.99,30.85,
-2025-12-23,Sunjani (GPRS),6.54,5.7,81.6,53.51,
+2025-12-23,Sunjani (GPRS),6.54,5.7,81.6,53.51,3.7
 2025-12-23,Talula_Tako Tako,24.6,8.0,,,
 2025-12-23,Tarabuco,14.2,8.3,,,
 2025-12-23,Tarapaya,26.7,7.0,,,
-2025-12-23,Templo (GPRS),5.88,4.22,83.5,57.37,
+2025-12-23,Tarata,27.5,12.2,,,
+2025-12-23,Templo (GPRS),5.88,4.22,83.5,57.37,4.6
 2025-12-23,Temporal - SDC (GPRS),15.77,14.55,60.81,0.27,
 2025-12-23,Tinguipaya,22.1,6.3,,,
 2025-12-23,Tiraque,24.0,8.0,,,
-2025-12-23,Tiraque_M (GPRS),10.73,9.88,80.5,54.52,
+2025-12-23,Tiraque_M (GPRS),10.73,9.88,80.5,54.52,0.6
 2025-12-23,Todos Santos_Or,17.5,6.5,,,
 2025-12-23,Toledo (GPRS),6.17,-0.46,39.77,10.44,
 2025-12-23,Toma Ravelo_M (GPRS),,,82.7,43.64,
 2025-12-23,Tomave,25.1,-0.5,,,
-2025-12-23,Toralapa Iniaf (GPRS),9.0,7.5,85.5,73.2,
-2025-12-23,Totora Qhocha_M,7.64,6.91,84.7,70.21,
+2025-12-23,Toralapa Iniaf (GPRS),9.0,7.5,85.5,73.2,6.4
+2025-12-23,Totora Qhocha_M,7.64,6.91,84.7,70.21,1.6
 2025-12-23,Totora i_M (GPRS),16.54,15.05,53.4,25.09,
 2025-12-23,Trancas,20.0,17.0,,,
 2025-12-23,Tucumillas,30.0,12.0,,,
@@ -73856,7 +73871,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,Turumayo,30.0,16.0,,,
 2025-12-23,Uyuni,21.1,2.5,,,
 2025-12-23,Viacha_M (GPRS),8.32,2.11,53.89,22.41,
-2025-12-23,Vila Vila - SDC (GPRS),13.62,12.29,86.5,56.94,
+2025-12-23,Vila Vila - SDC (GPRS),13.62,12.29,86.5,56.94,0.3
 2025-12-23,Villa Alcala,,,,,13.0
 2025-12-23,Villa Puni,17.0,4.5,,,
 2025-12-23,Villa Rivero_M (GPRS),13.59,12.36,87.5,45.84,
@@ -73866,9 +73881,9 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-23,Viscachas Chirage (GPRS),7.67,6.36,83.6,58.22,0.1
 2025-12-23,Vitichi,30.2,10.4,,,
 2025-12-23,Vivero Chimboco - SDC (GPRS),16.25,15.07,72.89,52.25,
-2025-12-23,Vivero Viloma - SDC (GPRS),16.07,14.72,73.39,18.68,
-2025-12-23,Yesera Norte,,,,,27.0
-2025-12-23,Yesera Sur,20.0,,,,
+2025-12-23,Vivero Viloma - SDC (GPRS),16.07,14.72,73.39,18.68,0.1
+2025-12-23,Yesera Norte,24.0,15.5,,,27.0
+2025-12-23,Yesera Sur,20.0,13.0,,,
 2025-12-23,Yocalla,28.1,12.2,,,
 2025-12-23,Yotala,27.0,10.0,,,
 2025-12-23,Zudañez,27.0,14.0,,,
@@ -73881,28 +73896,28 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Achumani,20.0,9.0,,,
 2025-12-24,Aguadas (GPRS),8.04,6.25,87.8,61.28,9.8
 2025-12-24,Aguaraycito,37.0,23.0,,,
-2025-12-24,Aiquile (GPRS),18.32,17.06,79.22,60.44,
+2025-12-24,Aiquile (GPRS),18.32,17.06,79.22,60.44,7.7
 2025-12-24,Alcantarí_Aeropuerto,20.8,11.3,,,
 2025-12-24,Alto Peñas (GPRS),6.48,5.48,84.9,43.84,
 2025-12-24,Ancocala - Laja,,,,,0.3
 2025-12-24,Andamarca,25.0,3.0,,,
 2025-12-24,Anzaldo,,,,,3.4
-2025-12-24,Anzaldo_M (GPRS),13.72,12.54,90.35,73.31,
+2025-12-24,Anzaldo_M (GPRS),13.72,12.54,90.35,73.31,12.7
 2025-12-24,Apolo_M (GPRS),19.56,18.59,96.46,83.01,0.2
-2025-12-24,Arani,25.0,,,,
+2025-12-24,Arani,25.0,11.0,,,
 2025-12-24,Ayoma,19.3,9.3,,,
 2025-12-24,Azurduy,22.0,9.0,,,
 2025-12-24,Cabaña Forestal Oruro,19.3,8.9,,,
 2025-12-24,Caiza D,29.0,9.0,,,
 2025-12-24,Calachaka Jahuira,,,,,3.9
 2025-12-24,Camargo_M (GPRS),18.25,16.49,58.78,31.91,
-2025-12-24,Camata,,,,,7.8
+2025-12-24,Camata,26.0,16.0,,,7.8
 2025-12-24,Campanario,23.5,6.0,,,
 2025-12-24,Capinota,27.0,13.5,,,
 2025-12-24,Carabuco,,6.9,,,
 2025-12-24,Caranavi,34.0,20.5,,,
 2025-12-24,Caranavi_H (GPRS),,,,,0.4
-2025-12-24,Carura_M - Guanay (GPRS),23.58,22.78,98.47,87.0,
+2025-12-24,Carura_M - Guanay (GPRS),23.58,22.78,98.47,87.0,0.2
 2025-12-24,Cayarani,,,,,2.0
 2025-12-24,Cañas,31.0,16.0,,,
 2025-12-24,Chacala Iniaf (GPRS),4.6,1.9,32.3,16.5,
@@ -73933,20 +73948,20 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Cotagaita_H (GPRS),,,,,0.1
 2025-12-24,Covendo_M (GPRS),25.71,21.77,99.89,97.08,1.5
 2025-12-24,Cruzpata (Escoma),,,,,2.8
-2025-12-24,Cuatro Cañadas - CEA-2 (GPRS),24.32,23.74,97.2,90.0,
-2025-12-24,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.08,23.68,98.9,88.4,
+2025-12-24,Cuatro Cañadas - CEA-2 (GPRS),24.32,23.74,97.2,90.0,15.8
+2025-12-24,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.08,23.68,98.9,88.4,10.6
 2025-12-24,Cuesta del Zorro (Catacora),,,,,0.1
-2025-12-24,Culpina,,,,,3.4
+2025-12-24,Culpina,24.9,10.0,,,3.4
 2025-12-24,Culta Challapata,15.5,1.0,,,
 2025-12-24,Culta San Pedro de Totora,15.0,2.0,,,
 2025-12-24,Desaguadero_M,10.25,6.91,42.46,15.04,
 2025-12-24,El Belen,17.0,8.0,,,
 2025-12-24,El Común Caraparí,,,,,3.0
-2025-12-24,El Villar,24.8,14.2,,,
+2025-12-24,El Villar,24.8,14.2,,,7.3
 2025-12-24,Emborozu,,,,,20.0
 2025-12-24,Entre Rios (TJA),,,,,32.0
-2025-12-24,Guajara-Mirim - Guayaramerín,,,,,13.4
-2025-12-24,Guayaramerin_M (GPRS),24.03,23.31,100.0,88.32,
+2025-12-24,Guajara-Mirim - Guayaramerín,29.2,23.0,,,13.4
+2025-12-24,Guayaramerin_M (GPRS),24.03,23.31,100.0,88.32,23.7
 2025-12-24,Hichucota,12.0,5.0,,,
 2025-12-24,Huancane Corapata_M (GPRS),7.45,6.07,83.4,44.47,
 2025-12-24,Huarisuyo (GPRS),6.94,5.5,95.4,59.19,
@@ -73957,31 +73972,32 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Isla Del Sol,14.0,6.0,,,6.8
 2025-12-24,Isla Suriqui_M (GPRS),11.31,9.47,85.9,62.12,
 2025-12-24,Itau,,,,,7.3
-2025-12-24,Ixiamas S.(GPRS),25.4,24.4,97.5,88.4,
-2025-12-24,Ixiamas_M (GPRS),24.59,21.99,98.86,84.36,
+2025-12-24,Ixiamas S.(GPRS),25.4,24.4,97.5,88.4,3.2
+2025-12-24,Ixiamas_M (GPRS),24.59,21.99,98.86,84.36,5.8
 2025-12-24,Jesús de Machaca_M (GPRS),6.99,1.51,30.08,11.53,
 2025-12-24,Jihuacuta,,,,,0.8
 2025-12-24,La Asunta,33.0,,,,6.4
 2025-12-24,La Asunta_H (GPRS),,,,,2.4
-2025-12-24,La Barranca  (Chuquisaca),,,,,1.5
-2025-12-24,La Merced,,,,,4.5
+2025-12-24,La Barranca  (Chuquisaca),27.0,10.0,,,1.5
+2025-12-24,La Merced,31.0,19.0,,,4.5
 2025-12-24,La Torre,30.0,13.2,,,
+2025-12-24,La Violeta,28.0,16.0,,,
 2025-12-24,Laguna Colorada (GPRS),3.02,-5.2,26.95,10.21,
 2025-12-24,Laykacota,19.6,9.4,,,
-2025-12-24,Llallagua,,,,,4.2
-2025-12-24,MONTERO GUABIRA CIMAR,,,,,5.0
+2025-12-24,Llallagua,11.8,7.1,,,4.2
+2025-12-24,MONTERO GUABIRA CIMAR,30.0,21.0,,,5.0
 2025-12-24,Mecapaca_M (GPRS),15.74,14.5,100.0,74.04,
-2025-12-24,Minero (Unagro),,,,,1.0
+2025-12-24,Minero (Unagro),30.9,24.8,,,1.0
 2025-12-24,Misicuni,,,,,4.6
-2025-12-24,Mizque - SDC (GPRS),19.68,17.68,82.1,62.45,
+2025-12-24,Mizque - SDC (GPRS),19.68,17.68,82.1,62.45,2.3
 2025-12-24,Mojo,22.0,7.0,,,
 2025-12-24,Nuevo Mundo,,,,,12.6
 2025-12-24,Okinawa I,30.0,19.0,,,8.5
-2025-12-24,Omereque - SDC (GPRS),24.54,22.37,84.1,78.75,
+2025-12-24,Omereque - SDC (GPRS),24.54,22.37,84.1,78.75,16.8
 2025-12-24,Opoqueri,24.0,6.0,,,
-2025-12-24,Oronkota PTI,,,,,0.2
+2025-12-24,Oronkota PTI,30.2,20.0,,,0.2
 2025-12-24,Padilla,27.0,13.0,,,
-2025-12-24,Pairumani,,12.0,,,7.0
+2025-12-24,Pairumani,27.0,12.0,,,7.0
 2025-12-24,Pajonal,,,,,32.0
 2025-12-24,Palca Grande,,,,,15.0
 2025-12-24,Palca_LP,20.0,10.0,,,
@@ -73991,8 +74007,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Patacamaya Iniaf (GPRS),9.9,7.9,56.6,50.5,
 2025-12-24,Peña Amarilla_H (SAT),,,,,13.8
 2025-12-24,Pico de loro_H- SDC (GPRS),,,,,12.8
-2025-12-24,Pocona - SDC (GPRS),14.74,13.74,89.4,70.1,
-2025-12-24,Pojo - SDC (GPRS),18.07,17.3,86.8,68.35,
+2025-12-24,Pocona - SDC (GPRS),14.74,13.74,89.4,70.1,11.7
+2025-12-24,Pojo - SDC (GPRS),18.07,17.3,86.8,68.35,14.0
 2025-12-24,Porco,16.0,8.0,,,2.0
 2025-12-24,Porvenir_H (SAT),,,,,0.2
 2025-12-24,Potolo,,,,,3.0
@@ -74000,7 +74016,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Presa Misicuni (GPRS),8.85,7.89,88.7,56.87,6.9
 2025-12-24,Puente Abra_H- SDC (GPRS),,,,,14.4
 2025-12-24,Puente Aruma,,,,,8.5
-2025-12-24,Puna,,,,,10.0
+2025-12-24,Puna,21.0,3.0,,,10.0
 2025-12-24,Punilla,,,,,10.4
 2025-12-24,Putucuni Calientes (GPRS),4.71,3.03,96.4,74.42,7.4
 2025-12-24,Quetenas (GPRS),3.91,0.45,17.29,4.51,
@@ -74013,38 +74029,38 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Río Chilenas (GPRS),16.79,-5.03,43.45,5.2,
 2025-12-24,Sacabaya,23.0,-1.6,,,
 2025-12-24,Sacaca,22.6,2.7,,,2.8
-2025-12-24,Sacacani_M (GPRS),8.76,6.04,40.88,21.9,
+2025-12-24,Sacacani_M (GPRS),8.76,6.04,40.88,21.9,1.9
 2025-12-24,Sacahuaya,,,,,15.9
 2025-12-24,Sacani Santiago (Catacora),,,,,0.1
 2025-12-24,Salinas Iniaf (GPRS),7.3,4.3,9.7,4.6,
 2025-12-24,Salo_M (GPRS),13.02,7.0,55.1,33.0,
-2025-12-24,Samasa,,,,,2.4
+2025-12-24,Samasa,26.2,9.4,,,2.4
 2025-12-24,San Andres,30.0,18.5,,,5.7
 2025-12-24,San Andres de Machaca_M (GPRS),,,33.7,13.7,
 2025-12-24,San Antonio - Los Ángeles (GPRS),25.58,24.74,93.8,87.0,
 2025-12-24,San Benito,21.0,13.0,,,
 2025-12-24,San Buenaventura_M (GPRS),25.77,25.1,96.68,88.53,0.1
 2025-12-24,San Calixto,18.0,9.0,,,
-2025-12-24,San Jacinto Sud,,,,,0.9
+2025-12-24,San Jacinto Sud,33.0,17.5,,,0.9
 2025-12-24,San Jacinto_M (GPRS),19.36,17.33,95.3,60.3,
 2025-12-24,San Josecito,,,,,25.0
 2025-12-24,San Juan de Yapacaní,,,,,32.4
 2025-12-24,San Julian - Comunidad Los Angeles (GPRS),25.59,24.96,100.0,91.1,2.7
-2025-12-24,San Julian - Nucleo 32 (GPRS),26.15,25.02,94.0,90.1,
+2025-12-24,San Julian - Nucleo 32 (GPRS),26.15,25.02,94.0,90.1,1.0
 2025-12-24,San Lucas,25.0,16.0,,,
 2025-12-24,San Martin,22.0,2.0,,,
 2025-12-24,San Pablo de Lipez,16.2,3.0,,,
 2025-12-24,San Pablo de Lipez (GPRS),7.1,4.32,49.36,20.8,
-2025-12-24,San Pedro - Río Victoria (GPRS),25.85,24.49,89.7,88.4,
-2025-12-24,San Pedro de Buena Vista,,,,,11.0
-2025-12-24,San Pedro de Buena Vista (GPRS),11.86,10.44,84.8,62.5,
+2025-12-24,San Pedro - Río Victoria (GPRS),25.85,24.49,89.7,88.4,4.4
+2025-12-24,San Pedro de Buena Vista,20.0,16.0,,,11.0
+2025-12-24,San Pedro de Buena Vista (GPRS),11.86,10.44,84.8,62.5,14.9
 2025-12-24,San Pedro de Macha,18.0,3.0,,,
 2025-12-24,San Pedro de Tiquina_M (GPRS),10.38,9.01,76.17,22.52,
 2025-12-24,Santiago de Huata,19.0,4.0,,,
 2025-12-24,Sara Ana,31.0,23.0,,,34.0
-2025-12-24,Sarco,,,,,0.1
+2025-12-24,Sarco,20.5,14.4,,,0.1
 2025-12-24,Saykan Perulas,,,,,18.8
-2025-12-24,Sella Quebrada,,,,,7.5
+2025-12-24,Sella Quebrada,27.0,14.5,,,7.5
 2025-12-24,Sena_H (SAT),,,,,24.6
 2025-12-24,Sopachuy,,,,,0.4
 2025-12-24,Sorata,21.0,6.0,,,18.3
@@ -74052,9 +74068,9 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Sultaca_M (GPRS),9.33,8.73,81.28,45.21,
 2025-12-24,Sunjani (GPRS),8.08,6.23,89.2,61.63,6.0
 2025-12-24,Talula_Tako Tako,23.0,13.0,,,
-2025-12-24,Tarabuco,,,,,3.8
-2025-12-24,Tarapaya,,,,,4.6
-2025-12-24,Tarata,,,,,14.3
+2025-12-24,Tarabuco,13.1,9.4,,,3.8
+2025-12-24,Tarapaya,23.0,9.0,,,4.6
+2025-12-24,Tarata,22.8,14.2,,,14.3
 2025-12-24,Templo (GPRS),5.55,3.69,94.5,69.82,8.4
 2025-12-24,Temporal - SDC (GPRS),17.38,15.03,87.6,68.45,
 2025-12-24,Tinguipaya,19.3,6.1,,,0.2
@@ -74064,34 +74080,34 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-24,Toledo (GPRS),9.2,8.18,59.14,43.94,
 2025-12-24,Toma Ravelo_M (GPRS),,,95.2,53.36,3.0
 2025-12-24,Tomave,24.0,3.0,,,
-2025-12-24,Toralapa Iniaf (GPRS),10.0,8.3,83.7,73.0,
-2025-12-24,Totora Qhocha_M,8.29,7.05,87.5,79.32,
-2025-12-24,Totora i_M (GPRS),16.23,10.3,57.11,31.16,
-2025-12-24,Trancas,,,,,21.0
+2025-12-24,Toralapa Iniaf (GPRS),10.0,8.3,83.7,73.0,16.4
+2025-12-24,Totora Qhocha_M,8.29,7.05,87.5,79.32,19.0
+2025-12-24,Totora i_M (GPRS),16.23,10.3,57.11,31.16,0.4
+2025-12-24,Trancas,24.0,16.0,,,21.0
 2025-12-24,Tucumillas,25.0,13.0,,,
 2025-12-24,Tupiza,28.4,15.8,,,
-2025-12-24,Turumayo,,,,,1.7
+2025-12-24,Turumayo,31.0,17.0,,,1.7
 2025-12-24,Uyuni,22.2,3.2,,,
-2025-12-24,Viacha_M (GPRS),7.67,5.96,81.5,47.5,
-2025-12-24,Vila Vila - SDC (GPRS),16.79,14.76,82.0,66.37,
+2025-12-24,Viacha_M (GPRS),7.67,5.96,81.5,47.5,0.9
+2025-12-24,Vila Vila - SDC (GPRS),16.79,14.76,82.0,66.37,14.1
 2025-12-24,Villa Alcala,,,,,20.0
 2025-12-24,Villa Montes (Bombeo),,,,,41.0
 2025-12-24,Villa Puni,16.5,7.5,,,
-2025-12-24,Villa Rivero_M (GPRS),15.5,14.61,99.64,65.47,
-2025-12-24,Villa Serrano,,,,,11.0
+2025-12-24,Villa Rivero_M (GPRS),15.5,14.61,99.64,65.47,30.1
+2025-12-24,Villa Serrano,25.2,16.0,,,11.0
 2025-12-24,Villa Tunari_H (GPRS),,,,,62.2
 2025-12-24,Villazon,24.2,4.4,,,
 2025-12-24,Viscachas Chirage (GPRS),8.69,7.47,85.7,59.71,0.3
 2025-12-24,Vitichi,25.1,11.4,,,
 2025-12-24,Vivero Chimboco - SDC (GPRS),17.22,16.13,94.3,66.66,3.7
 2025-12-24,Vivero Viloma - SDC (GPRS),17.94,15.73,69.28,23.56,0.1
-2025-12-24,Yesera Norte,,,,,6.0
-2025-12-24,Yesera Sur,26.0,,,,
+2025-12-24,Yesera Norte,25.5,15.7,,,6.0
+2025-12-24,Yesera Sur,26.0,14.0,,,7.0
 2025-12-24,Yocalla,29.2,14.4,,,
 2025-12-24,Yotala,25.0,15.0,,,
 2025-12-24,Zudañez,29.0,14.0,,,
 2025-12-24,Ñoquejza,20.0,8.8,,,10.0
-2025-12-25, Paniagua_M (GPRS),21.03,19.92,99.76,90.77,
+2025-12-25, Paniagua_M (GPRS),21.03,19.92,99.76,90.77,33.0
 2025-12-25,4 Esquinas (GPRS),5.4,1.46,90.5,85.8,
 2025-12-25,Abapo_H (SAT),,,,,29.2
 2025-12-25,Acasio,16.0,13.0,,,38.5
@@ -74100,20 +74116,20 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,Aguadas (GPRS),5.84,2.39,91.1,87.3,2.2
 2025-12-25,Aguaraycito,35.0,23.0,,,
 2025-12-25,Aiquile (GPRS),14.34,14.0,93.8,91.4,0.1
-2025-12-25,Alcantarí_Aeropuerto,,,,,15.6
-2025-12-25,Alto Peñas (GPRS),4.51,2.03,91.9,55.99,
+2025-12-25,Alcantarí_Aeropuerto,14.4,9.6,,,15.6
+2025-12-25,Alto Peñas (GPRS),4.51,2.03,91.9,55.99,6.6
 2025-12-25,Andamarca,24.2,4.2,,,
 2025-12-25,Anzaldo_M (GPRS),9.83,8.77,99.16,87.18,0.7
-2025-12-25,Apolo_M (GPRS),17.63,17.07,92.66,65.39,
-2025-12-25,Arani,18.0,,,,22.0
-2025-12-25,Ayoma,17.2,8.0,,,
+2025-12-25,Apolo_M (GPRS),17.63,17.07,92.66,65.39,70.4
+2025-12-25,Arani,18.0,10.0,,,22.0
+2025-12-25,Ayoma,17.2,8.0,,,2.5
 2025-12-25,Azurduy,21.0,9.0,,,
 2025-12-25,Cabaña Forestal Oruro,14.7,8.5,,,
 2025-12-25,Cachimayu,,,,,7.2
 2025-12-25,Caiza D,25.0,13.0,,,
 2025-12-25,Calachaka Jahuira,,,,,2.0
 2025-12-25,Camargo_H (GPRS),,,,,10.4
-2025-12-25,Camargo_M (GPRS),19.62,16.59,56.48,36.29,
+2025-12-25,Camargo_M (GPRS),19.62,16.59,56.48,36.29,10.0
 2025-12-25,Camata,25.5,16.5,,,
 2025-12-25,Campamento Villa Tunari,,,,,60.0
 2025-12-25,Campanario,23.0,6.5,,,
@@ -74123,8 +74139,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,Caranavi_H (GPRS),,,,,0.5
 2025-12-25,Carura_M - Guanay (GPRS),21.98,21.47,97.73,85.98,0.1
 2025-12-25,Cayarani,,,,,21.5
-2025-12-25,Cañas,,,,,9.0
-2025-12-25,Chacala Iniaf (GPRS),11.2,8.2,51.0,33.9,
+2025-12-25,Cañas,34.0,17.0,,,9.0
+2025-12-25,Chacala Iniaf (GPRS),11.2,8.2,51.0,33.9,24.0
 2025-12-25,Chaqui,14.6,6.6,,,0.3
 2025-12-25,Chasqui (Escoma),,,,,4.1
 2025-12-25,Chillca,18.1,6.0,,,0.8
@@ -74135,8 +74151,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,Chocolatal,,,,,7.0
 2025-12-25,Chojñapata,,,,,9.1
 2025-12-25,Chorocona,,,,,12.2
-2025-12-25,Chua Cocani_M (GPRS),8.51,6.32,80.6,58.24,
-2025-12-25,Chuqui Chuqui,,,,,25.3
+2025-12-25,Chua Cocani_M (GPRS),8.51,6.32,80.6,58.24,4.9
+2025-12-25,Chuqui Chuqui,25.0,18.0,,,25.3
 2025-12-25,Chuquiago,22.0,13.4,,,
 2025-12-25,Circuata,,,,,2.7
 2025-12-25,Ckochas,18.5,8.5,,,9.1
@@ -74146,93 +74162,93 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,Colomi,12.0,8.0,,,12.8
 2025-12-25,Colquechaca_Potosí,19.2,3.5,,,10.6
 2025-12-25,Comarapa,,,,,12.9
-2025-12-25,Coripata,,,,,4.1
+2025-12-25,Coripata,25.0,17.0,,,4.1
 2025-12-25,Coroico_H (GPRS),,,,,23.0
 2025-12-25,Cosapa,12.0,6.2,,,5.2
-2025-12-25,Cotagaita (GPRS),14.64,13.55,67.32,52.52,
+2025-12-25,Cotagaita (GPRS),14.64,13.55,67.32,52.52,16.0
 2025-12-25,Cotagaita Mosoj Llajta,26.0,16.0,,,
 2025-12-25,Cotagaita_H (GPRS),,,,,15.7
 2025-12-25,Covendo_M (GPRS),23.09,22.52,99.88,77.04,0.3
 2025-12-25,Cruzpata (Escoma),,,,,5.6
-2025-12-25,Cuatro Cañadas - CEA-2 (GPRS),24.32,23.93,96.7,88.9,
-2025-12-25,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.27,23.87,94.1,77.99,
+2025-12-25,Cuatro Cañadas - CEA-2 (GPRS),24.32,23.93,96.7,88.9,0.6
+2025-12-25,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.27,23.87,94.1,77.99,0.2
 2025-12-25,Cuesta del Zorro (Catacora),,,,,1.5
 2025-12-25,Culpina,18.2,10.7,,,
 2025-12-25,Culta Challapata,19.0,4.0,,,11.9
 2025-12-25,Culta San Pedro de Totora,16.0,4.0,,,
-2025-12-25,Desaguadero_M,7.83,4.37,51.68,20.97,
+2025-12-25,Desaguadero_M,7.83,4.37,51.68,20.97,5.6
 2025-12-25,El Belen,15.0,1.0,,,
 2025-12-25,El Puente_H (GPRS),,,,,24.4
 2025-12-25,El Reloj,,,,,9.5
 2025-12-25,El Villar,25.0,17.5,,,
 2025-12-25,Emborozu,,,,,4.0
 2025-12-25,Entre Rios (TJA),,,,,2.5
-2025-12-25,Guajara-Mirim - Guayaramerín,,,,,26.9
+2025-12-25,Guajara-Mirim - Guayaramerín,25.2,21.0,,,26.9
 2025-12-25,Guanay_H (GPRS),,,,,65.5
 2025-12-25,Guayaramerin_M (GPRS),24.91,21.91,100.0,99.98,0.7
 2025-12-25,Hampaturi EPSAS,,,,,0.5
 2025-12-25,Hichucota,10.0,3.0,,,
-2025-12-25,Huancane Corapata_M (GPRS),5.15,2.28,77.61,48.9,
-2025-12-25,Huarisuyo (GPRS),5.64,2.86,96.4,52.05,
+2025-12-25,Huancane Corapata_M (GPRS),5.15,2.28,77.61,48.9,2.3
+2025-12-25,Huarisuyo (GPRS),5.64,2.86,96.4,52.05,4.8
 2025-12-25,Huayllamarca,18.2,3.6,,,
 2025-12-25,Huayrocondo,14.4,1.5,,,
 2025-12-25,Incachaca EPSAS,,,,,0.2
 2025-12-25,Incalacaya,,,,,7.8
 2025-12-25,Incapampa - Coroico_M (GPRS),16.8,16.58,99.83,75.66,
 2025-12-25,Isla Del Sol,14.0,7.0,,,
-2025-12-25,Isla Suriqui_M (GPRS),8.48,6.79,79.83,58.32,
+2025-12-25,Isla Suriqui_M (GPRS),8.48,6.79,79.83,58.32,4.5
 2025-12-25,Itau,,,,,17.0
 2025-12-25,Ixiamas S.(GPRS),23.7,23.6,98.9,92.7,0.2
 2025-12-25,Ixiamas_M (GPRS),23.25,22.51,98.85,94.81,0.5
-2025-12-25,Jesús de Machaca_M (GPRS),7.44,-0.5,39.1,15.95,
+2025-12-25,Jesús de Machaca_M (GPRS),7.44,-0.5,39.1,15.95,2.8
 2025-12-25,Jihuacuta,,,,,6.7
 2025-12-25,Juntas,,,,,17.2
 2025-12-25,La Asunta,33.0,,,,
 2025-12-25,La Asunta_H (GPRS),,,,,0.2
-2025-12-25,La Barranca  (Chuquisaca),,,,,0.6
-2025-12-25,La Merced,,,,,2.4
-2025-12-25,La Torre,,,,,13.0
-2025-12-25,La Violeta,,,,,20.0
+2025-12-25,La Barranca  (Chuquisaca),26.0,11.0,,,0.6
+2025-12-25,La Merced,22.0,19.0,,,2.4
+2025-12-25,La Torre,31.0,13.0,,,13.0
+2025-12-25,La Violeta,28.0,16.0,,,20.0
 2025-12-25,Laguna Colorada (GPRS),2.45,-3.1,38.93,24.33,
 2025-12-25,Laykacota,18.3,8.0,,,
 2025-12-25,Llallagua,11.5,7.0,,,
-2025-12-25,MONTERO GUABIRA CIMAR,,,,,1.5
-2025-12-25,Mecapaca_M (GPRS),13.67,11.67,99.53,67.83,
-2025-12-25,Minero (Unagro),,,,,1.0
+2025-12-25,MONTERO GUABIRA CIMAR,30.0,20.0,,,1.5
+2025-12-25,Mecapaca_M (GPRS),13.67,11.67,99.53,67.83,3.2
+2025-12-25,Minero (Unagro),31.2,24.0,,,1.0
 2025-12-25,Misicuni,,,,,23.2
-2025-12-25,Mizque - SDC (GPRS),15.62,14.31,93.4,74.47,
+2025-12-25,Mizque - SDC (GPRS),15.62,14.31,93.4,74.47,2.9
 2025-12-25,Mojo,17.0,6.0,,,28.3
 2025-12-25,Narvaez,,,,,53.5
 2025-12-25,Okinawa I,31.0,21.0,,,
 2025-12-25,Omereque - SDC (GPRS),22.32,16.8,94.0,89.8,0.1
 2025-12-25,Opoqueri,21.0,5.0,,,
-2025-12-25,Oronkota PTI,,,,,14.2
-2025-12-25,Padilla,,,,,16.0
-2025-12-25,Pairumani,,12.0,,,2.0
+2025-12-25,Oronkota PTI,35.4,19.0,,,14.2
+2025-12-25,Padilla,23.0,14.0,,,16.0
+2025-12-25,Pairumani,27.0,12.0,,,2.0
 2025-12-25,Pajonal,,,,,2.5
 2025-12-25,Palca_LP,19.0,8.0,,,
 2025-12-25,Palos Blancos_M (GPRS),23.6,23.51,99.98,80.03,2.6
 2025-12-25,Pampas de Lequezana,20.0,8.2,,,10.8
 2025-12-25,Paracti,,,,,4.0
-2025-12-25,Patacamaya Iniaf (GPRS),9.5,5.9,65.5,37.0,
+2025-12-25,Patacamaya Iniaf (GPRS),9.5,5.9,65.5,37.0,9.4
 2025-12-25,Peña Amarilla_H (SAT),,,,,42.2
 2025-12-25,Pico de loro_H- SDC (GPRS),,,,,5.3
 2025-12-25,Pinos Sud,,,,,4.3
-2025-12-25,Pocona - SDC (GPRS),11.39,10.67,97.9,77.01,
-2025-12-25,Pojo - SDC (GPRS),14.92,14.26,92.9,73.92,
+2025-12-25,Pocona - SDC (GPRS),11.39,10.67,97.9,77.01,7.6
+2025-12-25,Pojo - SDC (GPRS),14.92,14.26,92.9,73.92,25.9
 2025-12-25,Porco,18.0,6.0,,,2.5
 2025-12-25,Poroma (CHQ),,,,,23.0
 2025-12-25,Porvenir - PSM,,,,,25.6
 2025-12-25,Porvenir_H (SAT),,,,,0.2
 2025-12-25,Potolo,,,,,8.0
-2025-12-25,Potosi Los Pinos,19.6,5.8,,,
+2025-12-25,Potosi Los Pinos,19.6,5.8,,,1.0
 2025-12-25,Presa Misicuni (GPRS),8.1,4.55,90.4,84.7,0.4
 2025-12-25,Puente Abra_H- SDC (GPRS),,,,,2.0
 2025-12-25,Puente Sucre,,,,,8.0
 2025-12-25,Puna,14.0,3.5,,,
 2025-12-25,Putucuni Calientes (GPRS),3.01,1.94,95.3,92.5,0.2
-2025-12-25,Quetenas (GPRS),5.94,1.94,43.23,37.93,
-2025-12-25,Ravelo,,,,,34.3
+2025-12-25,Quetenas (GPRS),5.94,1.94,43.23,37.93,2.1
+2025-12-25,Ravelo,19.0,8.0,,,34.3
 2025-12-25,Ravelo_M (GPRS),,,247.6,247.6,
 2025-12-25,Redencion Pampa,23.0,14.0,,,
 2025-12-25,Riberalta_H (GPRS),,,,,29.4
@@ -74240,12 +74256,12 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,Río Chilenas (GPRS),13.0,3.54,84.4,33.72,0.1
 2025-12-25,Sacabaya,20.0,-2.0,,,
 2025-12-25,Sacaca,20.6,1.8,,,4.2
-2025-12-25,Sacacani_M (GPRS),5.72,4.67,85.8,54.36,
+2025-12-25,Sacacani_M (GPRS),5.72,4.67,85.8,54.36,0.6
 2025-12-25,Sacahuaya,,,,,5.0
 2025-12-25,Sacani Santiago (Catacora),,,,,7.4
-2025-12-25,Salinas Iniaf (GPRS),11.2,7.7,10.0,5.9,
-2025-12-25,Salo_M (GPRS),11.59,7.63,57.42,46.49,
-2025-12-25,Samasa,,,,,9.8
+2025-12-25,Salinas Iniaf (GPRS),11.2,7.7,10.0,5.9,38.0
+2025-12-25,Salo_M (GPRS),11.59,7.63,57.42,46.49,10.4
+2025-12-25,Samasa,18.0,7.2,,,9.8
 2025-12-25,San Andres,27.0,17.0,,,
 2025-12-25,San Andres de Machaca_M (GPRS),,,82.1,12.75,
 2025-12-25,San Antonio - Los Ángeles (GPRS),24.52,23.22,94.2,85.7,
@@ -74257,33 +74273,33 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,San Juan de Yapacaní,,,,,35.8
 2025-12-25,San Julian,,,,,10.0
 2025-12-25,San Julian - Comunidad Los Angeles (GPRS),24.89,24.05,96.5,79.41,0.1
-2025-12-25,San Julian - Nucleo 32 (GPRS),24.66,24.37,92.0,83.0,
+2025-12-25,San Julian - Nucleo 32 (GPRS),24.66,24.37,92.0,83.0,1.0
 2025-12-25,San Lucas,21.0,13.0,,,
 2025-12-25,San Martin,19.1,3.0,,,0.8
 2025-12-25,San Pablo de Lipez,13.0,3.1,,,
-2025-12-25,San Pablo de Lipez (GPRS),7.11,5.34,53.3,34.63,
+2025-12-25,San Pablo de Lipez (GPRS),7.11,5.34,53.3,34.63,15.4
 2025-12-25,San Pedro - Río Victoria (GPRS),24.33,23.47,94.6,84.6,
-2025-12-25,San Pedro de Buena Vista,,,,,28.0
-2025-12-25,San Pedro de Buena Vista (GPRS),11.23,9.59,93.7,78.55,
-2025-12-25,San Pedro de Macha,,,,,7.5
-2025-12-25,San Pedro de Tiquina_M (GPRS),8.75,7.13,75.59,67.45,
+2025-12-25,San Pedro de Buena Vista,17.0,12.0,,,28.0
+2025-12-25,San Pedro de Buena Vista (GPRS),11.23,9.59,93.7,78.55,14.9
+2025-12-25,San Pedro de Macha,21.0,5.0,,,7.5
+2025-12-25,San Pedro de Tiquina_M (GPRS),8.75,7.13,75.59,67.45,5.4
 2025-12-25,Santiago de Huata,17.0,2.0,,,
 2025-12-25,Sara Ana,32.0,22.0,,,35.2
-2025-12-25,Sarco,,,,,21.9
+2025-12-25,Sarco,19.5,11.1,,,21.9
 2025-12-25,Saykan Perulas,,,,,35.6
 2025-12-25,Sella Quebrada,25.5,14.5,,,
 2025-12-25,Sena_H (SAT),,,,,12.8
 2025-12-25,Senkata-D8,,,,,1.8
 2025-12-25,Sorata,23.0,8.0,,,
-2025-12-25,Sucre SENAMHI,,,,,16.2
-2025-12-25,Sultaca_M (GPRS),9.42,8.47,62.87,50.87,
+2025-12-25,Sucre SENAMHI,17.4,12.0,,,16.2
+2025-12-25,Sultaca_M (GPRS),9.42,8.47,62.87,50.87,5.6
 2025-12-25,Sunjani (GPRS),5.76,2.63,89.3,85.2,0.8
-2025-12-25,Talula_Tako Tako,,,,,15.3
-2025-12-25,Tarabuco,,,,,25.4
+2025-12-25,Talula_Tako Tako,15.0,10.0,,,15.3
+2025-12-25,Tarabuco,13.1,9.2,,,25.4
 2025-12-25,Tarapaya,18.0,9.8,,,
-2025-12-25,Tarata,,,,,7.3
+2025-12-25,Tarata,18.5,9.8,,,7.3
 2025-12-25,Templo (GPRS),3.73,0.11,97.0,94.2,0.9
-2025-12-25,Temporal - SDC (GPRS),10.69,9.39,97.6,96.6,
+2025-12-25,Temporal - SDC (GPRS),10.69,9.39,97.6,96.6,0.1
 2025-12-25,Tinguipaya,21.2,7.2,,,0.3
 2025-12-25,Tiraque,19.0,5.0,,,23.0
 2025-12-25,Tiraque_M (GPRS),8.43,6.34,94.6,93.6,1.7
@@ -74293,7 +74309,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,Tomave,18.2,4.5,,,
 2025-12-25,Toralapa Iniaf (GPRS),6.4,5.1,100.0,92.2,0.2
 2025-12-25,Totora Qhocha_M,4.42,3.7,99.5,95.7,0.4
-2025-12-25,Totora i_M (GPRS),11.56,10.74,67.9,49.17,
+2025-12-25,Totora i_M (GPRS),11.56,10.74,67.9,49.17,16.0
 2025-12-25,Trancas,21.0,18.0,,,
 2025-12-25,Tucumillas,26.0,12.5,,,
 2025-12-25,Tupiza,22.4,14.0,,,
@@ -74302,20 +74318,20 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-25,Ucumasi,,,,,3.0
 2025-12-25,Urriolagoytia,,,,,10.0
 2025-12-25,Uyuni,20.2,6.3,,,
-2025-12-25,Viacha_M (GPRS),5.22,3.15,96.7,57.02,
-2025-12-25,Vila Vila - SDC (GPRS),12.28,11.55,82.3,63.71,
+2025-12-25,Viacha_M (GPRS),5.22,3.15,96.7,57.02,0.6
+2025-12-25,Vila Vila - SDC (GPRS),12.28,11.55,82.3,63.71,7.6
 2025-12-25,Villa Montes (Bombeo),,,,,10.0
 2025-12-25,Villa Puni,15.5,6.5,,,
 2025-12-25,Villa Rivero_M (GPRS),12.37,9.77,99.68,96.26,0.1
 2025-12-25,Villa Serrano,24.5,15.0,,,
 2025-12-25,Villa Tunari_H (GPRS),,,,,21.9
 2025-12-25,Villazon,23.2,6.3,,,
-2025-12-25,Viscachas Chirage (GPRS),7.02,4.0,87.4,82.5,
+2025-12-25,Viscachas Chirage (GPRS),7.02,4.0,87.4,82.5,0.3
 2025-12-25,Vitichi,21.8,10.2,,,
 2025-12-25,Vivero Chimboco - SDC (GPRS),11.59,10.24,99.4,98.1,2.8
 2025-12-25,Vivero Viloma - SDC (GPRS),12.52,10.44,97.6,90.5,0.9
 2025-12-25,Yesera Norte,18.0,16.0,,,
-2025-12-25,Yesera Sur,20.0,,,,
+2025-12-25,Yesera Sur,20.0,13.0,,,
 2025-12-25,Yocalla,30.1,10.3,,,
 2025-12-25,Yotala,21.0,15.0,,,9.5
 2025-12-25,Zudañez,22.0,13.0,,,
@@ -74327,31 +74343,31 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Acasio,18.0,10.0,,,31.2
 2025-12-26,Achiri,13.0,5.5,,,
 2025-12-26,Achocalla,,,,,4.3
-2025-12-26,Achumani,,,,,8.6
+2025-12-26,Achumani,17.5,9.0,,,8.6
 2025-12-26,Aguadas (GPRS),6.04,4.5,91.3,86.0,7.7
-2025-12-26,Aguaraycito,29.0,21.0,,,
+2025-12-26,Aguaraycito,29.0,21.0,,,48.0
 2025-12-26,Aiquile (GPRS),16.2,15.14,91.9,68.63,0.1
-2025-12-26,Alcantarí_Aeropuerto,,,,,29.8
+2025-12-26,Alcantarí_Aeropuerto,17.2,9.4,,,29.8
 2025-12-26,Alto Obrajes_Barrio Magisterio,,,,,8.3
 2025-12-26,Alto Peñas (GPRS),5.68,4.68,92.5,79.29,0.8
 2025-12-26,Ancocala - Laja,,,,,1.4
 2025-12-26,Ancoraimes,,,,,8.3
 2025-12-26,Andamarca,25.2,4.3,,,
-2025-12-26,Anzaldo_M (GPRS),11.01,10.29,93.59,72.6,
+2025-12-26,Anzaldo_M (GPRS),11.01,10.29,93.59,72.6,6.8
 2025-12-26,Apolo_M (GPRS),16.19,15.95,99.51,72.85,19.6
-2025-12-26,Arani,24.0,,,,11.3
-2025-12-26,Ayoma,20.1,8.4,,,
-2025-12-26,Azurduy,,,,,1.0
+2025-12-26,Arani,24.0,12.0,,,11.3
+2025-12-26,Ayoma,20.1,8.4,,,2.0
+2025-12-26,Azurduy,24.0,10.0,,,1.0
 2025-12-26,Cabaña Forestal Oruro,18.3,8.6,,,
 2025-12-26,Cachimayu,,,,,29.3
 2025-12-26,Caiza D,28.0,9.2,,,
 2025-12-26,Calachaka Jahuira,,,,,10.0
 2025-12-26,Calacoto,,,,,2.0
 2025-12-26,Camargo_H (GPRS),,,,,11.2
-2025-12-26,Camargo_M (GPRS),17.52,13.22,91.46,70.58,
-2025-12-26,Camata,,,,,59.4
+2025-12-26,Camargo_M (GPRS),17.52,13.22,91.46,70.58,10.8
+2025-12-26,Camata,27.0,15.5,,,59.4
 2025-12-26,Campamento Villa Tunari,,,,,120.0
-2025-12-26,Campanario,,,,,9.3
+2025-12-26,Campanario,21.0,6.0,,,9.3
 2025-12-26,Capinota,24.2,12.0,,,8.7
 2025-12-26,Carabuco,,3.3,,,
 2025-12-26,Caranavi,29.0,21.5,,,21.5
@@ -74359,7 +74375,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Carura_M - Guanay (GPRS),21.05,19.78,98.44,83.05,0.1
 2025-12-26,Catacora,,,,,9.7
 2025-12-26,Cayarani,,,,,21.7
-2025-12-26,Cañas,,,,,26.0
+2025-12-26,Cañas,27.0,14.0,,,26.0
 2025-12-26,Chacala Iniaf (GPRS),7.9,6.7,91.3,75.3,2.0
 2025-12-26,Chaqui,15.3,7.0,,,20.7
 2025-12-26,Chasqui (Escoma),,,,,4.4
@@ -74371,17 +74387,17 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Chocolatal,,,,,5.0
 2025-12-26,Chojñapata,,,,,5.9
 2025-12-26,Chua Cocani_M (GPRS),7.83,6.19,86.4,73.09,0.2
-2025-12-26,Chuqui Chuqui,,,,,17.1
+2025-12-26,Chuqui Chuqui,28.0,19.0,,,17.1
 2025-12-26,Chuquiago,23.0,10.5,,,27.5
 2025-12-26,Chuquiaguillo_LP,,,,,6.2
 2025-12-26,Ckochas,14.1,8.0,,,7.2
 2025-12-26,Coimata,29.0,11.0,,,36.5
-2025-12-26,Colcha K,,,,,2.7
+2025-12-26,Colcha K,21.4,6.2,,,2.7
 2025-12-26,Collana,17.0,3.0,,,
 2025-12-26,Colomi,12.0,7.0,,,39.2
 2025-12-26,Colquechaca_Potosí,18.5,4.2,,,
 2025-12-26,Comarapa,,,,,9.6
-2025-12-26,Coripata,,,,,11.0
+2025-12-26,Coripata,22.5,16.5,,,11.0
 2025-12-26,Coroico_H (GPRS),,,,,12.0
 2025-12-26,Cosapa,11.5,5.6,,,3.4
 2025-12-26,Cotagaita (GPRS),14.19,12.39,92.3,68.58,1.2
@@ -74390,9 +74406,9 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Covendo_M (GPRS),22.13,21.98,99.9,91.91,0.3
 2025-12-26,Cruzpata (Escoma),,,,,5.2
 2025-12-26,Cuatro Cañadas - CEA-2 (GPRS),24.85,23.6,92.3,74.97,
-2025-12-26,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.86,23.61,92.4,78.45,
+2025-12-26,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.86,23.61,92.4,78.45,22.2
 2025-12-26,Cuesta del Zorro (Catacora),,,,,7.1
-2025-12-26,Culpina,,,,,25.2
+2025-12-26,Culpina,19.0,9.5,,,25.2
 2025-12-26,Culta Challapata,12.0,4.5,,,4.0
 2025-12-26,Culta San Pedro de Totora,15.0,2.0,,,
 2025-12-26,Desaguadero_M,8.55,5.75,84.9,75.53,1.4
@@ -74402,10 +74418,10 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,El Reloj,,,,,20.0
 2025-12-26,El Tejar (La Paz),,,,,5.1
 2025-12-26,El Tejar (Tarija),,,,,28.6
-2025-12-26,El Villar,23.5,13.0,,,
+2025-12-26,El Villar,23.5,13.0,,,36.5
 2025-12-26,Emborozu,,,,,93.5
 2025-12-26,Entre Rios (TJA),,,,,42.0
-2025-12-26,Guajara-Mirim - Guayaramerín,,,,,18.5
+2025-12-26,Guajara-Mirim - Guayaramerín,26.0,21.2,,,18.5
 2025-12-26,Guanay_H (GPRS),,,,,0.8
 2025-12-26,Guayaramerin_M (GPRS),23.34,23.04,100.0,87.56,4.0
 2025-12-26,Hampaturi EPSAS,,,,,19.1
@@ -74426,17 +74442,17 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Juntas,,,,,17.3
 2025-12-26,La Asunta,30.0,,,,14.2
 2025-12-26,La Asunta_H (GPRS),,,,,7.3
-2025-12-26,La Barranca  (Chuquisaca),,,,,4.0
-2025-12-26,La Merced,,,,,53.0
-2025-12-26,La Torre,,,,,14.0
-2025-12-26,La Violeta,,,,,11.0
-2025-12-26,Laguna Colorada (GPRS),3.49,2.78,73.73,42.13,
+2025-12-26,La Barranca  (Chuquisaca),26.0,14.0,,,4.0
+2025-12-26,La Merced,28.0,16.0,,,53.0
+2025-12-26,La Torre,30.0,14.0,,,14.0
+2025-12-26,La Violeta,29.0,13.0,,,11.0
+2025-12-26,Laguna Colorada (GPRS),3.49,2.78,73.73,42.13,5.8
 2025-12-26,Laykacota,15.6,6.8,,,
 2025-12-26,Llallagua,13.8,4.0,,,
-2025-12-26,MONTERO GUABIRA CIMAR,,,,,5.0
+2025-12-26,MONTERO GUABIRA CIMAR,32.0,20.0,,,5.0
 2025-12-26,Mataral,,,,,20.7
 2025-12-26,Mecapaca,,,,,2.8
-2025-12-26,Mecapaca_M (GPRS),12.8,12.09,100.0,82.74,
+2025-12-26,Mecapaca_M (GPRS),12.8,12.09,100.0,82.74,2.9
 2025-12-26,Milluni EPSAS,,,,,9.5
 2025-12-26,Minero (Unagro),31.6,23.7,,,
 2025-12-26,Misicuni,,,,,2.9
@@ -74449,12 +74465,12 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Opoqueri,20.5,7.0,,,20.5
 2025-12-26,Oronkota PTI,25.6,16.8,,,
 2025-12-26,"PLM-T4, Pura pura",,,,,4.5
-2025-12-26,Padilla,,,,,11.2
-2025-12-26,Pairumani,,11.0,,,
+2025-12-26,Padilla,27.0,12.0,,,11.2
+2025-12-26,Pairumani,26.0,11.0,,,
 2025-12-26,Pajonal,,,,,42.0
 2025-12-26,Palca,,,,,5.0
 2025-12-26,Palca Grande,,,,,16.5
-2025-12-26,Palca_LP,,,,,5.7
+2025-12-26,Palca_LP,18.0,7.0,,,5.7
 2025-12-26,Palos Blancos,,,,,23.3
 2025-12-26,Palos Blancos_M (GPRS),23.09,22.51,99.98,70.71,1.8
 2025-12-26,Pampas de Lequezana,21.4,9.0,,,
@@ -74472,25 +74488,25 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Porvenir - PSM,,,,,41.6
 2025-12-26,Porvenir_H (SAT),,,,,0.2
 2025-12-26,Potolo,,,,,8.0
-2025-12-26,Potosi Los Pinos,15.0,4.7,,,
+2025-12-26,Potosi Los Pinos,15.0,4.7,,,8.0
 2025-12-26,Presa Misicuni (GPRS),7.09,5.25,94.5,83.3,3.1
 2025-12-26,Pucarani,,,,,4.3
 2025-12-26,Puente Abra_H- SDC (GPRS),,,,,3.1
 2025-12-26,Puente Sucre,,,,,8.5
-2025-12-26,Puna,,,,,8.9
+2025-12-26,Puna,15.1,4.5,,,8.9
 2025-12-26,Punilla,,,,,18.3
 2025-12-26,Putucuni Calientes (GPRS),3.43,0.37,99.5,99.3,0.8
-2025-12-26,Quetenas (GPRS),4.56,3.31,72.19,51.54,
-2025-12-26,Ravelo,,,,,38.0
+2025-12-26,Quetenas (GPRS),4.56,3.31,72.19,51.54,6.5
+2025-12-26,Ravelo,17.0,6.0,,,38.0
 2025-12-26,Ravelo_M (GPRS),,,247.6,247.6,1.7
-2025-12-26,Redencion Pampa,,,,,6.0
+2025-12-26,Redencion Pampa,27.0,13.0,,,6.0
 2025-12-26,Riberalta_H (GPRS),,,,,2.3
 2025-12-26,Rincon de la Victoria,,,,,42.2
 2025-12-26,Rosario del Ingre,,,,,5.0
 2025-12-26,Río Chilenas (GPRS),10.57,-0.56,97.1,51.55,13.5
 2025-12-26,Sacabaya,15.0,2.5,,,6.4
 2025-12-26,Sacaca,21.8,3.9,,,10.2
-2025-12-26,Sacacani_M (GPRS),7.68,5.91,82.5,64.75,
+2025-12-26,Sacacani_M (GPRS),7.68,5.91,82.5,64.75,0.1
 2025-12-26,Sacahuaya,,,,,29.0
 2025-12-26,Sacani Santiago (Catacora),,,,,5.2
 2025-12-26,Sachapera,,,,,51.5
@@ -74498,42 +74514,43 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Salla,,,,,4.2
 2025-12-26,Salo_M (GPRS),10.62,9.34,95.39,80.87,0.8
 2025-12-26,Samaipata,,,,,30.0
-2025-12-26,Samasa,,,,,1.0
+2025-12-26,Samasa,17.2,6.2,,,1.0
 2025-12-26,San Andres,29.0,15.0,,,49.7
 2025-12-26,San Andres de Machaca_M (GPRS),,,93.8,54.15,2.7
 2025-12-26,San Antonio,,,,,4.0
 2025-12-26,San Antonio - Los Ángeles (GPRS),23.65,23.14,93.6,83.3,
 2025-12-26,San Benito,21.0,10.0,,,7.0
 2025-12-26,San Calixto,15.0,7.8,,,5.6
-2025-12-26,San Jacinto Sud,,,,,36.5
+2025-12-26,San Jacinto Sud,30.0,16.0,,,36.5
 2025-12-26,San Jacinto_M (GPRS),15.37,14.7,99.6,93.4,
 2025-12-26,San Josecito,,,,,69.5
 2025-12-26,San Juan de Yapacaní,,,,,23.0
-2025-12-26,San Julian - Comunidad Los Angeles (GPRS),24.25,23.52,99.2,80.1,
+2025-12-26,San Julian - Comunidad Los Angeles (GPRS),24.25,23.52,99.2,80.1,0.2
 2025-12-26,San Julian - Nucleo 32 (GPRS),24.51,23.99,97.4,79.39,
-2025-12-26,San Lucas,,,,,9.5
+2025-12-26,San Lucas,20.0,11.0,,,9.5
 2025-12-26,San Martin,19.1,2.0,,,16.4
 2025-12-26,San Pablo de Lipez,14.2,3.0,,,10.0
 2025-12-26,San Pablo de Lipez (GPRS),5.79,1.0,89.5,75.15,0.3
-2025-12-26,San Pedro - Río Victoria (GPRS),23.58,23.04,89.5,79.86,
-2025-12-26,San Pedro de Buena Vista,,,,,25.0
+2025-12-26,San Pedro - Río Victoria (GPRS),23.58,23.04,89.5,79.86,4.4
+2025-12-26,San Pedro de Buena Vista,18.8,9.8,,,25.0
 2025-12-26,San Pedro de Buena Vista (GPRS),11.76,11.39,100.0,86.4,0.1
 2025-12-26,San Pedro de Macha,22.0,4.0,,,
 2025-12-26,San Pedro de Tiquina_M (GPRS),9.87,7.03,81.3,69.33,0.2
 2025-12-26,Santiago de Huata,16.0,5.0,,,5.6
 2025-12-26,Sara Ana,27.0,23.0,,,2.0
-2025-12-26,Sarco,,,,,6.8
-2025-12-26,Sella Quebrada,,,,,27.0
+2025-12-26,Sarco,23.0,12.0,,,6.8
+2025-12-26,Sella Quebrada,22.0,13.0,,,27.0
 2025-12-26,Sena_H (SAT),,,,,7.8
 2025-12-26,Senkata-D8,,,,,3.0
 2025-12-26,Sopachuy,,,,,38.6
 2025-12-26,Sorata,20.0,6.0,,,14.2
-2025-12-26,Sucre SENAMHI,,,,,14.6
+2025-12-26,Sucre SENAMHI,20.5,12.0,,,14.6
 2025-12-26,Sultaca_M (GPRS),8.11,6.44,92.91,67.14,
 2025-12-26,Sunjani (GPRS),6.21,4.46,93.9,86.8,3.1
-2025-12-26,Talula_Tako Tako,,,,,29.3
+2025-12-26,Talula_Tako Tako,18.0,10.5,,,29.3
 2025-12-26,Tarabuco,14.9,8.2,,,
-2025-12-26,Tarapaya,,,,,8.5
+2025-12-26,Tarapaya,20.5,10.0,,,8.5
+2025-12-26,Tarata,21.2,10.8,,,
 2025-12-26,Templo (GPRS),3.8,2.33,98.3,93.3,2.2
 2025-12-26,Temporal - SDC (GPRS),12.04,11.75,95.7,69.19,
 2025-12-26,Terrazas de Achumani,,,,,9.3
@@ -74547,64 +74564,64 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-26,Toralapa Iniaf (GPRS),7.8,6.7,97.0,81.0,1.0
 2025-12-26,Totora Qhocha_M,6.72,4.62,97.2,91.1,3.2
 2025-12-26,Totora i_M (GPRS),13.73,10.95,90.5,63.17,0.1
-2025-12-26,Trancas,,,,,52.0
-2025-12-26,Tucumillas,,,,,35.0
+2025-12-26,Trancas,23.0,13.0,,,52.0
+2025-12-26,Tucumillas,24.0,11.5,,,35.0
 2025-12-26,Tuni EPSAS,,,,,20.1
 2025-12-26,Tupiza,20.0,6.2,,,11.4
 2025-12-26,Tupiza_1_H (GPRS),,,,,4.3
-2025-12-26,Turumayo,,,,,42.6
+2025-12-26,Turumayo,28.0,14.0,,,42.6
 2025-12-26,Ucumasi,,,,,5.5
 2025-12-26,Uyuni,19.0,6.0,,,9.5
-2025-12-26,Viacha_M (GPRS),7.47,5.97,88.7,58.01,
+2025-12-26,Viacha_M (GPRS),7.47,5.97,88.7,58.01,1.1
 2025-12-26,Vila Vila - SDC (GPRS),13.59,12.87,87.2,73.61,0.7
 2025-12-26,Villa Alcala,,,,,59.0
 2025-12-26,Villa Copacabana,,,,,6.2
 2025-12-26,Villa Montes (Bombeo),,,,,8.0
 2025-12-26,Villa Puni,10.5,5.0,,,7.6
 2025-12-26,Villa Rivero_M (GPRS),12.09,11.26,99.68,70.63,0.2
-2025-12-26,Villa Serrano,,,,,37.5
+2025-12-26,Villa Serrano,20.0,14.0,,,37.5
 2025-12-26,Villa Tunari_H (GPRS),,,,,0.9
-2025-12-26,Villazon,,,,,30.5
+2025-12-26,Villazon,23.3,5.9,,,30.5
 2025-12-26,Vino Tinto,,,,,4.8
-2025-12-26,Viscachas Chirage (GPRS),6.67,4.7,92.1,87.0,
-2025-12-26,Vitichi,,,,,16.3
+2025-12-26,Viscachas Chirage (GPRS),6.67,4.7,92.1,87.0,0.3
+2025-12-26,Vitichi,22.2,8.4,,,16.3
 2025-12-26,Vivero Chimboco - SDC (GPRS),12.21,11.76,99.4,65.93,2.3
 2025-12-26,Vivero Viloma - SDC (GPRS),12.49,12.08,99.2,65.7,0.5
-2025-12-26,Yesera Norte,,,,,28.5
-2025-12-26,Yesera Sur,24.0,,,,
+2025-12-26,Yesera Norte,21.0,15.0,,,28.5
+2025-12-26,Yesera Sur,24.0,15.0,,,22.0
 2025-12-26,Yocalla,28.4,11.4,,,
 2025-12-26,Yotala,20.0,13.0,,,32.3
-2025-12-26,Zudañez,,,,,14.7
+2025-12-26,Zudañez,20.0,12.0,,,14.7
 2025-12-26,Ñoquejza,19.0,4.7,,,8.0
 2025-12-26,Ñucchu,,,,,20.5
-2025-12-27, Paniagua_M (GPRS),18.24,17.88,98.89,66.59,
+2025-12-27, Paniagua_M (GPRS),18.24,17.88,98.89,66.59,32.8
 2025-12-27,4 Esquinas (GPRS),4.69,2.6,87.8,67.61,
 2025-12-27,Acasio,24.0,10.0,,,24.2
 2025-12-27,Achiri,20.0,2.0,,,16.4
-2025-12-27,Achumani,,,,,1.2
-2025-12-27,Aguadas (GPRS),3.98,2.43,87.1,62.52,
+2025-12-27,Achumani,19.0,8.5,,,1.2
+2025-12-27,Aguadas (GPRS),3.98,2.43,87.1,62.52,6.4
 2025-12-27,Aguaraycito,30.0,22.0,,,
-2025-12-27,Aiquile (GPRS),13.91,11.61,94.5,36.88,
-2025-12-27,Alcantarí_Aeropuerto,,,,,5.2
+2025-12-27,Aiquile (GPRS),13.91,11.61,94.5,36.88,4.6
+2025-12-27,Alcantarí_Aeropuerto,20.4,8.4,,,5.2
 2025-12-27,Alto Obrajes_Barrio Magisterio,,,,,3.5
-2025-12-27,Alto Peñas (GPRS),3.4,2.01,80.1,54.29,
+2025-12-27,Alto Peñas (GPRS),3.4,2.01,80.1,54.29,15.7
 2025-12-27,Ancocala - Laja,,,,,5.0
 2025-12-27,Andamarca,26.4,4.2,,,2.1
 2025-12-27,Anzaldo,,,,,15.9
-2025-12-27,Anzaldo_M (GPRS),8.31,7.02,80.03,43.57,
+2025-12-27,Anzaldo_M (GPRS),8.31,7.02,80.03,43.57,11.4
 2025-12-27,Apolo_M (GPRS),15.54,15.43,99.51,79.59,0.6
-2025-12-27,Arani,,,,,3.1
-2025-12-27,Ayoma,23.2,4.2,,,
+2025-12-27,Arani,,15.0,,,3.1
+2025-12-27,Ayoma,23.2,4.2,,,2.9
 2025-12-27,Azurduy,23.0,9.5,,,
 2025-12-27,Cabaña Forestal Oruro,20.4,4.8,,,3.4
 2025-12-27,Caiza D,27.0,9.0,,,2.7
 2025-12-27,Calachaka Jahuira,,,,,26.6
 2025-12-27,Calacoto,,,,,2.0
 2025-12-27,Camargo_H (GPRS),,,,,13.1
-2025-12-27,Camargo_M (GPRS),14.33,13.19,51.87,33.18,
+2025-12-27,Camargo_M (GPRS),14.33,13.19,51.87,33.18,13.9
 2025-12-27,Camata,28.0,16.0,,,
 2025-12-27,Campamento Villa Tunari,,,,,45.0
-2025-12-27,Campanario,,,,,16.0
+2025-12-27,Campanario,20.0,7.0,,,16.0
 2025-12-27,Capinota,26.5,11.2,,,11.2
 2025-12-27,Carabuco,,5.3,,,
 2025-12-27,Caranavi,32.0,21.0,,,11.0
@@ -74612,8 +74629,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-27,Carura_M - Guanay (GPRS),20.34,19.88,97.93,71.6,0.1
 2025-12-27,Catacora,,,,,8.9
 2025-12-27,Cayarani,,,,,35.0
-2025-12-27,Cañas,,,,,42.0
-2025-12-27,Chacala Iniaf (GPRS),6.8,5.2,80.0,62.7,
+2025-12-27,Cañas,26.0,16.0,,,42.0
+2025-12-27,Chacala Iniaf (GPRS),6.8,5.2,80.0,62.7,182.0
 2025-12-27,Chaqui,19.7,3.8,,,
 2025-12-27,Chasqui (Escoma),,,,,7.2
 2025-12-27,Chillca,13.0,5.7,,,1.0
@@ -74623,67 +74640,68 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-27,Chirapaca,16.0,3.0,,,3.1
 2025-12-27,Chojñapata,,,,,6.3
 2025-12-27,Chorocona,,,,,7.1
-2025-12-27,Chua Cocani_M (GPRS),5.54,3.63,83.2,57.64,
-2025-12-27,Chuqui Chuqui,,,,,3.5
+2025-12-27,Chua Cocani_M (GPRS),5.54,3.63,83.2,57.64,9.8
+2025-12-27,Chuqui Chuqui,35.0,17.0,,,3.5
 2025-12-27,Chuquiago,28.0,11.0,,,6.0
 2025-12-27,Chuquiaguillo_LP,,,,,10.0
 2025-12-27,Ckochas,20.5,8.1,,,
 2025-12-27,Coimata,28.0,13.0,,,1.0
-2025-12-27,Colcha K,,,,,20.2
+2025-12-27,Colcha K,22.4,5.4,,,20.2
 2025-12-27,Collana,16.0,2.0,,,2.5
 2025-12-27,Colomi,22.0,8.0,,,16.5
 2025-12-27,Colquechaca_Potosí,18.6,4.0,,,20.5
 2025-12-27,Comarapa,,,,,3.9
-2025-12-27,Coripata,,,,,18.0
+2025-12-27,Coripata,27.0,15.0,,,18.0
 2025-12-27,Coroico_H (GPRS),,,,,34.1
 2025-12-27,Cosapa,13.5,6.0,,,5.2
 2025-12-27,Cotagaita (GPRS),14.13,12.23,79.41,69.83,
 2025-12-27,Cotagaita Mosoj Llajta,26.0,11.0,,,1.0
-2025-12-27,Covendo_M (GPRS),20.98,20.62,99.87,69.67,
+2025-12-27,Covendo_M (GPRS),20.98,20.62,99.87,69.67,2.4
 2025-12-27,Cruzpata (Escoma),,,,,8.1
 2025-12-27,Cuatro Cañadas - CEA-2 (GPRS),24.39,23.67,89.7,70.86,
 2025-12-27,Cuatro Cañadas - Colonia Chihuahua (GPRS),23.41,22.57,88.1,72.26,
-2025-12-27,Culpina,,,,,4.6
+2025-12-27,Culpina,22.0,7.4,,,4.6
 2025-12-27,Culta Challapata,18.5,0.0,,,
 2025-12-27,Culta San Pedro de Totora,16.0,3.0,,,
-2025-12-27,Desaguadero_M,7.18,5.35,86.6,63.73,
+2025-12-27,Desaguadero_M,7.18,5.35,86.6,63.73,21.3
 2025-12-27,El Belen,16.0,3.0,,,
 2025-12-27,El Puente,,,,,38.3
 2025-12-27,El Puente_H (GPRS),,,,,2.3
 2025-12-27,El Reloj,,,,,0.3
 2025-12-27,El Tejar (La Paz),,,,,2.0
 2025-12-27,El Villar,23.0,12.0,,,
-2025-12-27,Guajara-Mirim - Guayaramerín,,,,,5.8
+2025-12-27,Guajara-Mirim - Guayaramerín,32.4,21.6,,,5.8
 2025-12-27,Guanay_H (GPRS),,,,,7.7
 2025-12-27,Guayaramerin_M (GPRS),23.01,22.52,100.0,73.42,
 2025-12-27,Hampaturi EPSAS,,,,,26.8
 2025-12-27,Hichucota,10.0,0.0,,,11.8
-2025-12-27,Huancane Corapata_M (GPRS),3.97,0.94,77.74,48.9,
-2025-12-27,Huarisuyo (GPRS),3.58,-0.1,96.8,49.96,
+2025-12-27,Huancane Corapata_M (GPRS),3.97,0.94,77.74,48.9,2.3
+2025-12-27,Huarisuyo (GPRS),3.58,-0.1,96.8,49.96,3.1
 2025-12-27,Huayllamarca,17.0,3.0,,,
 2025-12-27,Huayrocondo,17.4,-0.2,,,
 2025-12-27,Incachaca EPSAS,,,,,18.7
 2025-12-27,Incalacaya,,,,,9.2
 2025-12-27,Incapampa - Coroico_M (GPRS),14.99,14.57,99.81,70.0,
 2025-12-27,Isla Del Sol,12.0,5.0,,,12.9
-2025-12-27,Isla Suriqui_M (GPRS),6.99,5.87,85.2,58.86,
+2025-12-27,Isla Suriqui_M (GPRS),6.99,5.87,85.2,58.86,6.2
 2025-12-27,Itau,,,,,3.5
 2025-12-27,Ixiamas S.(GPRS),21.2,20.9,100.0,91.8,0.6
 2025-12-27,Ixiamas_M (GPRS),20.47,20.06,98.85,85.68,0.2
-2025-12-27,Jesús de Machaca_M (GPRS),3.93,0.55,80.0,55.08,
+2025-12-27,Jesús de Machaca_M (GPRS),3.93,0.55,80.0,55.08,46.4
 2025-12-27,Jihuacuta,,,,,15.3
 2025-12-27,Juntas,,,,,16.2
 2025-12-27,La Asunta,31.0,,,,
 2025-12-27,La Asunta_H (GPRS),,,,,4.2
 2025-12-27,La Barranca  (Chuquisaca),22.0,7.0,,,
 2025-12-27,La Merced,27.0,18.0,,,
-2025-12-27,La Torre,,,,,17.0
+2025-12-27,La Torre,29.0,14.0,,,17.0
+2025-12-27,La Violeta,29.0,8.0,,,
 2025-12-27,Laguna Colorada (GPRS),2.19,0.67,99.4,72.82,2.7
 2025-12-27,Laykacota,16.0,6.5,,,
-2025-12-27,Llallagua,,,,,5.0
-2025-12-27,MONTERO GUABIRA CIMAR,,,,,7.0
+2025-12-27,Llallagua,17.0,5.1,,,5.0
+2025-12-27,MONTERO GUABIRA CIMAR,30.0,20.0,,,7.0
 2025-12-27,Mecapaca,,,,,1.9
-2025-12-27,Mecapaca_M (GPRS),11.64,10.73,100.0,46.99,
+2025-12-27,Mecapaca_M (GPRS),11.64,10.73,100.0,46.99,15.1
 2025-12-27,Milluni EPSAS,,,,,16.8
 2025-12-27,Minero (Unagro),31.1,23.6,,,
 2025-12-27,Mizque - SDC (GPRS),15.49,13.75,91.8,51.18,
@@ -74696,135 +74714,136 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-27,Oronkota PTI,30.1,17.5,,,
 2025-12-27,"PLM-T4, Pura pura",,,,,3.5
 2025-12-27,Padilla,25.0,13.0,,,
-2025-12-27,Pairumani,,12.0,,,5.0
+2025-12-27,Pairumani,27.0,12.0,,,5.0
 2025-12-27,Palca,,,,,6.2
 2025-12-27,Palca Grande,,,,,6.5
-2025-12-27,Palca_LP,,,,,6.5
-2025-12-27,Palos Blancos_M (GPRS),21.82,21.52,95.6,63.42,
+2025-12-27,Palca_LP,21.0,6.0,,,6.5
+2025-12-27,Palos Blancos_M (GPRS),21.82,21.52,95.6,63.42,28.7
 2025-12-27,Pampas de Lequezana,19.1,10.3,,,
 2025-12-27,Paracti,,,,,2.5
 2025-12-27,Pasankeri ,,,,,1.0
-2025-12-27,Patacamaya Iniaf (GPRS),7.2,6.5,72.8,49.4,
+2025-12-27,Patacamaya Iniaf (GPRS),7.2,6.5,72.8,49.4,2.6
 2025-12-27,Peña Amarilla_H (SAT),,,,,0.4
 2025-12-27,Pico de loro_H- SDC (GPRS),,,,,11.3
 2025-12-27,Pinos Sud,,,,,4.2
 2025-12-27,Pocohota - Jalsuri,,,,,6.0
 2025-12-27,Pocona - SDC (GPRS),13.63,11.0,71.83,46.48,
-2025-12-27,Pojo - SDC (GPRS),14.86,13.2,78.28,64.21,
+2025-12-27,Pojo - SDC (GPRS),14.86,13.2,78.28,64.21,0.9
 2025-12-27,Porco,19.0,4.0,,,
 2025-12-27,Porvenir - PSM,,,,,33.2
 2025-12-27,Porvenir_H (SAT),,,,,0.2
 2025-12-27,Potolo,,,,,7.0
-2025-12-27,Potosi Los Pinos,20.5,7.5,,,
-2025-12-27,Presa Misicuni (GPRS),5.87,4.84,87.6,66.73,
+2025-12-27,Potosi Los Pinos,20.5,7.5,,,0.5
+2025-12-27,Presa Misicuni (GPRS),5.87,4.84,87.6,66.73,8.7
 2025-12-27,Pucarani,,,,,0.7
 2025-12-27,Puente Abra_H- SDC (GPRS),,,,,5.3
 2025-12-27,Puente Aruma,,,,,12.1
 2025-12-27,Puente Sucre,,,,,2.0
 2025-12-27,Puna,17.5,5.0,,,
 2025-12-27,Punilla,,,,,23.2
-2025-12-27,Putucuni Calientes (GPRS),1.98,1.03,85.3,77.98,
+2025-12-27,Putucuni Calientes (GPRS),1.98,1.03,85.3,77.98,14.1
 2025-12-27,Quetenas (GPRS),4.55,2.64,84.5,50.85,
-2025-12-27,Ravelo,,,,,5.3
+2025-12-27,Ravelo,20.0,7.0,,,5.3
 2025-12-27,Ravelo_M (GPRS),,,247.6,247.6,0.2
 2025-12-27,Redencion Pampa,28.0,14.0,,,
 2025-12-27,Río Chilenas (GPRS),3.9,2.73,89.3,55.07,0.5
 2025-12-27,Sacabaya,19.0,4.4,,,2.6
 2025-12-27,Sacaca,20.2,1.6,,,16.3
-2025-12-27,Sacacani_M (GPRS),5.0,1.62,69.61,49.06,
+2025-12-27,Sacacani_M (GPRS),5.0,1.62,69.61,49.06,6.4
 2025-12-27,Sacahuaya,,,,,18.1
 2025-12-27,Sacani Santiago (Catacora),,,,,0.1
 2025-12-27,Salinas Iniaf (GPRS),7.3,6.3,79.3,65.4,
 2025-12-27,Salla,,,,,2.1
-2025-12-27,Salo_M (GPRS),9.32,6.04,58.31,30.2,
+2025-12-27,Salo_M (GPRS),9.32,6.04,58.31,30.2,3.5
 2025-12-27,Samaipata,,,,,2.0
-2025-12-27,Samasa,,,,,2.4
+2025-12-27,Samasa,26.0,5.2,,,2.4
 2025-12-27,San Andres,31.0,16.0,,,
 2025-12-27,San Andres de Machaca_M (GPRS),,,96.7,34.03,3.1
 2025-12-27,San Antonio - Los Ángeles (GPRS),23.35,22.83,90.5,78.63,
 2025-12-27,San Benito,23.0,5.0,,,5.0
 2025-12-27,San Calixto,16.6,7.0,,,3.2
-2025-12-27,San Jacinto Sud,,,,,17.0
-2025-12-27,San Jacinto_M (GPRS),18.39,16.16,82.0,57.82,
+2025-12-27,San Jacinto Sud,30.5,14.5,,,17.0
+2025-12-27,San Jacinto_M (GPRS),18.39,16.16,82.0,57.82,2.1
 2025-12-27,San Juan de Yapacaní,,,,,0.2
 2025-12-27,San Julian - Comunidad Los Angeles (GPRS),24.5,23.71,90.6,77.66,
 2025-12-27,San Julian - Nucleo 32 (GPRS),24.5,23.98,91.2,74.06,
-2025-12-27,San Lucas,,,,,3.5
+2025-12-27,San Lucas,23.0,9.0,,,3.5
 2025-12-27,San Martin,18.0,5.0,,,5.0
 2025-12-27,San Pablo de Lipez,15.0,4.2,,,15.0
-2025-12-27,San Pablo de Lipez (GPRS),5.48,4.25,80.4,52.0,
+2025-12-27,San Pablo de Lipez (GPRS),5.48,4.25,80.4,52.0,19.1
 2025-12-27,San Pedro - Río Victoria (GPRS),23.33,22.33,87.9,75.23,
-2025-12-27,San Pedro de Buena Vista,,,,,21.0
-2025-12-27,San Pedro de Buena Vista (GPRS),11.55,9.88,88.5,58.47,
-2025-12-27,San Pedro de Macha,,,,,6.5
-2025-12-27,San Pedro de Tiquina_M (GPRS),8.62,7.31,86.5,63.82,
+2025-12-27,San Pedro de Buena Vista,23.8,9.0,,,21.0
+2025-12-27,San Pedro de Buena Vista (GPRS),11.55,9.88,88.5,58.47,21.6
+2025-12-27,San Pedro de Macha,19.0,3.0,,,6.5
+2025-12-27,San Pedro de Tiquina_M (GPRS),8.62,7.31,86.5,63.82,15.9
 2025-12-27,Santiago de Huata,18.0,3.0,,,1.0
 2025-12-27,Santiago de Machaca,,,,,10.4
 2025-12-27,Sara Ana,26.0,22.0,,,
-2025-12-27,Sarco,,,,,1.6
-2025-12-27,Sella Quebrada,,,,,6.5
+2025-12-27,Sarco,25.0,10.5,,,1.6
+2025-12-27,Sella Quebrada,25.5,12.5,,,6.5
 2025-12-27,Sena_H (SAT),,,,,27.0
 2025-12-27,Senkata-D8,,,,,1.4
 2025-12-27,Sopachuy,,,,,2.5
 2025-12-27,Sorata,21.0,7.0,,,2.3
-2025-12-27,Sucre SENAMHI,,,,,0.4
-2025-12-27,Sultaca_M (GPRS),9.42,7.87,68.76,27.93,
-2025-12-27,Sunjani (GPRS),5.07,3.37,97.4,63.18,
-2025-12-27,Talula_Tako Tako,,,,,2.8
+2025-12-27,Sucre SENAMHI,22.5,11.5,,,0.4
+2025-12-27,Sultaca_M (GPRS),9.42,7.87,68.76,27.93,2.5
+2025-12-27,Sunjani (GPRS),5.07,3.37,97.4,63.18,6.4
+2025-12-27,Talula_Tako Tako,23.0,8.0,,,2.8
 2025-12-27,Tarabuco,14.1,8.1,,,
 2025-12-27,Tarapaya,25.0,5.2,,,
-2025-12-27,Templo (GPRS),3.69,1.76,94.5,64.03,
+2025-12-27,Tarata,24.0,7.0,,,
+2025-12-27,Templo (GPRS),3.69,1.76,94.5,64.03,6.0
 2025-12-27,Temporal - SDC (GPRS),10.56,8.62,60.25,6.21,
 2025-12-27,Terrazas de Achumani,,,,,5.2
 2025-12-27,Tinguipaya,21.3,5.2,,,
 2025-12-27,Tiraque,19.0,4.0,,,
-2025-12-27,Tiraque_M (GPRS),7.51,6.35,69.54,54.12,
+2025-12-27,Tiraque_M (GPRS),7.51,6.35,69.54,54.12,1.8
 2025-12-27,Todos Santos_Or,13.5,2.5,,,8.4
-2025-12-27,Toledo (GPRS),6.91,5.04,60.78,43.96,
+2025-12-27,Toledo (GPRS),6.91,5.04,60.78,43.96,4.2
 2025-12-27,Toma Ravelo_M (GPRS),,,94.3,39.19,1.0
 2025-12-27,Tomave,19.0,5.5,,,12.0
-2025-12-27,Toralapa Iniaf (GPRS),7.3,5.5,75.1,64.7,
-2025-12-27,Totora Qhocha_M,5.93,4.63,83.2,68.27,
-2025-12-27,Totora i_M (GPRS),11.49,10.07,65.6,30.52,
+2025-12-27,Toralapa Iniaf (GPRS),7.3,5.5,75.1,64.7,1.4
+2025-12-27,Totora Qhocha_M,5.93,4.63,83.2,68.27,1.4
+2025-12-27,Totora i_M (GPRS),11.49,10.07,65.6,30.52,3.4
 2025-12-27,Trancas,23.0,18.0,,,
-2025-12-27,Tucumillas,,,,,8.0
+2025-12-27,Tucumillas,23.0,12.0,,,8.0
 2025-12-27,Tuni EPSAS,,,,,31.3
 2025-12-27,Tupiza,24.6,10.4,,,3.8
 2025-12-27,Turumayo,30.0,14.0,,,
 2025-12-27,Ucumasi,,,,,7.0
 2025-12-27,Uyuni,19.2,6.5,,,1.5
-2025-12-27,Viacha_M (GPRS),3.51,1.91,79.83,46.73,
-2025-12-27,Vila Vila - SDC (GPRS),11.92,11.02,69.0,45.44,
+2025-12-27,Viacha_M (GPRS),3.51,1.91,79.83,46.73,1.9
+2025-12-27,Vila Vila - SDC (GPRS),11.92,11.02,69.0,45.44,0.7
 2025-12-27,Villa Copacabana,,,,,6.0
 2025-12-27,Villa Puni,12.5,5.5,,,
-2025-12-27,Villa Rivero_M (GPRS),10.1,8.7,83.54,42.07,
-2025-12-27,Villa Serrano,,,,,6.5
+2025-12-27,Villa Rivero_M (GPRS),10.1,8.7,83.54,42.07,1.8
+2025-12-27,Villa Serrano,29.5,11.0,,,6.5
 2025-12-27,Villa Tunari_H (GPRS),,,,,30.1
 2025-12-27,Villazon,24.2,6.3,,,
 2025-12-27,Vino Tinto,,,,,3.3
 2025-12-27,Viscachas Chirage (GPRS),5.24,4.34,89.8,71.31,0.2
-2025-12-27,Vitichi,,,,,7.5
-2025-12-27,Vivero Chimboco - SDC (GPRS),10.13,8.29,67.62,45.5,
-2025-12-27,Vivero Viloma - SDC (GPRS),11.57,9.8,51.24,1.24,
-2025-12-27,Yesera Norte,,,,,6.8
-2025-12-27,Yesera Sur,26.0,,,,
+2025-12-27,Vitichi,27.2,10.6,,,7.5
+2025-12-27,Vivero Chimboco - SDC (GPRS),10.13,8.29,67.62,45.5,2.4
+2025-12-27,Vivero Viloma - SDC (GPRS),11.57,9.8,51.24,1.24,5.6
+2025-12-27,Yesera Norte,21.0,14.0,,,6.8
+2025-12-27,Yesera Sur,26.0,13.0,,,
 2025-12-27,Yocalla,29.3,12.3,,,3.2
 2025-12-27,Yotala,21.0,10.0,,,
-2025-12-27,Zudañez,,,,,5.4
+2025-12-27,Zudañez,26.0,12.0,,,5.4
 2025-12-27,Ñoquejza,18.0,5.0,,,12.0
-2025-12-28, Paniagua_M (GPRS),18.67,18.2,99.78,70.28,
+2025-12-28, Paniagua_M (GPRS),18.67,18.2,99.78,70.28,40.5
 2025-12-28,4 Esquinas (GPRS),5.54,5.17,89.7,70.69,
 2025-12-28,Abapo_H (SAT),,,,,2.0
 2025-12-28,Acasio,19.0,11.0,,,39.3
 2025-12-28,Achiri,16.5,0.5,,,34.1
 2025-12-28,Achocalla,,,,,11.2
-2025-12-28,Achumani,,,,,4.3
+2025-12-28,Achumani,16.0,9.0,,,4.3
 2025-12-28,Aguadas (GPRS),5.52,4.95,91.0,62.59,0.1
 2025-12-28,Aguaraycito,38.0,22.0,,,
 2025-12-28,Aiquile (GPRS),15.28,13.66,90.6,64.57,0.4
 2025-12-28,Alcantarí_Aeropuerto,19.5,9.1,,,
 2025-12-28,Alto Obrajes_Barrio Magisterio,,,,,4.0
-2025-12-28,Alto Peñas (GPRS),5.44,3.77,97.4,67.85,
+2025-12-28,Alto Peñas (GPRS),5.44,3.77,97.4,67.85,1.8
 2025-12-28,Ancoraimes,,,,,5.2
 2025-12-28,Andamarca,23.5,6.1,,,18.8
 2025-12-28,Anzaldo_M (GPRS),12.41,9.86,97.99,67.95,0.1
@@ -74832,15 +74851,15 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Arani,26.0,,,,
 2025-12-28,Ayo Ayo,,,,,3.5
 2025-12-28,Ayoma,22.4,8.2,,,
-2025-12-28,Azurduy,,,,,4.0
+2025-12-28,Azurduy,24.0,10.0,,,4.0
 2025-12-28,Cabaña Forestal Oruro,16.6,6.8,,,4.4
 2025-12-28,Caiza D,26.0,10.0,,,1.4
 2025-12-28,Calachaka Jahuira,,,,,24.3
 2025-12-28,Calacoto,,,,,12.0
 2025-12-28,Camargo_H (GPRS),,,,,1.5
-2025-12-28,Camargo_M (GPRS),16.24,13.09,56.88,31.12,
-2025-12-28,Camata,,,,,13.0
-2025-12-28,Campanario,,,,,24.6
+2025-12-28,Camargo_M (GPRS),16.24,13.09,56.88,31.12,1.5
+2025-12-28,Camata,28.0,17.0,,,13.0
+2025-12-28,Campanario,19.0,5.0,,,24.6
 2025-12-28,Capinota,27.0,12.5,,,6.5
 2025-12-28,Carabuco,,5.0,,,11.7
 2025-12-28,Caranavi,33.5,21.5,,,8.5
@@ -74848,8 +74867,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Carura_M - Guanay (GPRS),21.01,20.05,98.51,70.2,0.3
 2025-12-28,Catacora,,,,,15.7
 2025-12-28,Cayarani,,,,,18.2
-2025-12-28,Cañas,,,,,24.0
-2025-12-28,Chacala Iniaf (GPRS),7.5,4.7,82.0,65.7,
+2025-12-28,Cañas,31.0,15.0,,,24.0
+2025-12-28,Chacala Iniaf (GPRS),7.5,4.7,82.0,65.7,24.0
 2025-12-28,Chaqui,17.6,5.0,,,6.3
 2025-12-28,Chasqui (Escoma),,,,,7.8
 2025-12-28,Chillca,16.0,5.0,,,3.0
@@ -74865,24 +74884,24 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Chuquiaguillo_LP,,,,,4.9
 2025-12-28,Ckochas,19.1,8.4,,,
 2025-12-28,Coimata,29.0,12.0,,,18.0
-2025-12-28,Colcha K,,,,,14.8
+2025-12-28,Colcha K,23.6,6.2,,,14.8
 2025-12-28,Collana,15.0,3.0,,,4.8
 2025-12-28,Colomi,11.0,7.0,,,5.5
 2025-12-28,Colquechaca_Potosí,17.8,3.6,,,
 2025-12-28,Comarapa,,,,,1.9
 2025-12-28,Conchamarca,,,,,11.7
-2025-12-28,Coripata,,,,,16.5
+2025-12-28,Coripata,26.0,15.5,,,16.5
 2025-12-28,Coroico_H (GPRS),,,,,3.0
 2025-12-28,Cosapa,10.2,5.2,,,2.5
-2025-12-28,Cotagaita (GPRS),17.54,14.46,62.1,46.19,
+2025-12-28,Cotagaita (GPRS),17.54,14.46,62.1,46.19,3.9
 2025-12-28,Cotagaita Mosoj Llajta,27.0,10.0,,,
 2025-12-28,Cotagaita_H (GPRS),,,,,4.0
 2025-12-28,Covendo_M (GPRS),21.63,21.13,99.89,66.85,
 2025-12-28,Cruzpata (Escoma),,,,,9.4
-2025-12-28,Cuatro Cañadas - CEA-2 (GPRS),24.0,23.15,85.2,73.02,
+2025-12-28,Cuatro Cañadas - CEA-2 (GPRS),24.0,23.15,85.2,73.02,1.8
 2025-12-28,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.34,23.42,82.9,69.41,
 2025-12-28,Cuesta del Zorro (Catacora),,,,,0.1
-2025-12-28,Culpina,,,,,1.3
+2025-12-28,Culpina,22.1,7.2,,,1.3
 2025-12-28,Culta Challapata,14.0,2.0,,,10.3
 2025-12-28,Culta San Pedro de Totora,15.0,2.0,,,
 2025-12-28,Desaguadero_M,2.47,0.56,89.6,73.96,
@@ -74894,40 +74913,40 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,El Villar,26.8,13.0,,,
 2025-12-28,Emborozu,,,,,37.0
 2025-12-28,Entre Rios (TJA),,,,,22.0
-2025-12-28,Guajara-Mirim - Guayaramerín,,,,,0.2
+2025-12-28,Guajara-Mirim - Guayaramerín,34.2,22.4,,,0.2
 2025-12-28,Guanay_H (GPRS),,,,,0.2
-2025-12-28,Guayaramerin_M (GPRS),23.94,23.56,100.0,79.18,
+2025-12-28,Guayaramerin_M (GPRS),23.94,23.56,100.0,79.18,6.4
 2025-12-28,Hampaturi EPSAS,,,,,2.4
 2025-12-28,Hichucota,9.0,1.0,,,4.6
 2025-12-28,Huancane Corapata_M (GPRS),6.73,3.57,85.3,58.08,
-2025-12-28,Huarisuyo (GPRS),6.61,4.01,88.5,61.92,
-2025-12-28,Huayllamarca,,,,,1.6
+2025-12-28,Huarisuyo (GPRS),6.61,4.01,88.5,61.92,3.5
+2025-12-28,Huayllamarca,17.2,2.0,,,1.6
 2025-12-28,Huayrocondo,16.5,3.5,,,3.8
 2025-12-28,Incachaca EPSAS,,,,,2.3
 2025-12-28,Incalacaya,,,,,4.9
 2025-12-28,Incapampa - Coroico_M (GPRS),15.32,14.94,99.8,77.95,
 2025-12-28,Isla Del Sol,11.0,4.0,,,6.4
-2025-12-28,Isla Suriqui_M (GPRS),5.6,4.62,86.4,72.2,
+2025-12-28,Isla Suriqui_M (GPRS),5.6,4.62,86.4,72.2,7.9
 2025-12-28,Itau,,,,,8.5
 2025-12-28,Ixiamas S.(GPRS),21.6,21.3,100.0,76.6,
-2025-12-28,Ixiamas_M (GPRS),21.26,20.56,98.89,65.26,
+2025-12-28,Ixiamas_M (GPRS),21.26,20.56,98.89,65.26,0.5
 2025-12-28,Jesús de Machaca_M (GPRS),1.0,0.02,90.4,71.3,0.5
 2025-12-28,Jihuacuta,,,,,18.1
 2025-12-28,Juntas,,,,,10.0
 2025-12-28,La Asunta,32.0,,,,18.8
 2025-12-28,La Asunta_H (GPRS),,,,,3.3
 2025-12-28,La Barranca  (Chuquisaca),27.0,4.0,,,
-2025-12-28,La Merced,,,,,13.5
-2025-12-28,La Torre,,,,,14.0
-2025-12-28,La Violeta,,,,,12.0
-2025-12-28,Laguna Colorada (GPRS),3.16,1.94,77.71,52.99,
+2025-12-28,La Merced,28.0,16.0,,,13.5
+2025-12-28,La Torre,27.0,13.0,,,14.0
+2025-12-28,La Violeta,29.0,12.0,,,12.0
+2025-12-28,Laguna Colorada (GPRS),3.16,1.94,77.71,52.99,5.1
 2025-12-28,Laykacota,15.8,6.6,,,
-2025-12-28,Llallagua,,,,,4.0
+2025-12-28,Llallagua,11.8,6.1,,,4.0
 2025-12-28,MONTERO GUABIRA CIMAR,33.0,20.0,,,
 2025-12-28,Mecapaca,,,,,16.9
-2025-12-28,Mecapaca_M (GPRS),13.41,9.43,100.0,68.13,
+2025-12-28,Mecapaca_M (GPRS),13.41,9.43,100.0,68.13,1.6
 2025-12-28,Milluni EPSAS,,,,,3.0
-2025-12-28,Minero (Unagro),,,,,0.2
+2025-12-28,Minero (Unagro),31.8,23.3,,,0.2
 2025-12-28,Misicuni,,,,,6.7
 2025-12-28,Mizque - SDC (GPRS),15.43,13.08,92.6,61.4,0.1
 2025-12-28,Mojo,19.6,8.3,,,
@@ -74935,21 +74954,21 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Narvaez,,,,,69.0
 2025-12-28,Nuevo Mundo,,,,,12.6
 2025-12-28,Okinawa I,31.0,22.0,,,
-2025-12-28,Omereque - SDC (GPRS),21.92,19.59,88.8,80.7,
+2025-12-28,Omereque - SDC (GPRS),21.92,19.59,88.8,80.7,0.1
 2025-12-28,Opoqueri,15.5,4.5,,,
-2025-12-28,Oronkota PTI,,,,,12.4
+2025-12-28,Oronkota PTI,27.0,16.4,,,12.4
 2025-12-28,"PLM-T4, Pura pura",,,,,7.3
-2025-12-28,Padilla,,,,,7.0
-2025-12-28,Pairumani,,12.0,,,2.0
+2025-12-28,Padilla,19.0,12.0,,,7.0
+2025-12-28,Pairumani,27.0,12.0,,,2.0
 2025-12-28,Pajonal,,,,,22.0
 2025-12-28,Palca,,,,,3.1
 2025-12-28,Palca Grande,,,,,1.5
-2025-12-28,Palca_LP,,,,,2.7
-2025-12-28,Palos Blancos_M (GPRS),22.04,21.64,99.99,66.27,
+2025-12-28,Palca_LP,17.0,7.0,,,2.7
+2025-12-28,Palos Blancos_M (GPRS),22.04,21.64,99.99,66.27,0.2
 2025-12-28,Pampas de Lequezana,20.0,12.1,,,2.5
 2025-12-28,Paracti,,,,,2.0
 2025-12-28,Pasankeri ,,,,,3.7
-2025-12-28,Patacamaya Iniaf (GPRS),8.4,5.5,86.5,63.2,
+2025-12-28,Patacamaya Iniaf (GPRS),8.4,5.5,86.5,63.2,4.4
 2025-12-28,Peña Amarilla_H (SAT),,,,,1.4
 2025-12-28,Pico de loro_H- SDC (GPRS),,,,,0.6
 2025-12-28,Pinos Sud,,,,,6.1
@@ -74962,13 +74981,13 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Porvenir_H (SAT),,,,,0.4
 2025-12-28,Potolo,,,,,8.0
 2025-12-28,Potosi Los Pinos,19.4,6.2,,,
-2025-12-28,Presa Misicuni (GPRS),6.72,5.56,90.2,72.4,
+2025-12-28,Presa Misicuni (GPRS),6.72,5.56,90.2,72.4,1.9
 2025-12-28,Pucarani,,,,,1.6
 2025-12-28,Puente Abra_H- SDC (GPRS),,,,,0.7
-2025-12-28,Puna,,,,,0.5
+2025-12-28,Puna,15.0,7.0,,,0.5
 2025-12-28,Punilla,,,,,8.6
 2025-12-28,Putucuni Calientes (GPRS),3.01,2.3,94.1,87.0,0.2
-2025-12-28,Quetenas (GPRS),4.57,4.11,84.2,55.51,
+2025-12-28,Quetenas (GPRS),4.57,4.11,84.2,55.51,0.1
 2025-12-28,Ravelo,20.0,5.0,,,
 2025-12-28,Ravelo_M (GPRS),,,247.6,247.6,0.3
 2025-12-28,Redencion Pampa,28.0,12.0,,,
@@ -74978,9 +74997,9 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Sacacani_M (GPRS),6.64,3.75,88.2,69.7,
 2025-12-28,Sacahuaya,,,,,33.5
 2025-12-28,Sacani Santiago (Catacora),,,,,5.3
-2025-12-28,Salinas Iniaf (GPRS),8.2,6.8,77.2,68.6,
+2025-12-28,Salinas Iniaf (GPRS),8.2,6.8,77.2,68.6,2.0
 2025-12-28,Salla,,,,,7.0
-2025-12-28,Salo_M (GPRS),11.5,8.97,84.77,52.77,
+2025-12-28,Salo_M (GPRS),11.5,8.97,84.77,52.77,14.6
 2025-12-28,Samasa,19.2,6.0,,,
 2025-12-28,San Andres,29.5,15.0,,,26.7
 2025-12-28,San Andres de Machaca_M (GPRS),,,97.4,41.45,47.2
@@ -74988,8 +75007,8 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,San Antonio - Los Ángeles (GPRS),23.95,23.01,87.7,77.82,
 2025-12-28,San Benito,25.0,5.0,,,5.0
 2025-12-28,San Calixto,16.8,6.8,,,3.4
-2025-12-28,San Jacinto Sud,,,,,17.0
-2025-12-28,San Jacinto_M (GPRS),15.9,13.97,97.4,66.58,
+2025-12-28,San Jacinto Sud,29.5,14.0,,,17.0
+2025-12-28,San Jacinto_M (GPRS),15.9,13.97,97.4,66.58,4.0
 2025-12-28,San Josecito,,,,,25.0
 2025-12-28,San Julian - Comunidad Los Angeles (GPRS),24.5,24.04,86.7,68.72,
 2025-12-28,San Julian - Nucleo 32 (GPRS),24.24,23.65,85.3,73.75,
@@ -74998,26 +75017,27 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,San Pablo de Lipez,14.0,3.0,,,19.0
 2025-12-28,San Pablo de Lipez (GPRS),2.05,1.51,87.0,73.18,0.2
 2025-12-28,San Pedro - Río Victoria (GPRS),23.98,23.71,86.3,74.99,
-2025-12-28,San Pedro de Buena Vista,,,,,25.5
-2025-12-28,San Pedro de Buena Vista (GPRS),12.51,10.53,92.9,59.62,
+2025-12-28,San Pedro de Buena Vista,18.9,10.0,,,25.5
+2025-12-28,San Pedro de Buena Vista (GPRS),12.51,10.53,92.9,59.62,9.7
 2025-12-28,San Pedro de Macha,18.0,5.0,,,
 2025-12-28,San Pedro de Tiquina_M (GPRS),5.01,4.35,90.2,69.27,0.3
 2025-12-28,Santiago de Huata,17.0,4.0,,,11.3
 2025-12-28,Santiago de Machaca,,,,,29.5
 2025-12-28,Sara Ana,36.0,22.0,,,1.0
-2025-12-28,Sarco,,,,,19.0
+2025-12-28,Sarco,22.0,11.1,,,19.0
 2025-12-28,Saykan Perulas,,,,,14.9
-2025-12-28,Sella Quebrada,,,,,17.0
+2025-12-28,Sella Quebrada,26.0,12.0,,,17.0
 2025-12-28,Sena_H (SAT),,,,,7.8
 2025-12-28,Senkata-D8,,,,,14.8
 2025-12-28,Sopachuy,,,,,3.6
 2025-12-28,Sorata,22.0,6.0,,,1.5
 2025-12-28,Sucre SENAMHI,24.2,12.0,,,
-2025-12-28,Sultaca_M (GPRS),7.05,6.37,71.4,36.5,
-2025-12-28,Sunjani (GPRS),5.67,5.09,96.4,78.68,
+2025-12-28,Sultaca_M (GPRS),7.05,6.37,71.4,36.5,11.9
+2025-12-28,Sunjani (GPRS),5.67,5.09,96.4,78.68,3.7
 2025-12-28,Talula_Tako Tako,22.0,12.0,,,
-2025-12-28,Tarabuco,,,,,2.5
+2025-12-28,Tarabuco,14.1,8.3,,,2.5
 2025-12-28,Tarapaya,24.0,5.8,,,
+2025-12-28,Tarata,22.2,11.0,,,
 2025-12-28,Templo (GPRS),3.83,2.98,99.2,82.3,0.1
 2025-12-28,Temporal - SDC (GPRS),11.87,11.34,97.8,10.85,
 2025-12-28,Terrazas de Achumani,,,,,1.0
@@ -75025,25 +75045,25 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Tiraque,22.0,5.0,,,12.5
 2025-12-28,Tiraque_M (GPRS),8.82,8.47,91.7,64.63,1.3
 2025-12-28,Todos Santos_Or,12.5,4.0,,,4.2
-2025-12-28,Toledo (GPRS),9.2,5.84,86.7,66.07,
+2025-12-28,Toledo (GPRS),9.2,5.84,86.7,66.07,6.1
 2025-12-28,Toma Ravelo_M (GPRS),,,93.8,51.2,4.7
 2025-12-28,Tomave,20.0,6.5,,,3.5
 2025-12-28,Toralapa Iniaf (GPRS),7.6,7.2,100.0,86.1,0.8
 2025-12-28,Totora Qhocha_M,7.57,6.06,98.9,83.1,3.0
-2025-12-28,Totora i_M (GPRS),14.77,11.04,81.19,46.06,
-2025-12-28,Trancas,,,,,55.0
+2025-12-28,Totora i_M (GPRS),14.77,11.04,81.19,46.06,6.7
+2025-12-28,Trancas,27.0,16.0,,,55.0
 2025-12-28,Tucumillas,26.0,13.5,,,
 2025-12-28,Tuni EPSAS,,,,,4.7
 2025-12-28,Tupiza,24.2,11.6,,,1.5
 2025-12-28,Tupiza_1_H (GPRS),,,,,3.3
-2025-12-28,Turumayo,,,,,19.5
+2025-12-28,Turumayo,31.0,14.0,,,19.5
 2025-12-28,Ucumasi,,,,,3.0
 2025-12-28,Uyuni,18.0,6.0,,,3.0
-2025-12-28,Viacha_M (GPRS),6.62,3.48,86.0,55.72,
-2025-12-28,Vila Vila - SDC (GPRS),14.1,13.31,92.4,65.75,
+2025-12-28,Viacha_M (GPRS),6.62,3.48,86.0,55.72,0.9
+2025-12-28,Vila Vila - SDC (GPRS),14.1,13.31,92.4,65.75,13.9
 2025-12-28,Villa Copacabana,,,,,3.9
 2025-12-28,Villa Puni,12.0,4.5,,,11.6
-2025-12-28,Villa Rivero_M (GPRS),14.49,11.56,99.68,54.27,
+2025-12-28,Villa Rivero_M (GPRS),14.49,11.56,99.68,54.27,1.9
 2025-12-28,Villa Serrano,25.4,10.5,,,
 2025-12-28,Villa Tunari_H (GPRS),,,,,0.3
 2025-12-28,Villazon,21.2,4.3,,,
@@ -75053,21 +75073,21 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-28,Vivero Chimboco - SDC (GPRS),13.54,12.0,99.4,69.13,0.5
 2025-12-28,Vivero Viloma - SDC (GPRS),15.95,12.89,83.9,7.98,0.4
 2025-12-28,Viña Quemada,,,,,4.2
-2025-12-28,Yesera Norte,,,,,29.3
-2025-12-28,Yesera Sur,25.0,,,,
+2025-12-28,Yesera Norte,25.0,11.0,,,29.3
+2025-12-28,Yesera Sur,25.0,14.0,,,26.0
 2025-12-28,Yocalla,30.1,10.2,,,1.2
 2025-12-28,Yotala,24.0,10.0,,,
 2025-12-28,Zudañez,25.0,13.0,,,
 2025-12-28,Ñoquejza,18.2,4.4,,,
-2025-12-29, Paniagua_M (GPRS),20.23,18.77,99.77,67.38,
+2025-12-29, Paniagua_M (GPRS),20.23,18.77,99.77,67.38,1.8
 2025-12-29,4 Esquinas (GPRS),5.88,5.59,91.1,72.92,
 2025-12-29,Abapo_H (SAT),,,,,0.2
 2025-12-29,Acasio,18.0,16.0,,,48.4
 2025-12-29,Achiri,18.5,1.0,,,
 2025-12-29,Achocalla,,,,,6.5
-2025-12-29,Achumani,,,,,1.4
+2025-12-29,Achumani,20.0,10.0,,,1.4
 2025-12-29,Aguadas (GPRS),6.04,5.64,90.1,66.8,0.7
-2025-12-29,Aguaraycito,26.0,22.0,,,
+2025-12-29,Aguaraycito,26.0,22.0,,,19.3
 2025-12-29,Aiquile (GPRS),16.04,13.95,93.6,63.21,0.1
 2025-12-29,Alcantarí_Aeropuerto,18.0,10.2,,,
 2025-12-29,Alto Obrajes_Barrio Magisterio,,,,,2.9
@@ -75078,17 +75098,17 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,Anzaldo,,,,,10.5
 2025-12-29,Anzaldo_M (GPRS),12.3,10.47,96.06,66.33,0.1
 2025-12-29,Apolo_M (GPRS),17.24,16.72,85.06,58.98,
-2025-12-29,Arani,26.0,,,,
-2025-12-29,Ayoma,19.3,7.2,,,
-2025-12-29,Azurduy,,,,,10.0
-2025-12-29,Cabaña Forestal Oruro,,7.2,,,
+2025-12-29,Arani,26.0,11.0,,,
+2025-12-29,Ayoma,19.3,7.2,,,17.4
+2025-12-29,Azurduy,23.0,9.0,,,10.0
+2025-12-29,Cabaña Forestal Oruro,19.9,7.2,,,2.0
 2025-12-29,Caiza D,26.2,9.0,,,
 2025-12-29,Calachaka Jahuira,,,,,5.0
 2025-12-29,Camargo_H (GPRS),,,,,0.1
 2025-12-29,Camargo_M (GPRS),15.43,12.42,76.57,49.38,
 2025-12-29,Camata,29.0,16.0,,,
 2025-12-29,Campamento Villa Tunari,,,,,30.0
-2025-12-29,Campanario,,,,,8.7
+2025-12-29,Campanario,17.0,6.0,,,8.7
 2025-12-29,Capinota,28.0,13.0,,,
 2025-12-29,Carabuco,,4.9,,,1.8
 2025-12-29,Caranavi,33.0,22.0,,,9.5
@@ -75096,14 +75116,14 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,Carura_M - Guanay (GPRS),21.37,20.74,98.43,76.22,0.3
 2025-12-29,Catacora,,,,,5.8
 2025-12-29,Cayarani,,,,,22.7
-2025-12-29,Cañas,,,,,24.0
+2025-12-29,Cañas,28.0,17.0,,,24.0
 2025-12-29,Chacala Iniaf (GPRS),7.1,6.7,82.1,59.3,
 2025-12-29,Chaqui,16.9,7.8,,,8.7
 2025-12-29,Chasqui (Escoma),,,,,6.0
 2025-12-29,Chillca,18.5,5.9,,,3.6
 2025-12-29,Chinchaya,,,,,11.0
 2025-12-29,Chinoli,19.1,8.0,,,
-2025-12-29,Chipaya - GPRS,,2.6,,,
+2025-12-29,Chipaya - GPRS,19.8,2.6,,,
 2025-12-29,Chirapaca,17.0,5.0,,,5.0
 2025-12-29,Chocolatal,,,,,1.0
 2025-12-29,Chojñapata,,,,,5.7
@@ -75120,7 +75140,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,Colomi,10.0,8.0,,,3.8
 2025-12-29,Colquechaca_Potosí,18.5,3.7,,,
 2025-12-29,Conchamarca,,,,,8.5
-2025-12-29,Coripata,,,,,6.1
+2025-12-29,Coripata,26.5,16.0,,,6.1
 2025-12-29,Coroico_H (GPRS),,,,,12.2
 2025-12-29,Cosapa,14.2,6.2,,,
 2025-12-29,Cotagaita (GPRS),16.17,12.05,91.0,53.29,
@@ -75130,26 +75150,26 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,Cuatro Cañadas - CEA-2 (GPRS),25.31,24.26,90.4,78.03,
 2025-12-29,Cuatro Cañadas - Colonia Chihuahua (GPRS),25.25,23.24,83.7,67.45,
 2025-12-29,Cuesta del Zorro (Catacora),,,,,3.1
-2025-12-29,Culpina,,,,,8.1
+2025-12-29,Culpina,20.1,9.3,,,8.1
 2025-12-29,Culta Challapata,11.4,3.0,,,9.0
-2025-12-29,Culta San Pedro de Totora,,,,,1.7
-2025-12-29,Desaguadero_M,8.55,5.87,69.92,61.64,
+2025-12-29,Culta San Pedro de Totora,16.0,1.0,,,1.7
+2025-12-29,Desaguadero_M,8.55,5.87,69.92,61.64,5.2
 2025-12-29,El Belen,16.0,4.0,,,0.4
 2025-12-29,El Puente,,,,,10.3
 2025-12-29,El Puente_H (GPRS),,,,,7.2
 2025-12-29,El Reloj,,,,,1.4
 2025-12-29,El Tejar (La Paz),,,,,3.7
 2025-12-29,El Tejar (Tarija),,,,,7.4
-2025-12-29,El Villar,,,,,14.7
+2025-12-29,El Villar,26.0,14.0,,,14.7
 2025-12-29,Emborozu,,,,,25.5
 2025-12-29,Entre Rios (TJA),,,,,37.0
-2025-12-29,Guajara-Mirim - Guayaramerín,,,,,49.2
+2025-12-29,Guajara-Mirim - Guayaramerín,34.6,21.2,,,49.2
 2025-12-29,Guayaramerin_M (GPRS),22.08,21.72,99.17,71.05,
 2025-12-29,Hampaturi EPSAS,,,,,1.2
 2025-12-29,Hichucota,11.0,0.0,,,8.5
-2025-12-29,Huancane Corapata_M (GPRS),7.25,6.07,87.2,47.14,
-2025-12-29,Huarisuyo (GPRS),6.67,3.78,93.2,56.1,
-2025-12-29,Huayllamarca,,,,,7.2
+2025-12-29,Huancane Corapata_M (GPRS),7.25,6.07,87.2,47.14,1.2
+2025-12-29,Huarisuyo (GPRS),6.67,3.78,93.2,56.1,0.1
+2025-12-29,Huayllamarca,18.3,3.1,,,7.2
 2025-12-29,Huayrocondo,17.1,3.6,,,4.9
 2025-12-29,Incachaca EPSAS,,,,,2.8
 2025-12-29,Incalacaya,,,,,6.2
@@ -75158,20 +75178,20 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,Isla Suriqui_M (GPRS),9.27,7.85,83.0,69.81,
 2025-12-29,Ixiamas S.(GPRS),23.3,21.8,97.9,67.3,
 2025-12-29,Ixiamas_M (GPRS),22.85,21.73,97.95,61.8,
-2025-12-29,Jesús de Machaca_M (GPRS),7.05,3.93,81.4,58.05,
+2025-12-29,Jesús de Machaca_M (GPRS),7.05,3.93,81.4,58.05,4.6
 2025-12-29,Jihuacuta,,,,,12.0
 2025-12-29,La Asunta,32.0,,,,
 2025-12-29,La Asunta_H (GPRS),,,,,14.3
-2025-12-29,La Barranca  (Chuquisaca),,,,,2.0
-2025-12-29,La Merced,,,,,14.8
+2025-12-29,La Barranca  (Chuquisaca),25.0,10.0,,,2.0
+2025-12-29,La Merced,27.0,12.0,,,14.8
 2025-12-29,La Torre,26.0,13.0,,,
-2025-12-29,La Violeta,,,,,1.0
+2025-12-29,La Violeta,28.0,13.0,,,1.0
 2025-12-29,Laguna Colorada (GPRS),1.83,-0.34,70.55,39.99,
-2025-12-29,Laykacota,,,,,13.3
-2025-12-29,Llallagua,,,,,8.0
+2025-12-29,Laykacota,18.8,7.2,,,13.3
+2025-12-29,Llallagua,12.6,6.0,,,8.0
 2025-12-29,MONTERO GUABIRA CIMAR,32.0,21.0,,,
 2025-12-29,Mecapaca,,,,,1.4
-2025-12-29,Mecapaca_M (GPRS),13.34,12.02,100.0,59.1,
+2025-12-29,Mecapaca_M (GPRS),13.34,12.02,100.0,59.1,4.6
 2025-12-29,Milluni EPSAS,,,,,16.0
 2025-12-29,Minero (Unagro),30.3,24.3,,,
 2025-12-29,Misicuni,,,,,2.4
@@ -75184,42 +75204,42 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,Opoqueri,19.0,4.2,,,
 2025-12-29,Oronkota PTI,27.2,19.4,,,
 2025-12-29,"PLM-T4, Pura pura",,,,,3.0
-2025-12-29,Padilla,,,,,9.5
-2025-12-29,Pairumani,,11.0,,,
+2025-12-29,Padilla,17.0,13.0,,,9.5
+2025-12-29,Pairumani,28.0,11.0,,,
 2025-12-29,Pajonal,,,,,37.0
 2025-12-29,Palca,,,,,6.8
 2025-12-29,Palca Grande,,,,,27.0
-2025-12-29,Palca_LP,,,,,7.4
+2025-12-29,Palca_LP,18.0,8.0,,,7.4
 2025-12-29,Palos Blancos,,,,,16.2
-2025-12-29,Palos Blancos_M (GPRS),23.42,22.62,99.95,61.47,
+2025-12-29,Palos Blancos_M (GPRS),23.42,22.62,99.95,61.47,8.7
 2025-12-29,Pampas de Lequezana,18.2,10.6,,,
 2025-12-29,Paracti,,,,,1.0
 2025-12-29,Pasankeri ,,,,,5.2
-2025-12-29,Patacamaya Iniaf (GPRS),6.8,6.4,79.7,52.9,
+2025-12-29,Patacamaya Iniaf (GPRS),6.8,6.4,79.7,52.9,0.6
 2025-12-29,Pico de loro_H- SDC (GPRS),,,,,0.1
 2025-12-29,Pinos Sud,,,,,152.0
-2025-12-29,Pocona - SDC (GPRS),15.2,12.25,81.5,66.61,
+2025-12-29,Pocona - SDC (GPRS),15.2,12.25,81.5,66.61,0.8
 2025-12-29,Pojo - SDC (GPRS),17.48,15.38,90.6,74.57,1.0
 2025-12-29,Porco,18.0,6.0,,,3.0
 2025-12-29,Poroma (CHQ),,,,,5.0
 2025-12-29,Porvenir - PSM,,,,,4.6
 2025-12-29,Porvenir_H (SAT),,,,,0.2
 2025-12-29,Potolo,,,,,8.0
-2025-12-29,Potosi Los Pinos,19.5,5.5,,,
+2025-12-29,Potosi Los Pinos,19.5,5.5,,,1.5
 2025-12-29,Presa Misicuni (GPRS),6.97,6.45,94.9,82.6,0.5
 2025-12-29,Pucarani,,,,,0.4
 2025-12-29,Puente Abra_H- SDC (GPRS),,,,,0.1
 2025-12-29,Puente Aruma,,,,,7.1
 2025-12-29,Puente Sucre,,,,,2.0
-2025-12-29,Puna,,,,,6.9
-2025-12-29,Putucuni Calientes (GPRS),4.1,3.51,93.7,83.9,
+2025-12-29,Puna,14.2,6.0,,,6.9
+2025-12-29,Putucuni Calientes (GPRS),4.1,3.51,93.7,83.9,1.6
 2025-12-29,Quetenas (GPRS),4.38,2.01,45.13,34.74,
-2025-12-29,Ravelo,,,,,5.0
+2025-12-29,Ravelo,19.0,5.0,,,5.0
 2025-12-29,Ravelo_M (GPRS),,,247.6,247.6,0.4
-2025-12-29,Redencion Pampa,,,,,12.0
+2025-12-29,Redencion Pampa,29.0,14.0,,,12.0
 2025-12-29,Rincon de la Victoria,,,,,57.0
 2025-12-29,Rosario del Ingre,,,,,46.0
-2025-12-29,Río Chilenas (GPRS),1.8,-0.22,84.9,62.61,
+2025-12-29,Río Chilenas (GPRS),1.8,-0.22,84.9,62.61,2.2
 2025-12-29,Sacabaya,19.5,-1.0,,,
 2025-12-29,Sacaca,22.6,4.4,,,20.8
 2025-12-29,Sacacani_M (GPRS),7.88,5.78,78.68,53.58,
@@ -75228,7 +75248,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,Sachapera,,,,,10.0
 2025-12-29,Salinas Iniaf (GPRS),9.1,7.1,65.2,48.9,
 2025-12-29,Salla,,,,,4.2
-2025-12-29,Salo_M (GPRS),9.06,8.58,78.32,45.31,
+2025-12-29,Salo_M (GPRS),9.06,8.58,78.32,45.31,0.6
 2025-12-29,Samasa,20.0,5.2,,,
 2025-12-29,San Andres,27.0,14.0,,,17.5
 2025-12-29,San Andres de Machaca_M (GPRS),,,85.2,33.12,12.4
@@ -75236,117 +75256,118 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-29,San Antonio - Los Ángeles (GPRS),25.13,23.9,89.8,83.3,
 2025-12-29,San Benito,20.0,12.0,,,2.0
 2025-12-29,San Calixto,15.0,6.4,,,1.6
-2025-12-29,San Jacinto Sud,,,,,5.2
+2025-12-29,San Jacinto Sud,28.0,16.0,,,5.2
 2025-12-29,San Jacinto_M (GPRS),16.23,15.42,99.0,88.6,0.1
 2025-12-29,San Josecito,,,,,15.5
 2025-12-29,San Juan de Yapacaní,,,,,10.0
 2025-12-29,San Julian - Comunidad Los Angeles (GPRS),25.68,23.98,86.3,74.72,
 2025-12-29,San Julian - Nucleo 32 (GPRS),25.68,24.05,85.4,74.19,
-2025-12-29,San Lucas,,,,,3.5
+2025-12-29,San Lucas,21.0,9.0,,,3.5
 2025-12-29,San Martin,18.0,4.0,,,
 2025-12-29,San Pablo de Lipez,13.2,2.0,,,12.0
-2025-12-29,San Pablo de Lipez (GPRS),3.5,1.02,70.48,56.42,
+2025-12-29,San Pablo de Lipez (GPRS),3.5,1.02,70.48,56.42,4.1
 2025-12-29,San Pedro - Río Victoria (GPRS),24.11,23.37,86.4,79.2,
-2025-12-29,San Pedro de Buena Vista,,,,,38.0
-2025-12-29,San Pedro de Buena Vista (GPRS),11.95,11.34,97.4,63.58,
-2025-12-29,San Pedro de Macha,,,,,11.5
+2025-12-29,San Pedro de Buena Vista,19.0,8.0,,,38.0
+2025-12-29,San Pedro de Buena Vista (GPRS),11.95,11.34,97.4,63.58,0.5
+2025-12-29,San Pedro de Macha,22.0,6.0,,,11.5
 2025-12-29,San Pedro de Tiquina_M (GPRS),9.41,8.26,85.2,65.16,
 2025-12-29,Santa Cruz SENAMHI,,,,,50.2
 2025-12-29,Santiago de Huata,18.0,2.0,,,3.4
 2025-12-29,Santiago de Machaca,,,,,1.5
 2025-12-29,Sara Ana,32.0,23.0,,,15.5
-2025-12-29,Sarco,,,,,1.0
+2025-12-29,Sarco,25.5,12.0,,,1.0
 2025-12-29,Saykan Perulas,,,,,22.5
-2025-12-29,Sella Quebrada,,,,,19.1
+2025-12-29,Sella Quebrada,23.0,13.0,,,19.1
 2025-12-29,Senkata-D8,,,,,4.4
 2025-12-29,Sopachuy,,,,,7.6
 2025-12-29,Sorata,20.0,10.0,,,15.1
-2025-12-29,Sucre SENAMHI,,,,,1.6
-2025-12-29,Sultaca_M (GPRS),8.38,7.04,98.89,71.0,
+2025-12-29,Sucre SENAMHI,22.5,13.0,,,1.6
+2025-12-29,Sultaca_M (GPRS),8.38,7.04,98.89,71.0,0.5
 2025-12-29,Sunjani (GPRS),6.21,5.76,91.2,78.94,0.9
-2025-12-29,Talula_Tako Tako,,,,,3.5
-2025-12-29,Tarabuco,,,,,0.5
-2025-12-29,Tarapaya,,,,,2.0
+2025-12-29,Talula_Tako Tako,21.0,11.0,,,3.5
+2025-12-29,Tarabuco,11.1,9.4,,,0.5
+2025-12-29,Tarapaya,21.9,6.5,,,2.0
+2025-12-29,Tarata,22.2,11.5,,,
 2025-12-29,Templo (GPRS),5.02,3.48,93.9,85.2,0.4
-2025-12-29,Temporal - SDC (GPRS),14.43,13.28,85.1,68.92,
+2025-12-29,Temporal - SDC (GPRS),14.43,13.28,85.1,68.92,0.1
 2025-12-29,Terrazas de Achumani,,,,,5.0
 2025-12-29,Tinguipaya,21.4,6.3,,,
 2025-12-29,Tiraque,24.0,7.0,,,6.5
-2025-12-29,Tiraque_M (GPRS),9.94,9.0,78.66,53.95,
+2025-12-29,Tiraque_M (GPRS),9.94,9.0,78.66,53.95,0.7
 2025-12-29,Todos Santos_Or,16.5,5.5,,,3.7
-2025-12-29,Toledo (GPRS),7.02,5.36,79.8,52.35,
+2025-12-29,Toledo (GPRS),7.02,5.36,79.8,52.35,3.9
 2025-12-29,Toma Ravelo_M (GPRS),,,96.4,68.29,3.8
 2025-12-29,Tomave,22.2,5.0,,,1.5
 2025-12-29,Toralapa Iniaf (GPRS),8.3,7.5,92.1,69.2,
 2025-12-29,Totora Qhocha_M,7.51,6.2,94.8,74.18,
-2025-12-29,Totora i_M (GPRS),11.06,10.32,83.45,50.35,
-2025-12-29,Trancas,,,,,40.0
+2025-12-29,Totora i_M (GPRS),11.06,10.32,83.45,50.35,1.6
+2025-12-29,Trancas,22.0,17.0,,,40.0
 2025-12-29,Tucumillas,24.0,12.0,,,
 2025-12-29,Tuni EPSAS,,,,,5.6
 2025-12-29,Tupiza,20.0,10.8,,,9.5
 2025-12-29,Tupiza_1_H (GPRS),,,,,2.3
-2025-12-29,Turumayo,,,,,21.3
+2025-12-29,Turumayo,29.0,15.0,,,21.3
 2025-12-29,Urriolagoytia,,,,,136.0
 2025-12-29,Uyuni,21.3,5.5,,,11.5
 2025-12-29,Viacha_M (GPRS),6.23,4.66,86.2,58.6,0.1
-2025-12-29,Vila Vila - SDC (GPRS),14.13,12.64,93.3,72.73,
+2025-12-29,Vila Vila - SDC (GPRS),14.13,12.64,93.3,72.73,0.5
 2025-12-29,Villa Alcala,,,,,4.0
 2025-12-29,Villa Copacabana,,,,,1.4
 2025-12-29,Villa Montes (Bombeo),,,,,5.0
 2025-12-29,Villa Puni,14.0,5.5,,,5.4
-2025-12-29,Villa Rivero_M (GPRS),15.45,13.17,99.6,69.91,
-2025-12-29,Villa Serrano,,,,,56.4
+2025-12-29,Villa Rivero_M (GPRS),15.45,13.17,99.6,69.91,2.9
+2025-12-29,Villa Serrano,20.5,15.0,,,56.4
 2025-12-29,Villa Tunari_H (GPRS),,,,,3.5
-2025-12-29,Villazon,,,,,13.6
+2025-12-29,Villazon,26.2,7.2,,,13.6
 2025-12-29,Vino Tinto,,,,,1.1
 2025-12-29,Viscachas Chirage (GPRS),6.8,6.22,92.0,84.5,0.8
-2025-12-29,Vitichi,,,,,2.2
+2025-12-29,Vitichi,20.4,11.2,,,2.2
 2025-12-29,Vivero Chimboco - SDC (GPRS),14.84,13.56,82.3,62.98,1.8
 2025-12-29,Vivero Viloma - SDC (GPRS),17.8,14.29,86.2,5.61,
-2025-12-29,Yesera Norte,,,,,10.6
-2025-12-29,Yesera Sur,24.0,,,,
+2025-12-29,Yesera Norte,21.0,15.0,,,10.6
+2025-12-29,Yesera Sur,24.0,12.0,,,6.0
 2025-12-29,Yocalla,29.1,11.4,,,0.2
 2025-12-29,Yotala,20.0,14.0,,,
-2025-12-29,Zudañez,,,,,2.5
+2025-12-29,Zudañez,24.0,14.0,,,2.5
 2025-12-29,Ñoquejza,17.0,3.9,,,
 2025-12-30, Paniagua_M (GPRS),20.5,19.24,99.8,75.46,0.7
 2025-12-30,4 Esquinas (GPRS),5.0,3.63,90.0,74.5,
 2025-12-30,Acasio,16.0,15.0,,,16.6
 2025-12-30,Achiri,18.5,3.5,,,1.4
 2025-12-30,Achocalla,,,,,4.0
-2025-12-30,Achumani,,,,,0.9
+2025-12-30,Achumani,21.0,9.5,,,0.9
 2025-12-30,Aguadas (GPRS),5.18,3.81,85.3,60.02,6.0
 2025-12-30,Aguaraycito,33.0,24.0,,,
 2025-12-30,Aiquile (GPRS),16.19,15.53,88.9,71.29,1.7
-2025-12-30,Alcantarí_Aeropuerto,,,,,0.5
+2025-12-30,Alcantarí_Aeropuerto,17.4,10.7,,,0.5
 2025-12-30,Alto Obrajes_Barrio Magisterio,,,,,1.1
-2025-12-30,Alto Peñas (GPRS),7.42,3.79,79.18,56.45,
+2025-12-30,Alto Peñas (GPRS),7.42,3.79,79.18,56.45,16.0
 2025-12-30,Ancocala - Laja,,,,,10.0
 2025-12-30,Ancoraimes,,,,,0.1
 2025-12-30,Andamarca,24.2,5.2,,,1.6
 2025-12-30,Anzaldo,,,,,3.3
-2025-12-30,Anzaldo_M (GPRS),12.6,11.37,93.6,75.01,
+2025-12-30,Anzaldo_M (GPRS),12.6,11.37,93.6,75.01,0.1
 2025-12-30,Apolo_M (GPRS),17.45,16.4,90.89,51.38,
-2025-12-30,Arani,24.0,,,,4.7
+2025-12-30,Arani,24.0,15.0,,,4.7
 2025-12-30,Ayo Ayo,,,,,5.0
-2025-12-30,Ayoma,20.0,5.1,,,
-2025-12-30,Azurduy,,,,,7.2
+2025-12-30,Ayoma,20.0,5.1,,,7.0
+2025-12-30,Azurduy,23.5,9.5,,,7.2
 2025-12-30,Cabaña Forestal Oruro,18.2,6.0,,,1.8
 2025-12-30,Cachimayu,,,,,5.2
 2025-12-30,Caiza D,27.0,6.9,,,5.4
 2025-12-30,Calachaka Jahuira,,,,,3.9
 2025-12-30,Camargo_H (GPRS),,,,,4.7
-2025-12-30,Camargo_M (GPRS),17.15,16.29,65.36,40.83,
-2025-12-30,Camata,,,,,14.0
+2025-12-30,Camargo_M (GPRS),17.15,16.29,65.36,40.83,5.0
+2025-12-30,Camata,28.0,17.0,,,14.0
 2025-12-30,Campamento Villa Tunari,,,,,60.0
-2025-12-30,Campanario,,,,,6.5
+2025-12-30,Campanario,17.5,7.0,,,6.5
 2025-12-30,Capinota,26.5,11.5,,,1.5
 2025-12-30,Carabuco,,4.0,,,
 2025-12-30,Caranavi,32.0,22.5,,,6.0
 2025-12-30,Caranavi_H (GPRS),,,,,1.9
 2025-12-30,Carura_M - Guanay (GPRS),21.58,21.13,92.77,70.83,1.5
 2025-12-30,Cayarani,,,,,20.5
-2025-12-30,Cañas,,,,,32.0
+2025-12-30,Cañas,27.0,15.0,,,32.0
 2025-12-30,Chacala Iniaf (GPRS),9.7,7.3,59.2,36.8,
 2025-12-30,Chaqui,17.3,7.0,,,0.7
 2025-12-30,Chasqui (Escoma),,,,,6.3
@@ -75358,7 +75379,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-30,Chojñapata,,,,,4.9
 2025-12-30,Chorocona,,,,,11.3
 2025-12-30,Chua Cocani_M (GPRS),6.72,4.88,95.1,67.91,9.5
-2025-12-30,Chuqui Chuqui,,,,,2.3
+2025-12-30,Chuqui Chuqui,28.0,18.0,,,2.3
 2025-12-30,Chuquiago,25.0,15.0,,,7.5
 2025-12-30,Chuquiaguillo_LP,,,,,5.0
 2025-12-30,Circuata,,,,,4.4
@@ -75372,18 +75393,18 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-30,Coripata,26.0,16.5,,,
 2025-12-30,Coroico_H (GPRS),,,,,7.1
 2025-12-30,Cosapa,14.0,4.2,,,7.1
-2025-12-30,Cotagaita (GPRS),17.56,16.33,63.47,47.96,
+2025-12-30,Cotagaita (GPRS),17.56,16.33,63.47,47.96,15.4
 2025-12-30,Cotagaita Mosoj Llajta,26.0,12.0,,,
 2025-12-30,Cotagaita_H (GPRS),,,,,14.8
-2025-12-30,Covendo_M (GPRS),21.8,21.16,97.14,68.15,
+2025-12-30,Covendo_M (GPRS),21.8,21.16,97.14,68.15,17.9
 2025-12-30,Cruzpata (Escoma),,,,,7.8
 2025-12-30,Cuatro Cañadas - CEA-2 (GPRS),25.31,24.2,89.1,70.62,
 2025-12-30,Cuatro Cañadas - Colonia Chihuahua (GPRS),25.51,23.89,89.9,67.2,
 2025-12-30,Cuesta del Zorro (Catacora),,,,,0.1
 2025-12-30,Culpina,19.8,9.8,,,
 2025-12-30,Culta Challapata,13.5,2.5,,,1.6
-2025-12-30,Culta San Pedro de Totora,,,,,5.1
-2025-12-30,Desaguadero_M,7.7,5.64,89.7,64.52,
+2025-12-30,Culta San Pedro de Totora,15.0,2.0,,,5.1
+2025-12-30,Desaguadero_M,7.7,5.64,89.7,64.52,0.5
 2025-12-30,El Belen,17.0,2.0,,,
 2025-12-30,El Puente,,,,,4.3
 2025-12-30,El Puente_H (GPRS),,,,,5.7
@@ -75396,34 +75417,35 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-30,Guayaramerin_M (GPRS),24.17,23.23,87.42,71.47,
 2025-12-30,Hampaturi EPSAS,,,,,0.2
 2025-12-30,Hichucota,12.0,4.0,,,6.5
-2025-12-30,Huancane Corapata_M (GPRS),6.79,3.31,99.2,55.56,
-2025-12-30,Huarisuyo (GPRS),5.84,1.81,98.2,51.55,
-2025-12-30,Huayllamarca,,,,,5.6
+2025-12-30,Huancane Corapata_M (GPRS),6.79,3.31,99.2,55.56,16.6
+2025-12-30,Huarisuyo (GPRS),5.84,1.81,98.2,51.55,15.0
+2025-12-30,Huayllamarca,19.4,3.2,,,5.6
 2025-12-30,Huayrocondo,17.3,0.0,,,
 2025-12-30,Incachaca EPSAS,,,,,0.2
 2025-12-30,Incalacaya,,,,,2.2
 2025-12-30,Incapampa - Coroico_M (GPRS),16.14,15.29,99.84,86.99,
 2025-12-30,Isla Del Sol,14.0,8.0,,,0.1
-2025-12-30,Isla Suriqui_M (GPRS),9.21,6.52,89.6,68.78,
+2025-12-30,Isla Suriqui_M (GPRS),9.21,6.52,89.6,68.78,5.3
 2025-12-30,Ixiamas S.(GPRS),23.2,21.8,98.3,60.5,
 2025-12-30,Ixiamas_M (GPRS),22.12,20.9,92.1,62.51,
-2025-12-30,Jesús de Machaca_M (GPRS),7.44,3.65,86.7,60.43,
+2025-12-30,Jesús de Machaca_M (GPRS),7.44,3.65,86.7,60.43,11.8
 2025-12-30,Jihuacuta,,,,,7.2
 2025-12-30,La Asunta,31.5,,,,
 2025-12-30,La Asunta_H (GPRS),,,,,0.2
-2025-12-30,La Barranca  (Chuquisaca),,,,,0.5
-2025-12-30,La Merced,,,,,0.4
+2025-12-30,La Barranca  (Chuquisaca),23.0,11.0,,,0.5
+2025-12-30,La Merced,30.0,17.0,,,0.4
 2025-12-30,La Torre,26.6,12.0,,,
+2025-12-30,La Violeta,28.0,11.0,,,
 2025-12-30,Laguna Colorada (GPRS),2.28,-1.2,52.63,20.33,
-2025-12-30,Laykacota,,,,,1.2
-2025-12-30,Llallagua,,,,,10.0
-2025-12-30,MONTERO GUABIRA CIMAR,,,,,1.0
+2025-12-30,Laykacota,18.6,8.0,,,1.2
+2025-12-30,Llallagua,11.8,5.1,,,10.0
+2025-12-30,MONTERO GUABIRA CIMAR,31.0,21.0,,,1.0
 2025-12-30,Mecapaca,,,,,3.0
 2025-12-30,Mecapaca_M (GPRS),11.7,11.02,100.0,56.56,
 2025-12-30,Milluni EPSAS,,,,,5.5
-2025-12-30,Minero (Unagro),,,,,1.4
+2025-12-30,Minero (Unagro),32.8,24.1,,,1.4
 2025-12-30,Misicuni,,,,,9.3
-2025-12-30,Mizque - SDC (GPRS),16.87,15.5,79.0,62.24,
+2025-12-30,Mizque - SDC (GPRS),16.87,15.5,79.0,62.24,9.2
 2025-12-30,Mojo,22.2,9.0,,,2.0
 2025-12-30,Narvaez,,,,,3.5
 2025-12-30,Nuevo Mundo,,,,,3.5
@@ -75433,80 +75455,81 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-30,Oronkota PTI,27.8,18.2,,,
 2025-12-30,"PLM-T4, Pura pura",,,,,6.4
 2025-12-30,Padilla,21.0,10.0,,,
-2025-12-30,Pairumani,,12.0,,,
+2025-12-30,Pairumani,27.0,12.0,,,
 2025-12-30,Pajonal,,,,,5.0
 2025-12-30,Palca,,,,,3.2
-2025-12-30,Palca_LP,,,,,2.2
+2025-12-30,Palca_LP,21.0,8.0,,,2.2
 2025-12-30,Palos Blancos,,,,,20.2
-2025-12-30,Palos Blancos_M (GPRS),23.14,22.77,99.93,67.99,
+2025-12-30,Palos Blancos_M (GPRS),23.14,22.77,99.93,67.99,22.0
 2025-12-30,Pampas de Lequezana,23.8,11.5,,,5.8
 2025-12-30,Pasankeri ,,,,,2.1
-2025-12-30,Patacamaya Iniaf (GPRS),5.5,4.2,75.1,53.4,
+2025-12-30,Patacamaya Iniaf (GPRS),5.5,4.2,75.1,53.4,0.2
 2025-12-30,Peña Amarilla_H (SAT),,,,,1.6
 2025-12-30,Pico de loro_H- SDC (GPRS),,,,,0.1
 2025-12-30,Pinos Sud,,,,,5.2
 2025-12-30,Pocohota - Jalsuri,,,,,2.0
-2025-12-30,Pocona - SDC (GPRS),14.02,11.35,80.8,61.01,
+2025-12-30,Pocona - SDC (GPRS),14.02,11.35,80.8,61.01,7.5
 2025-12-30,Pojo - SDC (GPRS),16.95,14.79,84.7,74.9,0.4
 2025-12-30,Porco,16.0,7.0,,,1.0
 2025-12-30,Poroma (CHQ),,,,,17.2
 2025-12-30,Porvenir - PSM,,,,,1.6
 2025-12-30,Porvenir_H (SAT),,,,,0.2
 2025-12-30,Potolo,,,,,6.0
-2025-12-30,Potosi Los Pinos,19.0,4.9,,,
-2025-12-30,Presa Misicuni (GPRS),7.09,6.11,89.3,75.46,
+2025-12-30,Potosi Los Pinos,19.0,4.9,,,0.2
+2025-12-30,Presa Misicuni (GPRS),7.09,6.11,89.3,75.46,9.8
 2025-12-30,Puna,19.5,5.0,,,0.1
 2025-12-30,Punilla,,,,,20.6
-2025-12-30,Putucuni Calientes (GPRS),5.15,2.12,95.6,80.2,
+2025-12-30,Putucuni Calientes (GPRS),5.15,2.12,95.6,80.2,5.8
 2025-12-30,Quetenas (GPRS),6.47,1.23,34.59,8.39,
-2025-12-30,Ravelo,,,,,28.2
+2025-12-30,Ravelo,18.0,9.0,,,28.2
 2025-12-30,Ravelo_M (GPRS),,,247.6,247.6,2.2
 2025-12-30,Redencion Pampa,23.0,14.0,,,
 2025-12-30,Rincon de la Victoria,,,,,2.8
 2025-12-30,Río Chilenas (GPRS),2.32,0.15,77.81,55.74,
 2025-12-30,Sacabaya,22.5,-2.5,,,
 2025-12-30,Sacaca,20.6,2.4,,,18.8
-2025-12-30,Sacacani_M (GPRS),6.63,3.48,96.2,55.98,
+2025-12-30,Sacacani_M (GPRS),6.63,3.48,96.2,55.98,12.3
 2025-12-30,Sacahuaya,,,,,5.6
 2025-12-30,Sacani Santiago (Catacora),,,,,0.1
-2025-12-30,Salinas Iniaf (GPRS),11.5,6.9,64.8,39.3,
-2025-12-30,Salo_M (GPRS),11.84,9.12,60.4,39.83,
-2025-12-30,Samasa,,,,,7.2
+2025-12-30,Salinas Iniaf (GPRS),11.5,6.9,64.8,39.3,32.0
+2025-12-30,Salo_M (GPRS),11.84,9.12,60.4,39.83,0.6
+2025-12-30,Samasa,18.1,7.0,,,7.2
 2025-12-30,San Andres,29.0,16.0,,,5.7
 2025-12-30,San Andres de Machaca_M (GPRS),,,91.9,36.51,
 2025-12-30,San Antonio - Los Ángeles (GPRS),24.5,23.62,88.6,77.96,
 2025-12-30,San Benito,22.0,11.0,,,2.0
-2025-12-30,San Buenaventura_M (GPRS),33.23,23.49,94.81,66.66,
+2025-12-30,San Buenaventura_M (GPRS),33.23,23.49,94.81,66.66,5.9
 2025-12-30,San Calixto,16.0,7.6,,,1.2
-2025-12-30,San Jacinto Sud,,,,,0.5
+2025-12-30,San Jacinto Sud,29.0,16.0,,,0.5
 2025-12-30,San Jacinto_M (GPRS),16.88,15.62,82.7,61.44,
 2025-12-30,San Josecito,,,,,75.0
 2025-12-30,San Julian - Comunidad Los Angeles (GPRS),25.68,24.1,83.4,66.51,
-2025-12-30,San Julian - Nucleo 32 (GPRS),25.68,24.37,87.5,67.92,
-2025-12-30,San Lucas,,,,,1.5
+2025-12-30,San Julian - Nucleo 32 (GPRS),25.68,24.37,87.5,67.92,0.2
+2025-12-30,San Lucas,20.0,10.0,,,1.5
 2025-12-30,San Martin,21.0,5.0,,,
 2025-12-30,San Pablo de Lipez,12.8,2.2,,,
 2025-12-30,San Pablo de Lipez (GPRS),3.92,2.06,69.51,44.57,
-2025-12-30,San Pedro - Río Victoria (GPRS),25.3,23.49,84.7,74.06,
-2025-12-30,San Pedro de Buena Vista,,,,,15.0
+2025-12-30,San Pedro - Río Victoria (GPRS),25.3,23.49,84.7,74.06,1.0
+2025-12-30,San Pedro de Buena Vista,17.0,9.0,,,15.0
 2025-12-30,San Pedro de Buena Vista (GPRS),14.27,11.88,94.6,84.3,
 2025-12-30,San Pedro de Macha,23.0,3.0,,,
 2025-12-30,San Pedro de Tiquina_M (GPRS),10.05,7.3,74.34,63.66,
 2025-12-30,Santa Cruz SENAMHI,,,,,2.3
 2025-12-30,Santiago de Huata,20.0,3.0,,,
 2025-12-30,Sara Ana,37.0,23.0,,,
-2025-12-30,Sarco,,,,,0.1
+2025-12-30,Sarco,25.5,14.0,,,0.1
 2025-12-30,Sella Quebrada,24.0,14.0,,,
 2025-12-30,Sena_H (SAT),,,,,0.4
 2025-12-30,Senkata-D8,,,,,5.5
 2025-12-30,Sopachuy,,,,,0.2
 2025-12-30,Sorata,22.0,8.0,,,
-2025-12-30,Sucre SENAMHI,,,,,4.2
-2025-12-30,Sultaca_M (GPRS),8.35,7.41,89.95,60.16,
+2025-12-30,Sucre SENAMHI,20.0,13.0,,,4.2
+2025-12-30,Sultaca_M (GPRS),8.35,7.41,89.95,60.16,13.1
 2025-12-30,Sunjani (GPRS),5.63,3.81,89.9,71.66,0.6
-2025-12-30,Talula_Tako Tako,,,,,6.0
-2025-12-30,Tarabuco,,,,,1.3
-2025-12-30,Tarapaya,,,,,0.4
+2025-12-30,Talula_Tako Tako,21.0,11.5,,,6.0
+2025-12-30,Tarabuco,15.1,9.2,,,1.3
+2025-12-30,Tarapaya,21.6,8.2,,,0.4
+2025-12-30,Tarata,21.5,11.8,,,
 2025-12-30,Templo (GPRS),4.9,3.11,91.1,80.3,0.7
 2025-12-30,Temporal - SDC (GPRS),13.99,12.36,66.73,53.63,
 2025-12-30,Terrazas de Achumani,,,,,1.2
@@ -75514,12 +75537,12 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-30,Tiraque,25.0,7.0,,,8.0
 2025-12-30,Tiraque_M (GPRS),11.05,8.97,84.3,63.93,0.6
 2025-12-30,Todos Santos_Or,20.5,4.5,,,
-2025-12-30,Toledo (GPRS),6.37,5.66,76.77,49.11,
+2025-12-30,Toledo (GPRS),6.37,5.66,76.77,49.11,4.1
 2025-12-30,Toma Ravelo_M (GPRS),,,94.9,56.11,5.1
 2025-12-30,Tomave,19.0,4.5,,,2.5
-2025-12-30,Toralapa Iniaf (GPRS),8.9,7.2,97.1,73.5,
-2025-12-30,Totora Qhocha_M,7.89,7.05,95.7,78.29,
-2025-12-30,Totora i_M (GPRS),15.31,13.69,68.68,41.36,
+2025-12-30,Toralapa Iniaf (GPRS),8.9,7.2,97.1,73.5,1.0
+2025-12-30,Totora Qhocha_M,7.89,7.05,95.7,78.29,4.8
+2025-12-30,Totora i_M (GPRS),15.31,13.69,68.68,41.36,7.8
 2025-12-30,Trancas,25.0,17.0,,,
 2025-12-30,Tucumillas,23.0,11.5,,,
 2025-12-30,Tuni EPSAS,,,,,3.7
@@ -75528,27 +75551,27 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-30,Turumayo,28.0,15.0,,,
 2025-12-30,Ucumasi,,,,,2.5
 2025-12-30,Uyuni,21.0,6.0,,,
-2025-12-30,Viacha_M (GPRS),5.77,2.47,98.7,60.69,
-2025-12-30,Vila Vila - SDC (GPRS),14.63,13.18,83.3,73.05,
+2025-12-30,Viacha_M (GPRS),5.77,2.47,98.7,60.69,3.3
+2025-12-30,Vila Vila - SDC (GPRS),14.63,13.18,83.3,73.05,0.3
 2025-12-30,Villa Alcala,,,,,2.5
 2025-12-30,Villa Copacabana,,,,,1.6
 2025-12-30,Villa Montes (Bombeo),,,,,32.5
 2025-12-30,Villa Puni,15.0,6.0,,,
 2025-12-30,Villa Rivero_M (GPRS),13.94,12.26,94.43,66.4,
-2025-12-30,Villa Serrano,,,,,6.8
+2025-12-30,Villa Serrano,23.5,15.0,,,6.8
 2025-12-30,Villa Tunari_H (GPRS),,,,,0.2
-2025-12-30,Villazon,,,,,6.3
+2025-12-30,Villazon,22.2,8.0,,,6.3
 2025-12-30,Vino Tinto,,,,,1.9
 2025-12-30,Viscachas Chirage (GPRS),6.29,4.75,87.5,75.99,0.5
 2025-12-30,Vitichi,23.2,10.2,,,
 2025-12-30,Vivero Chimboco - SDC (GPRS),14.27,12.71,94.9,51.27,0.1
-2025-12-30,Vivero Viloma - SDC (GPRS),15.51,13.01,64.96,1.87,
+2025-12-30,Vivero Viloma - SDC (GPRS),15.51,13.01,64.96,1.87,0.1
 2025-12-30,Viña Quemada,,,,,6.8
-2025-12-30,Yesera Norte,,,,,3.5
-2025-12-30,Yesera Sur,26.0,,,,
+2025-12-30,Yesera Norte,24.0,15.0,,,3.5
+2025-12-30,Yesera Sur,26.0,13.0,,,
 2025-12-30,Yocalla,28.1,14.0,,,0.4
 2025-12-30,Yotala,22.0,14.0,,,2.6
-2025-12-30,Zudañez,,,,,3.5
+2025-12-30,Zudañez,22.0,11.0,,,3.5
 2025-12-30,Ñoquejza,18.0,4.0,,,
 2025-12-30,Ñucchu,,,,,1.0
 2025-12-31, Paniagua_M (GPRS),21.14,19.83,96.35,84.25,
@@ -75556,27 +75579,27 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Acasio,21.0,11.0,,,28.2
 2025-12-31,Achiri,19.0,2.0,,,4.4
 2025-12-31,Achocalla,,,,,4.5
-2025-12-31,Achumani,,,,,3.2
+2025-12-31,Achumani,22.0,8.5,,,3.2
 2025-12-31,Aguadas (GPRS),5.01,3.98,83.5,64.2,
 2025-12-31,Aguaraycito,38.0,22.4,,,
-2025-12-31,Aiquile (GPRS),15.26,13.93,85.7,62.98,
-2025-12-31,Alcantarí_Aeropuerto,,,,,16.6
+2025-12-31,Aiquile (GPRS),15.26,13.93,85.7,62.98,0.2
+2025-12-31,Alcantarí_Aeropuerto,18.0,9.8,,,16.6
 2025-12-31,Alto Obrajes_Barrio Magisterio,,,,,5.3
-2025-12-31,Alto Peñas (GPRS),7.14,2.13,73.7,57.54,
+2025-12-31,Alto Peñas (GPRS),7.14,2.13,73.7,57.54,8.3
 2025-12-31,Ancocala - Laja,,,,,0.5
 2025-12-31,Andamarca,25.4,3.4,,,20.1
 2025-12-31,Anzaldo,,,,,8.3
-2025-12-31,Anzaldo_M (GPRS),11.5,10.66,82.06,59.38,
+2025-12-31,Anzaldo_M (GPRS),11.5,10.66,82.06,59.38,0.4
 2025-12-31,Apolo_M (GPRS),19.22,18.23,84.36,76.49,
-2025-12-31,Arani,30.0,,,,
+2025-12-31,Arani,30.0,13.0,,,
 2025-12-31,Ayoma,22.1,5.3,,,
-2025-12-31,Azurduy,,,,,8.0
+2025-12-31,Azurduy,24.0,10.0,,,8.0
 2025-12-31,Cabaña Forestal Oruro,18.1,3.7,,,13.0
 2025-12-31,Caiza D,27.1,7.0,,,1.5
 2025-12-31,Calachaka Jahuira,,,,,10.9
 2025-12-31,Calacoto,,,,,2.5
 2025-12-31,Camargo_H (GPRS),,,,,7.5
-2025-12-31,Camargo_M (GPRS),17.51,13.67,65.19,41.07,
+2025-12-31,Camargo_M (GPRS),17.51,13.67,65.19,41.07,8.5
 2025-12-31,Camata,29.5,17.5,,,
 2025-12-31,Campamento Villa Tunari,,,,,120.0
 2025-12-31,Campanario,19.5,6.5,,,
@@ -75586,7 +75609,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Caranavi_H (GPRS),,,,,0.4
 2025-12-31,Carura_M - Guanay (GPRS),22.15,20.77,98.43,98.12,0.8
 2025-12-31,Cayarani,,,,,7.0
-2025-12-31,Cañas,,,,,18.0
+2025-12-31,Cañas,30.0,14.0,,,18.0
 2025-12-31,Chacala Iniaf (GPRS),8.9,5.5,54.7,46.8,
 2025-12-31,Chaqui,19.4,4.1,,,
 2025-12-31,Chasqui (Escoma),,,,,9.8
@@ -75597,7 +75620,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Chirapaca,17.0,4.0,,,
 2025-12-31,Chojñapata,,,,,6.1
 2025-12-31,Chorocona,,,,,4.2
-2025-12-31,Chua Cocani_M (GPRS),5.47,3.58,81.6,66.21,
+2025-12-31,Chua Cocani_M (GPRS),5.47,3.58,81.6,66.21,6.4
 2025-12-31,Chuqui Chuqui,32.0,17.0,,,
 2025-12-31,Chuquiago,29.0,11.5,,,5.0
 2025-12-31,Chuquiaguillo_LP,,,,,8.3
@@ -75609,7 +75632,7 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Colomi,13.0,7.0,,,5.0
 2025-12-31,Colquechaca_Potosí,19.0,3.0,,,3.0
 2025-12-31,Conchamarca,,,,,10.2
-2025-12-31,Coripata,,,,,15.0
+2025-12-31,Coripata,24.5,16.0,,,15.0
 2025-12-31,Coroico_H (GPRS),,,,,0.2
 2025-12-31,Cosapa,13.5,6.2,,,6.8
 2025-12-31,Cotagaita (GPRS),14.44,11.67,92.4,53.63,
@@ -75617,12 +75640,12 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Covendo_M (GPRS),22.04,21.6,99.91,98.2,0.1
 2025-12-31,Cruzpata (Escoma),,,,,11.3
 2025-12-31,Cuatro Cañadas - CEA-2 (GPRS),23.87,23.58,86.0,73.48,
-2025-12-31,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.46,23.22,82.3,68.16,
+2025-12-31,Cuatro Cañadas - Colonia Chihuahua (GPRS),24.46,23.22,82.3,68.16,2.0
 2025-12-31,Cuesta del Zorro (Catacora),,,,,5.2
 2025-12-31,Culpina,22.1,10.2,,,
 2025-12-31,Culta Challapata,13.0,1.0,,,7.8
-2025-12-31,Culta San Pedro de Totora,,,,,2.4
-2025-12-31,Desaguadero_M,8.09,7.31,82.8,61.97,
+2025-12-31,Culta San Pedro de Totora,16.0,1.0,,,2.4
+2025-12-31,Desaguadero_M,8.09,7.31,82.8,61.97,0.2
 2025-12-31,El Belen,16.0,4.0,,,0.4
 2025-12-31,El Puente,,,,,5.8
 2025-12-31,El Reloj,,,,,7.5
@@ -75630,34 +75653,34 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Entre Rios (TJA),,,,,62.0
 2025-12-31,Guajara-Mirim - Guayaramerín,33.4,23.2,,,
 2025-12-31,Guanay_H (GPRS),,,,,1.2
-2025-12-31,Guayaramerin_M (GPRS),25.72,24.6,94.43,77.23,
+2025-12-31,Guayaramerin_M (GPRS),25.72,24.6,94.43,77.23,0.1
 2025-12-31,Hampaturi EPSAS,,,,,0.7
 2025-12-31,Hichucota,11.0,3.0,,,6.8
-2025-12-31,Huancane Corapata_M (GPRS),6.72,4.49,74.16,61.48,
-2025-12-31,Huarisuyo (GPRS),5.26,4.17,89.5,51.47,
-2025-12-31,Huayllamarca,,,,,5.8
+2025-12-31,Huancane Corapata_M (GPRS),6.72,4.49,74.16,61.48,2.3
+2025-12-31,Huarisuyo (GPRS),5.26,4.17,89.5,51.47,4.3
+2025-12-31,Huayllamarca,18.4,3.5,,,5.8
 2025-12-31,Huayrocondo,16.5,2.8,,,17.2
 2025-12-31,Incachaca EPSAS,,,,,0.8
 2025-12-31,Incalacaya,,,,,12.3
 2025-12-31,Incapampa - Coroico_M (GPRS),17.21,16.38,99.79,86.95,
 2025-12-31,Isla Del Sol,14.0,7.0,,,
-2025-12-31,Isla Suriqui_M (GPRS),7.68,5.99,76.02,67.4,
+2025-12-31,Isla Suriqui_M (GPRS),7.68,5.99,76.02,67.4,1.3
 2025-12-31,Itau,,,,,4.5
 2025-12-31,Ixiamas S.(GPRS),23.7,22.6,97.5,91.5,0.2
 2025-12-31,Ixiamas_M (GPRS),22.7,21.82,97.86,93.71,
-2025-12-31,Jesús de Machaca_M (GPRS),6.08,3.47,85.3,56.26,
+2025-12-31,Jesús de Machaca_M (GPRS),6.08,3.47,85.3,56.26,4.1
 2025-12-31,Jihuacuta,,,,,9.4
 2025-12-31,Juntas,,,,,7.1
 2025-12-31,La Asunta,31.0,,,,
 2025-12-31,La Asunta_H (GPRS),,,,,0.5
-2025-12-31,La Barranca  (Chuquisaca),,,,,5.0
+2025-12-31,La Barranca  (Chuquisaca),24.0,10.0,,,5.0
 2025-12-31,La Merced,32.0,18.0,,,
-2025-12-31,La Violeta,,,,,1.0
+2025-12-31,La Violeta,28.0,11.0,,,1.0
 2025-12-31,Laguna Colorada (GPRS),5.04,0.85,43.0,24.41,
-2025-12-31,Laykacota,,,,,7.0
-2025-12-31,Llallagua,,,,,6.2
+2025-12-31,Laykacota,20.6,6.5,,,7.0
+2025-12-31,Llallagua,11.5,5.0,,,6.2
 2025-12-31,MONTERO GUABIRA CIMAR,33.0,20.0,,,
-2025-12-31,Mecapaca_M (GPRS),15.32,10.7,70.2,48.68,
+2025-12-31,Mecapaca_M (GPRS),15.32,10.7,70.2,48.68,0.1
 2025-12-31,Milluni EPSAS,,,,,5.7
 2025-12-31,Minero (Unagro),32.1,23.3,,,
 2025-12-31,Mizque - SDC (GPRS),15.5,13.72,94.9,68.1,3.4
@@ -75668,13 +75691,13 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Opoqueri,18.0,1.2,,,10.2
 2025-12-31,Oronkota PTI,31.0,18.4,,,
 2025-12-31,Padilla,25.0,12.0,,,
-2025-12-31,Pairumani,,12.0,,,3.0
+2025-12-31,Pairumani,27.0,12.0,,,3.0
 2025-12-31,Pajonal,,,,,62.0
 2025-12-31,Palca,,,,,4.9
 2025-12-31,Palca Grande,,,,,3.5
-2025-12-31,Palca_LP,,,,,5.6
+2025-12-31,Palca_LP,19.0,6.0,,,5.6
 2025-12-31,Palos Blancos,,,,,2.2
-2025-12-31,Palos Blancos_M (GPRS),23.0,22.74,99.98,86.77,
+2025-12-31,Palos Blancos_M (GPRS),23.0,22.74,99.98,86.77,38.9
 2025-12-31,Pampas de Lequezana,22.7,9.2,,,
 2025-12-31,Pasankeri ,,,,,3.7
 2025-12-31,Patacamaya Iniaf (GPRS),8.1,6.1,70.3,51.8,
@@ -75688,13 +75711,13 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Porvenir - PSM,,,,,1.0
 2025-12-31,Porvenir_H (SAT),,,,,0.2
 2025-12-31,Potolo,,,,,2.0
-2025-12-31,Potosi Los Pinos,19.5,4.2,,,
-2025-12-31,Presa Misicuni (GPRS),7.04,5.52,89.1,75.0,
+2025-12-31,Potosi Los Pinos,19.5,4.2,,,7.0
+2025-12-31,Presa Misicuni (GPRS),7.04,5.52,89.1,75.0,0.7
 2025-12-31,Pucarani,,,,,13.3
 2025-12-31,Puente Abra_H- SDC (GPRS),,,,,1.4
 2025-12-31,Puna,18.1,6.0,,,3.6
 2025-12-31,Punilla,,,,,12.4
-2025-12-31,Putucuni Calientes (GPRS),4.44,2.63,87.0,79.12,
+2025-12-31,Putucuni Calientes (GPRS),4.44,2.63,87.0,79.12,0.4
 2025-12-31,Quetenas (GPRS),6.97,0.72,50.97,21.03,
 2025-12-31,Ravelo,19.0,8.0,,,
 2025-12-31,Ravelo_M (GPRS),,,247.6,247.6,
@@ -75703,11 +75726,11 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,Río Chilenas (GPRS),4.93,1.52,82.2,36.8,
 2025-12-31,Sacabaya,22.0,-2.5,,,5.0
 2025-12-31,Sacaca,22.8,3.2,,,1.5
-2025-12-31,Sacacani_M (GPRS),5.38,4.01,83.2,61.51,
+2025-12-31,Sacacani_M (GPRS),5.38,4.01,83.2,61.51,0.1
 2025-12-31,Sacani Santiago (Catacora),,,,,7.1
 2025-12-31,Salinas Iniaf (GPRS),10.7,6.1,65.4,47.8,
-2025-12-31,Salo_M (GPRS),10.3,8.99,61.36,35.28,
-2025-12-31,Samasa,,,,,5.6
+2025-12-31,Salo_M (GPRS),10.3,8.99,61.36,35.28,0.4
+2025-12-31,Samasa,20.0,5.0,,,5.6
 2025-12-31,San Andres,28.0,16.0,,,19.7
 2025-12-31,San Andres de Machaca_M (GPRS),,,94.4,36.31,1.6
 2025-12-31,San Antonio,,,,,10.0
@@ -75716,70 +75739,71 @@ fecha,estacion,temperatura_maxima,temperatura_minima,humedad_relativa_maxima,hum
 2025-12-31,San Buenaventura_M (GPRS),23.77,22.69,94.75,78.69,
 2025-12-31,San Calixto,18.2,6.6,,,7.0
 2025-12-31,San Jacinto Sud,32.0,15.0,,,
-2025-12-31,San Jacinto_M (GPRS),17.92,15.74,79.17,60.42,
+2025-12-31,San Jacinto_M (GPRS),17.92,15.74,79.17,60.42,3.5
 2025-12-31,San Josecito,,,,,2.0
 2025-12-31,San Julian - Comunidad Los Angeles (GPRS),24.55,23.33,80.9,66.57,
-2025-12-31,San Julian - Nucleo 32 (GPRS),25.16,23.79,86.1,71.54,
-2025-12-31,San Lucas,,,,,3.0
+2025-12-31,San Julian - Nucleo 32 (GPRS),25.16,23.79,86.1,71.54,1.2
+2025-12-31,San Lucas,22.0,10.0,,,3.0
 2025-12-31,San Martin,20.0,8.0,,,
 2025-12-31,San Pablo de Lipez,13.0,3.0,,,0.9
-2025-12-31,San Pablo de Lipez (GPRS),5.76,3.92,58.08,45.51,
-2025-12-31,San Pedro - Río Victoria (GPRS),24.28,24.0,90.8,75.95,
-2025-12-31,San Pedro de Buena Vista,,,,,21.0
+2025-12-31,San Pablo de Lipez (GPRS),5.76,3.92,58.08,45.51,1.4
+2025-12-31,San Pedro - Río Victoria (GPRS),24.28,24.0,90.8,75.95,4.4
+2025-12-31,San Pedro de Buena Vista,20.0,10.0,,,21.0
 2025-12-31,San Pedro de Buena Vista (GPRS),13.77,12.78,90.4,79.65,1.5
-2025-12-31,San Pedro de Macha,,,,,12.5
-2025-12-31,San Pedro de Tiquina_M (GPRS),8.55,6.52,70.38,65.05,
+2025-12-31,San Pedro de Macha,22.0,5.0,,,12.5
+2025-12-31,San Pedro de Tiquina_M (GPRS),8.55,6.52,70.38,65.05,23.2
 2025-12-31,Santiago de Huata,19.0,4.0,,,
 2025-12-31,Sara Ana,28.0,23.0,,,3.0
-2025-12-31,Sarco,,,,,13.9
-2025-12-31,Sella Quebrada,,,,,0.5
+2025-12-31,Sarco,25.5,11.1,,,13.9
+2025-12-31,Sella Quebrada,26.0,14.0,,,0.5
 2025-12-31,Sena_H (SAT),,,,,15.4
 2025-12-31,Senkata-D8,,,,,1.0
 2025-12-31,Sopachuy,,,,,0.3
 2025-12-31,Sorata,19.0,6.0,,,9.2
-2025-12-31,Sucre SENAMHI,,,,,6.8
-2025-12-31,Sultaca_M (GPRS),9.3,7.48,85.3,59.78,
-2025-12-31,Sunjani (GPRS),5.89,4.29,89.5,64.47,
+2025-12-31,Sucre SENAMHI,22.4,12.0,,,6.8
+2025-12-31,Sultaca_M (GPRS),9.3,7.48,85.3,59.78,2.6
+2025-12-31,Sunjani (GPRS),5.89,4.29,89.5,64.47,0.6
 2025-12-31,Talula_Tako Tako,25.0,10.0,,,
-2025-12-31,Tarabuco,,,,,29.7
-2025-12-31,Tarapaya,,,,,0.6
-2025-12-31,Templo (GPRS),5.55,3.61,91.1,72.24,
+2025-12-31,Tarabuco,13.2,8.1,,,29.7
+2025-12-31,Tarapaya,23.0,4.0,,,0.6
+2025-12-31,Tarata,25.0,10.0,,,
+2025-12-31,Templo (GPRS),5.55,3.61,91.1,72.24,2.6
 2025-12-31,Temporal - SDC (GPRS),13.26,11.83,66.62,0.92,
 2025-12-31,Terrazas de Achumani,,,,,5.8
 2025-12-31,Tinguipaya,21.2,5.4,,,
 2025-12-31,Tiraque,22.0,5.0,,,6.0
-2025-12-31,Tiraque_M (GPRS),10.0,8.53,88.2,58.9,
+2025-12-31,Tiraque_M (GPRS),10.0,8.53,88.2,58.9,3.3
 2025-12-31,Todos Santos_Or,18.0,6.5,,,
-2025-12-31,Toledo (GPRS),6.23,3.76,77.28,55.53,
+2025-12-31,Toledo (GPRS),6.23,3.76,77.28,55.53,0.3
 2025-12-31,Toma Ravelo_M (GPRS),,,93.3,59.37,2.3
 2025-12-31,Tomave,23.5,2.5,,,
-2025-12-31,Toralapa Iniaf (GPRS),7.7,6.6,95.9,78.7,
-2025-12-31,Totora Qhocha_M,8.29,6.59,91.4,78.43,
+2025-12-31,Toralapa Iniaf (GPRS),7.7,6.6,95.9,78.7,1.6
+2025-12-31,Totora Qhocha_M,8.29,6.59,91.4,78.43,4.2
 2025-12-31,Totora i_M (GPRS),14.0,10.45,75.33,53.2,
 2025-12-31,Trancas,22.0,18.0,,,
-2025-12-31,Tucumillas,,,,,37.7
+2025-12-31,Tucumillas,20.0,13.0,,,37.7
 2025-12-31,Tuni EPSAS,,,,,1.0
 2025-12-31,Tupiza,24.2,9.6,,,2.5
 2025-12-31,Tupiza_1_H (GPRS),,,,,2.1
-2025-12-31,Turumayo,,,,,17.8
+2025-12-31,Turumayo,31.0,14.0,,,17.8
 2025-12-31,Ucumasi,,,,,1.0
 2025-12-31,Uyuni,20.2,7.1,,,
 2025-12-31,Viacha_M (GPRS),5.32,4.27,81.8,52.15,
 2025-12-31,Vila Vila - SDC (GPRS),13.88,12.49,95.3,69.34,2.0
 2025-12-31,Villa Copacabana,,,,,8.1
 2025-12-31,Villa Puni,16.5,7.0,,,
-2025-12-31,Villa Rivero_M (GPRS),12.32,10.11,95.22,72.38,
-2025-12-31,Villa Serrano,,,,,4.0
+2025-12-31,Villa Rivero_M (GPRS),12.32,10.11,95.22,72.38,2.0
+2025-12-31,Villa Serrano,23.0,14.0,,,4.0
 2025-12-31,Villa Tunari_H (GPRS),,,,,4.9
-2025-12-31,Villazon,,,,,15.5
+2025-12-31,Villazon,24.3,7.3,,,15.5
 2025-12-31,Vino Tinto,,,,,8.3
 2025-12-31,Viscachas Chirage (GPRS),6.03,5.31,87.4,76.61,0.3
 2025-12-31,Vitichi,25.4,8.6,,,
-2025-12-31,Vivero Chimboco - SDC (GPRS),12.67,12.07,68.52,48.29,
-2025-12-31,Vivero Viloma - SDC (GPRS),14.05,12.36,55.37,0.1,
+2025-12-31,Vivero Chimboco - SDC (GPRS),12.67,12.07,68.52,48.29,19.1
+2025-12-31,Vivero Viloma - SDC (GPRS),14.05,12.36,55.37,0.1,0.3
 2025-12-31,Viña Quemada,,,,,2.3
-2025-12-31,Yesera Norte,,,,,7.0
-2025-12-31,Yesera Sur,24.0,,,,
+2025-12-31,Yesera Norte,37.0,14.0,,,7.0
+2025-12-31,Yesera Sur,24.0,11.0,,,
 2025-12-31,Yocalla,29.5,15.3,,,
 2025-12-31,Yotala,21.0,12.0,,,
 2025-12-31,Zudañez,27.0,11.0,,,
