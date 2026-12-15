@@ -1,152 +1,146 @@
-import io
-import os
-import unidecode
+from pathlib import Path
+
+import pandas as pd
 import requests
 
-import numpy as np
-import pandas as pd
-
 BASE_URL = 'https://senamhi.gob.bo'
-BASE_HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64)'
+STATIONS_URLS = (
+    BASE_URL + '/api/pronostico/diario?dias=1',
+    BASE_URL + '/pronjsondiario.php',
+)
+FORECAST_URLS = (
+    BASE_URL + '/api/pronostico/extendido',
+    BASE_URL + '/pronosticojson.php',
+)
+OUTPUT_DIR = Path('data_forecast')
+KEYS = ['estacion', 'fecha', 'fecha_diff']
+FIELDS = {
+    'Humedad Relativa': 'humedad_relativa',
+    'Precipitación': 'precipitacion',
+    'Temperatura': 'temperatura',
+    'Vi': 'vi',
+    'Vientos': 'vientos',
 }
-
-STATIONS_URL = BASE_URL + '/pronjsondiario.php'
-FORECAST_URL = BASE_URL + '/pronosticojson.php'
+MEASUREMENTS = list(FIELDS.values())
 
 
-###############################################################################
-# update
-###############################################################################
-
-def get_stations():
-    req = requests.get(
-        STATIONS_URL,
-        headers=BASE_HEADERS
-    )
-
-    stations = req.json()
-    stations = pd.DataFrame(stations)
-    stations = stations[[
-        'estacion', 'departamento', 'provincia',
-        'municipio', 'latitud', 'long'
-    ]].rename(columns={'long': 'longitud'}, errors='ignore')
-
-    return stations
-
-
-def get_station_forecast(station_name, now):
-    req = requests.get(
-        FORECAST_URL,
-        params={'ciudad': station_name},
-        headers=BASE_HEADERS
-    )
-
-    station_forecast = pd.DataFrame({__:___ for _ in req.json() for __, ___ in _.items()})
-    station_forecast = station_forecast.drop(columns=['Imagen', 'Fenomeno', 'vi'], errors='ignore')
-
-    station_forecast.columns = station_forecast.columns.map(
-        lambda _: unidecode.unidecode(_).lower().replace(' ', '_')
-    )
-    station_forecast['fecha'] = pd.to_datetime(station_forecast['fecha'])
-
-    station_forecast['fecha_diff'] = (station_forecast['fecha'] - now).dt.total_seconds() / 3600
-    station_forecast = station_forecast[station_forecast['fecha_diff'] >= 1]
-    station_forecast['fecha_diff'] = station_forecast['fecha_diff'].astype(int)
-
-    station_forecast['fecha'] = now
-    station_forecast['estacion'] = station_name
-
-    station_forecast = station_forecast.set_index(['estacion', 'fecha', 'fecha_diff'])
-
-    return station_forecast
-
-
-def get_forecasts(stations, now):
-    station_forecasts = []
-
-    for station_name in stations['estacion'].values:
+def fetch(session, urls, parse, station=None):
+    params = {'ciudad': station} if station else None
+    label = station or 'station list'
+    for url in urls:
         try:
-            station_forecast = get_station_forecast(station_name, now)
-            station_forecasts.append(station_forecast)
-        except:
+            response = session.get(url, params=params, timeout=(5, 20))
+            response.raise_for_status()
+        except requests.RequestException as exc:
+            print(f'{label}: {url} failed ({exc})')
             continue
-
-    station_forecasts = pd.concat(station_forecasts)
-    return station_forecasts
-
-
-###############################################################################
-# store
-###############################################################################
-
-def do_process_for_storage(df_t):
-    df_t = df_t.groupby(['fecha', 'fecha_diff']).apply(
-        lambda _: _['valor'],
-        include_groups=False
-    ).droplevel(2)
-    df_t = df_t[~df_t.index.duplicated()].unstack(level=1).ffill()
-
-    df_t = df_t.apply(
-        lambda _: _[~_.duplicated(keep='first')]
-    ).dropna(how='all').stack()
-
-    return df_t
+        try:
+            data = response.json()
+            if not isinstance(data, list) or not data:
+                raise ValueError('expected a nonempty list')
+            return parse(data)
+        except (KeyError, ValueError, TypeError) as exc:
+            print(f'{label}: {url} returned HTTP {response.status_code}, '
+                  f'{response.headers.get("Content-Type")}, {len(response.content)} bytes ({exc})')
+    raise RuntimeError(f'Both SENAMHI routes failed for {label}')
 
 
-def process_for_storage(df):
-    df_f = df.set_index(['estacion', 'fecha', 'fecha_diff']).stack()
-    df_f.index.names = [*df_f.index.names][:-1] + ['variable']
-
-    df_f = df_f.rename('valor').reset_index()
-
-    df_fx = df_f.groupby(['estacion', 'variable']).apply(do_process_for_storage)
-    df_fx = df_fx.unstack(level='variable')
-
-    df_fx = df_fx.reset_index()
-
-    df_fx['fecha_diff'] = (df_fx['fecha_diff'] - df_fx['fecha']).dt.total_seconds() / 3600
-    df_fx['fecha_diff'] = df_fx['fecha_diff'].astype(int)
-
-    df_fx = df_fx.reset_index(drop=True)
-
-    return df_fx
+def station_names(rows):
+    names = [row['estacion'] for row in rows]
+    if any(not isinstance(name, str) or not name.strip() for name in names):
+        raise ValueError('invalid station name')
+    return list(dict.fromkeys(names))
 
 
-def update_store(station_forecasts, now):
-    bd = './data_forecast/{}'.format(now.year)
-    if not os.path.isdir(bd):
-        os.makedirs(bd)
-
-    fn = '{}/{}.csv'.format(bd, now.strftime('%Y%W'))
-
-    station_forecasts = station_forecasts.reset_index()
-
-    if not os.path.isfile(fn):
-        station_forecasts.to_csv(fn, index=False)
-        return
-
-    stored_forecasts = pd.read_csv(fn)
-    stored_forecasts['fecha'] = pd.to_datetime(stored_forecasts['fecha'])
-    stored_forecasts = pd.concat([stored_forecasts, station_forecasts])
-
-    stored_forecasts['fecha_diff'] = (
-        stored_forecasts['fecha'] + stored_forecasts['fecha_diff'].apply(lambda _: pd.Timedelta(hours=_))
-    )
-
-    stored_forecasts = process_for_storage(stored_forecasts)
-    stored_forecasts.to_csv(fn, index=False)
+def get_stations(session):
+    try:
+        return fetch(session, STATIONS_URLS, station_names)
+    except RuntimeError:
+        # The last weekly CSV is available on a fresh Actions runner.
+        for path in sorted(OUTPUT_DIR.glob('*/*.csv'), reverse=True):
+            names = pd.read_csv(path, usecols=['estacion'])['estacion'].dropna().unique()
+            if len(names):
+                print(f'::warning::Using {len(names)} station names from {path}')
+                return names.tolist()
+        raise
 
 
-###############################################################################
-# run
-###############################################################################
+def parse_forecast(rows, station, now):
+    if any(not isinstance(row, dict) for row in rows):
+        raise ValueError('expected forecast objects')
+    arrays = {key: values for row in rows for key, values in row.items()}
+    dates = arrays['Fecha']
+    if not isinstance(dates, list) or not dates:
+        raise ValueError('missing forecast timestamps')
+    values = {}
+    for key, column in FIELDS.items():
+        series = arrays[key]
+        if not isinstance(series, list) or len(series) != len(dates):
+            raise ValueError(f'inconsistent forecast array for {key}')
+        values[column] = pd.to_numeric(series)
+    frame = pd.DataFrame(values)
+    frame['fecha_diff'] = (pd.to_datetime(dates) - now) / pd.Timedelta(hours=1)
+    frame = frame.loc[frame['fecha_diff'] >= 1].dropna(subset=MEASUREMENTS, how='all')
+    if frame.empty:
+        raise ValueError('no future measurements')
+    frame['fecha_diff'] = frame['fecha_diff'].astype(int)
+    frame['fecha'] = now
+    frame['estacion'] = station
+    return frame[KEYS + MEASUREMENTS]
+
+
+def get_forecasts(session, stations, now):
+    frames = []
+    for index, station in enumerate(stations, 1):
+        try:
+            frame = fetch(session, FORECAST_URLS,
+                          lambda rows: parse_forecast(rows, station, now), station)
+            frames.append(frame)
+        except RuntimeError as exc:
+            print(f'::warning::{exc}')
+        if index % 10 == 0:
+            print(f'Checked {index}/{len(stations)} stations', flush=True)
+    if not frames:
+        raise RuntimeError('No station returned a usable forecast')
+    print(f'Received forecasts for {len(frames)}/{len(stations)} stations')
+    return pd.concat(frames, ignore_index=True)
+
+
+def process_for_storage(frame):
+    # Keep one observation per issue time. A later run in the same hour may
+    # contain corrections, but missing measurements must not erase older ones.
+    frame = frame.loc[frame['fecha_diff'] > 0].dropna(subset=MEASUREMENTS, how='all')
+    frame = frame.groupby(KEYS, as_index=False)[MEASUREMENTS].last()
+    # Store only changes for the same station and forecast target time. Forward
+    # fill solely for comparison because older CSV rows are already sparse.
+    target = frame['fecha'] + pd.to_timedelta(frame['fecha_diff'], unit='h')
+    groups = [frame['estacion'], target]
+    previous = frame.groupby(groups)[MEASUREMENTS].ffill().groupby(groups).shift()
+    frame[MEASUREMENTS] = frame[MEASUREMENTS].mask(frame[MEASUREMENTS].eq(previous))
+    return frame.dropna(subset=MEASUREMENTS, how='all')
+
+
+def update_store(forecasts, now):
+    directory = OUTPUT_DIR / str(now.year)
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / now.strftime('%Y%W.csv')
+    if path.is_file():
+        stored = pd.read_csv(path, parse_dates=['fecha'])
+        forecasts = pd.concat([stored, forecasts], ignore_index=True)
+    result = process_for_storage(forecasts)
+    if result.empty:
+        raise RuntimeError('No valid forecasts to store')
+    result.to_csv(path, index=False)
+
+
+def main():
+    now = pd.Timestamp.now(tz='America/La_Paz').tz_localize(None).floor('h')
+    with requests.Session() as session:
+        session.headers.update({'Accept': 'application/json', 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64)'})
+        stations = get_stations(session)
+        forecasts = get_forecasts(session, stations, now)
+    update_store(forecasts, now)
+
 
 if __name__ == '__main__':
-    now = pd.to_datetime('now', utc=True)
-    now = now.tz_convert("Etc/GMT+4").tz_localize(None).floor('h')
-
-    stations = get_stations()
-    station_forecasts = get_forecasts(stations, now)
-
-    update_store(station_forecasts, now)
+    main()

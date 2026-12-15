@@ -1,11 +1,24 @@
 import io
 import os
+import re
+import time
+import zipfile
+from pathlib import Path
+
+import geopandas as gpd
+import pandas as pd
 import requests
 
-import numpy as np
-import pandas as pd
-import geopandas as gpd
-
+BASE_URL = 'https://senab.senamhi.gob.bo/'
+QUERY_URL = BASE_URL + 'api/generateshp'
+QUERY_HEADERS = {
+    'Accept': 'application/json',
+    'Referer': 'https://sena.senamhi.gob.bo/public/public-geoanalisys',
+    'Origin': 'https://sena.senamhi.gob.bo',
+}
+QUERY_TIMEOUT = (10, 180)
+WINDOW = pd.Timedelta(days=3)
+OUTPUT_DIR = Path('data')
 QUERIES = {
     1: 'precipitacion',
     2: 'temperatura',
@@ -14,145 +27,123 @@ QUERIES = {
     15: 'viento_direccion',
     16: 'viento_velocidad',
 }
-QUERY_DATA = {
-    'date': [],
-    'idVariable': 0,
-    'table': 'horario',
-    'name': 'variable'
-}
-QUERY_URL = 'https://onsc.senamhi.gob.bo/senamhiback/api/generateshp'
-QUERY_HEADERS = {
-    'Accept': 'application/json, text/plain, */*',
-    'Referer': 'https://onsc.senamhi.gob.bo/public/public-geoanalisys',
-    'Origin': 'https://onsc.senamhi.gob.bo',
-    'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64)',
-    'Connection': 'close'
-}
-QUERY_TIMEOUT = 180
-QUERY_TIMEDIFF = 3
-DOWNLOAD_URL = 'https://onsc.senamhi.gob.bo/senamhiback/shp/variable.zip'
 DF_COLUMNS = [
-    'fecha',
-    'estacion',
-    'viento_direccion',
-    'viento_velocidad',
-    'temperatura',
-    'humedad_relativa',
-    'precipitacion',
-    'presion',
+    'fecha', 'estacion', 'viento_direccion', 'viento_velocidad',
+    'temperatura', 'humedad_relativa', 'precipitacion', 'presion',
 ]
 
-requests.packages.urllib3.disable_warnings()
+
+def request_with_rate_limit(method, url, **kwargs):
+    # Both ZIP generation and download count against SENAMHI's request limit.
+    for attempt in range(3):
+        response = method(url, timeout=QUERY_TIMEOUT, **kwargs)
+        if response.status_code != 429 or attempt == 2:
+            response.raise_for_status()
+            return response
+        retry = response.headers.get('Retry-After', '')
+        reset = response.headers.get('X-RateLimit-Reset', '')
+        delay = int(retry) if retry.isdigit() else 60
+        if not retry.isdigit() and reset.isdigit():
+            delay = max(0, int(reset) - int(time.time()))
+        print(f'SENAMHI rate limit reached. Retrying in {delay + 1}s.', flush=True)
+        time.sleep(delay + 1)
 
 
-def download_latest():
-    time_to = pd.to_datetime('now')
-    time_from = time_to - pd.Timedelta(days=QUERY_TIMEDIFF)
+def download_variable(session, variable_id, start, end):
+    payload = {
+        'date': [d.strftime('%Y-%m-%dT%H:%M:%SZ') for d in (start, end)],
+        'idVariable': variable_id,
+        'table': 'horario',
+        'name': 'variable',
+    }
+    response = request_with_rate_limit(session.post, QUERY_URL, json=payload, headers=QUERY_HEADERS)
+    try:
+        body = response.json()
+    except ValueError:
+        raise RuntimeError(f'Invalid JSON from {QUERY_URL} (HTTP {response.status_code})') from None
 
-    QUERY_DATA['date'] = [
-        time_from.strftime('%Y-%m-%dT%H:%M:%SZ'),
-        time_to.strftime('%Y-%m-%dT%H:%M:%SZ'),
-    ]
+    # Each generated ZIP has its own server-relative path.
+    if not isinstance(body, dict) or not body.get('succes'):
+        raise RuntimeError(f'SENAMHI failed to generate the archive for {QUERIES[variable_id]}')
+    path = body.get('data')
+    if not isinstance(path, str) or not re.fullmatch(r'/?api/shp/[\w.-]+\.zip', path):
+        raise RuntimeError(f'Unexpected ZIP path for {QUERIES[variable_id]}')
+    archive = request_with_rate_limit(session.get, BASE_URL + path.lstrip('/'))
+    if not zipfile.is_zipfile(io.BytesIO(archive.content)):
+        raise RuntimeError(f'Invalid ZIP for {QUERIES[variable_id]}')
 
-    update_df = []
-    for query_variable in QUERIES.keys():
-        QUERY_DATA['idVariable'] = query_variable
+    frame = gpd.read_file(io.BytesIO(archive.content), encoding='UTF-8', ignore_geometry=True)
+    frame = frame[['ESTACION', 'TIME', 'VALOR_VARI']].dropna().copy()
+    if frame.empty:
+        raise RuntimeError(f'No observations for {QUERIES[variable_id]}')
+    frame['TIME'] = pd.to_datetime(frame['TIME'])
+    frame['QUERY_VARIABLE'] = QUERIES[variable_id]
+    print(f'{QUERIES[variable_id]}: {len(frame)} observations')
+    return frame
 
-        req = requests.post(
-            QUERY_URL,
-            json=QUERY_DATA,
-            headers=QUERY_HEADERS,
-            timeout=QUERY_TIMEOUT,
-            verify=False,
-        )
-        print(req.content)
 
-        req = req.json()
-        if ('succes' not in req) or (not req['succes']) or ('Error' in req['message']):
-            continue
-
-        req = requests.get(
-            DOWNLOAD_URL,
-            timeout=QUERY_TIMEOUT,
-            verify=False,
-        )
-
-        req_io = io.BytesIO(req.content)
-        req_df = gpd.read_file(req_io)
-
-        req_df = req_df.drop(columns=['geometry', 'ACTIVO'])
-
-        req_df['TIME'] = pd.to_datetime(req_df['TIME'])
-        req_df['QUERY_VARIABLE'] = QUERIES[query_variable]
-
-        update_df.append(req_df)
-
-    return pd.concat(update_df)
+def download_latest(session, start, end):
+    # Finish all six downloads before changing any CSV for this window.
+    return pd.concat(
+        [download_variable(session, key, start, end) for key in QUERIES],
+        ignore_index=True,
+    )
 
 
 def format_df(update_df):
-    update_df = update_df.set_index([
-        'ESTACION', 'TIME', 'QUERY_VARIABLE'
-    ])['VALOR_VARI']
+    values = update_df.set_index(['TIME', 'ESTACION', 'QUERY_VARIABLE'])['VALOR_VARI']
+    values = values[~values.index.duplicated()]
+    values = pd.to_numeric(values.str.strip('{}')).round(2)
+    frame = values.unstack('QUERY_VARIABLE').rename_axis(['fecha', 'estacion']).reset_index()
+    return frame.reindex(columns=DF_COLUMNS)
 
-    update_df = update_df[
-        ~update_df.index.get_level_values(0).isna()
-    ]
-    update_df = update_df[
-        ~update_df.index.duplicated()
-    ]
 
-    update_df = update_df.str[1:-1].astype(np.float64)
-    update_df = update_df.round(2).unstack('QUERY_VARIABLE')
-
-    update_df = update_df.reset_index()
-    update_df = update_df.rename(columns={
-        'ESTACION': 'estacion',
-        'TIME': 'fecha'
-    })
-    update_df = update_df.T.reindex(DF_COLUMNS).T
-    update_df = update_df.sort_values(['fecha', 'estacion'])
-
-    return update_df
+def decode_station(name):
+    # Older DBF reads interpreted UTF-8 station names as Latin-1.
+    if 'Ã' in name:
+        try:
+            return name.encode('latin-1').decode('utf-8')
+        except UnicodeError:
+            pass
+    return name
 
 
 def merge_df(update_df):
-    update_groups = update_df.groupby(
-        pd.Grouper(key='fecha', freq='M')
-    )
+    for month, frame in update_df.groupby(update_df['fecha'].dt.strftime('%Y%m')):
+        path = OUTPUT_DIR / f'{month}.csv'
+        if path.is_file():
+            stored = pd.read_csv(path, parse_dates=['fecha'])
+            stored['estacion'] = stored['estacion'].map(decode_station)
+            frame = pd.concat([stored, frame])
+        # Prefer revised values without erasing existing observations in other columns.
+        frame = frame.groupby(['fecha', 'estacion']).last()
+        frame.to_csv(path)
 
-    for timestamp, month_update_df in update_groups:
-        file_name = './data/{}.csv'.format(
-            timestamp.strftime('%Y%m')
-        )
 
-        month_update_df = month_update_df.set_index([
-            'fecha', 'estacion'
-        ])
+def date_windows(start_date, end_date):
+    if not start_date and not end_date:
+        end = pd.Timestamp.now(tz='UTC').floor('s')
+        yield end - WINDOW, end
+        return
+    if not start_date or not end_date:
+        raise ValueError('Set both START_DATE and END_DATE for a backfill')
+    start = pd.to_datetime(start_date, format='%Y-%m-%d', utc=True)
+    stop = pd.to_datetime(end_date, format='%Y-%m-%d', utc=True) + pd.Timedelta(days=1)
+    if pd.isna(start) or pd.isna(stop) or start >= stop:
+        raise ValueError('Invalid backfill date range')
+    while start < stop:
+        next_start = min(start + WINDOW, stop)
+        yield start, next_start - pd.Timedelta(seconds=1)
+        start = next_start
 
-        if os.path.isfile(file_name):
-            stored_month_update_df = pd.read_csv(file_name)
-            stored_month_update_df['fecha'] = pd.to_datetime(
-                stored_month_update_df['fecha']
-            )
-            stored_month_update_df = stored_month_update_df.set_index([
-                'fecha', 'estacion'
-            ])
 
-            month_update_df = pd.concat([
-                stored_month_update_df, month_update_df
-            ])
-            month_update_df = month_update_df[
-                ~month_update_df.index.duplicated(keep='last')
-            ]
-
-            month_update_df = month_update_df.sort_index()
-
-        month_update_df.to_csv(file_name)
+def main():
+    windows = date_windows(os.getenv('START_DATE'), os.getenv('END_DATE'))
+    with requests.Session() as session:
+        for start, end in windows:
+            print(f'Requesting observations from {start} to {end}')
+            merge_df(format_df(download_latest(session, start, end)))
 
 
 if __name__ == '__main__':
-    update_df = download_latest()
-    update_df = format_df(update_df)
-
-    merge_df(update_df)
+    main()
