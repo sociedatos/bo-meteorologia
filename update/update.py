@@ -16,7 +16,8 @@ QUERY_HEADERS = {
     'Referer': 'https://sena.senamhi.gob.bo/public/public-geoanalisys',
     'Origin': 'https://sena.senamhi.gob.bo',
 }
-QUERY_TIMEOUT = (10, 180)
+QUERY_TIMEOUT = (30, 180)
+MAX_ATTEMPTS = 3
 WINDOW = pd.Timedelta(days=3)
 OUTPUT_DIR = Path('data')
 QUERIES = {
@@ -35,9 +36,18 @@ DF_COLUMNS = [
 
 def request_with_rate_limit(method, url, **kwargs):
     # Both ZIP generation and download count against SENAMHI's request limit.
-    for attempt in range(3):
-        response = method(url, timeout=QUERY_TIMEOUT, **kwargs)
-        if response.status_code != 429 or attempt == 2:
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            response = method(url, timeout=QUERY_TIMEOUT, **kwargs)
+        except requests.Timeout as exc:
+            if attempt == MAX_ATTEMPTS:
+                raise
+            delay = 5 * attempt
+            print(f'SENAMHI {type(exc).__name__} on attempt {attempt}/{MAX_ATTEMPTS}. '
+                  f'Retrying in {delay}s.', flush=True)
+            time.sleep(delay)
+            continue
+        if response.status_code != 429 or attempt == MAX_ATTEMPTS:
             response.raise_for_status()
             return response
         retry = response.headers.get('Retry-After', '')

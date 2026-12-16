@@ -17,13 +17,15 @@ jobs:
   update:
     name: update data
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: checkout
         uses: actions/checkout@v6
         with:
           ref: main
           lfs: true
-          persist-credentials: false
+          persist-credentials: true
       - name: setup python
         uses: actions/setup-python@v6
         with:
@@ -38,8 +40,6 @@ jobs:
           END_DATE: ${{ inputs.end_date }}
         run: python update/update.py
       - name: commit
-        env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: |
           git add -- data/*.csv
           if git diff --cached --quiet; then exit 0; fi
@@ -47,4 +47,4 @@ jobs:
           git config user.name "sociedatosbot"
           git commit -m "[ci] actualización meteorologia senamhi"
           git pull --rebase origin main
-          git push -q "https://$GH_TOKEN@github.com/sociedatos/bo-meteorologia.git" main
+          git push origin HEAD:main

@@ -16,6 +16,8 @@ STATIONS_DATA = {
     'query': {'station': {'value': '', 'op': '*'}},
 }
 BATCH_SIZE = 150
+QUERY_TIMEOUT = (30, 120)
+MAX_ATTEMPTS = 3
 OUTPUT_DIR = Path('data_historical')
 REQUESTER_FIELDS = {
     'requesterName': 'SENAMHI_REQUESTER_NAME',
@@ -51,11 +53,20 @@ def post_data(url, payload):
     headers = {'Accept': 'application/json'}
     if url == METEO_URL:
         headers['X-SENA-Public-Request'] = 'true'
-    for attempt in range(2):
-        response = requests.post(
-            url, json=payload, headers=headers, timeout=(10, 120), allow_redirects=False
-        )
-        if response.status_code != 429 or attempt:
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            response = requests.post(
+                url, json=payload, headers=headers, timeout=QUERY_TIMEOUT, allow_redirects=False
+            )
+        except requests.Timeout as exc:
+            if attempt == MAX_ATTEMPTS:
+                raise
+            delay = 5 * attempt
+            print(f'SENAMHI {type(exc).__name__} on attempt {attempt}/{MAX_ATTEMPTS}. '
+                  f'Retrying in {delay}s.', flush=True)
+            time.sleep(delay)
+            continue
+        if response.status_code != 429 or attempt == MAX_ATTEMPTS:
             break
         delay = response.headers.get('Retry-After', '')
         if not delay.isdigit():
