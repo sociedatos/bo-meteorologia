@@ -47,7 +47,10 @@ def requester_data():
 
 
 def post_data(url, payload):
-    headers = {'Accept': 'application/json'}
+    headers = {
+        'Accept': 'application/json',
+        'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64)'
+    }
     if url == METEO_URL:
         headers['X-SENA-Public-Request'] = 'true'
 
@@ -64,7 +67,7 @@ def post_data(url, payload):
             delay = 5 ** attempt
             print(f'SENAMHI {type(exc).__name__} on attempt {attempt}/{MAX_ATTEMPTS}. '
                   f'Retrying in {delay}s.', flush=True)
-                  
+
             time.sleep(delay)
             continue
 
