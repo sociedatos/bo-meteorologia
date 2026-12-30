@@ -1,0 +1,75 @@
+name: SENAMHI macOS direct test
+on:
+  push:
+    branches: ['test/macos-direct-K3jiEIQR']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: macos-15
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        script: [update.histo.py, update.py]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: update
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r update/requirements.txt
+      - name: Run updater without proxies and verify temporary output
+        env:
+          SENAMHI_REQUESTER_NAME: Test Requester
+          SENAMHI_REQUESTER_EMAIL: test@example.invalid
+          SCRIPT: ${{ matrix.script }}
+        run: |
+          cd update
+          python -u - <<'PY'
+          import os, runpy, sys, tempfile, time
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import pandas as pd
+          import requests
+          import senamhi_http as net
+
+          script = Path(os.environ['SCRIPT']).resolve()
+          sys.path.insert(0, str(script.parent))
+          net.MAX_PROXIES = 0
+          def forbidden():
+              raise AssertionError('Proxy discovery disabled')
+          net.proxy_candidates = forbidden
+          class Direct(requests.Session):
+              def __init__(self):
+                  super().__init__()
+                  self.trust_env = False
+              def send(self, req, **kw):
+                  url = urlsplit(req.url)
+                  assert url.scheme == 'https' and url.netloc == 'senab.senamhi.gob.bo'
+                  assert not kw.get('proxies') and kw['verify'] and kw['timeout'] == 30
+                  started = time.monotonic()
+                  print('Direct', req.method, url.path.split('/')[:3])
+                  try:
+                      r = super().send(req, **kw)
+                  except requests.RequestException as e:
+                      print(type(e).__name__, str(e)[:180])
+                      raise
+                  print('HTTP', r.status_code, round(time.monotonic() - started, 1), 's', len(r.content), 'bytes')
+                  return r
+          requests.Session = Direct
+          with tempfile.TemporaryDirectory() as d:
+              os.chdir(d)
+              target = Path('data_historical' if script.name == 'update.histo.py' else 'data')
+              target.mkdir()
+              runpy.run_path(str(script), run_name='__main__')
+              files = sorted(target.glob('*.csv'))
+              assert files
+              df = pd.concat([pd.read_csv(p) for p in files], ignore_index=True)
+              assert not df.empty and not df.duplicated(['fecha', 'estacion']).any()
+              assert df.shape[1] == (7 if script.name == 'update.histo.py' else 8)
+              assert df.iloc[:, 2:].notna().any().all()
+              print('Verified', len(df), 'station-time rows', df.fecha.min(), 'through', df.fecha.max(), 'no duplicates')
+          PY
