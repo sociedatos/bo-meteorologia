@@ -16,7 +16,7 @@ STATIONS_DATA = {
     'query': {'station': {'value': '', 'op': '*'}},
 }
 BATCH_SIZE = 150
-QUERY_TIMEOUT = 180
+QUERY_TIMEOUT = 300
 MAX_ATTEMPTS = 3
 OUTPUT_DIR = Path('data_historical')
 REQUESTER_FIELDS = {
