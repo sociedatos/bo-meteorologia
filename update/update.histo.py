@@ -37,8 +37,7 @@ def requester_data():
     for key, name in REQUESTER_FIELDS.items():
         if not 1 <= len(fields[key]) <= 150:
             raise ValueError(f'Set {name} to a value of 1–150 characters')
-    if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+', fields['requesterEmail']):
-        raise ValueError('Invalid SENAMHI_REQUESTER_EMAIL')
+
     return {
         **fields,
         'requesterInstitution': 'Sociedatos',
@@ -48,41 +47,53 @@ def requester_data():
 
 
 def post_data(url, payload):
-    if url not in (STATIONS_URL, METEO_URL):
-        raise ValueError('Historical updates only support the INADHI station list and export')
     headers = {'Accept': 'application/json'}
     if url == METEO_URL:
         headers['X-SENA-Public-Request'] = 'true'
+
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
             response = requests.post(
                 url, json=payload, headers=headers, timeout=QUERY_TIMEOUT, allow_redirects=False
             )
-        except requests.Timeout as exc:
+
+        except Exception as exc:
             if attempt == MAX_ATTEMPTS:
                 raise
-            delay = 5 * attempt
+
+            delay = 5 ** attempt
             print(f'SENAMHI {type(exc).__name__} on attempt {attempt}/{MAX_ATTEMPTS}. '
                   f'Retrying in {delay}s.', flush=True)
+                  
             time.sleep(delay)
             continue
+
         if response.status_code != 429 or attempt == MAX_ATTEMPTS:
             break
+
         delay = response.headers.get('Retry-After', '')
         if not delay.isdigit():
             break
+
         time.sleep(int(delay) + 1)
 
     # Error bodies may echo requester details. Never log the payload or response.
     if response.status_code != 200:
         raise RuntimeError(f'SENAMHI {url} returned HTTP {response.status_code}')
+
     try:
         body = response.json()
     except ValueError:
         raise RuntimeError(f'SENAMHI {url} returned invalid JSON') from None
-    if (not isinstance(body, dict) or body.get('succes') is False
-            or body.get('success') is False or not isinstance(body.get('data'), list)):
+
+    if (
+        not isinstance(body, dict) or
+        body.get('succes') is False or
+        body.get('success') is False or
+        not isinstance(body.get('data'), list)
+    ):
         raise RuntimeError(f'SENAMHI {url} returned an unsuccessful or unexpected response')
+
     return body, response.headers
 
 
@@ -121,6 +132,7 @@ def download_stations_data(stations, requester):
         **requester,
     }
     rows = []
+
     for offset in range(0, len(stations), BATCH_SIZE):
         batch = stations[offset:offset + BATCH_SIZE]
         body, headers = post_data(METEO_URL, {**payload, 'idStation': batch})
@@ -129,11 +141,14 @@ def download_stations_data(stations, requester):
         if offset + len(batch) < len(stations) and headers.get('X-RateLimit-Remaining') == '0':
             reset = int(headers['X-RateLimit-Reset'])
             time.sleep(max(0, reset - time.time() + 1))
+
     if not rows:
         raise RuntimeError('SENAMHI returned no historical records')
+
     result = format_station_data(rows)
     if result.empty:
         raise RuntimeError('No usable historical measurements')
+
     return result
 
 
@@ -141,10 +156,12 @@ def write_station_data(station_data):
     for year, data_df in station_data.groupby(station_data.index.get_level_values('fecha').year):
         if year < 2023:
             continue
+
         file_name = OUTPUT_DIR / f'{year}.csv'
         if file_name.is_file():
             stored_df = pd.read_csv(file_name, index_col=['fecha', 'estacion'], parse_dates=['fecha'])
             data_df = stored_df.combine_first(data_df)
+
         data_df = data_df[~data_df.index.duplicated()]
         data_df.sort_index().to_csv(file_name)
 
