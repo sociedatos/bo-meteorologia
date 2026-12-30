@@ -9,6 +9,11 @@ import geopandas as gpd
 import pandas as pd
 import requests
 
+try:
+    from senamhi_http import QUERY_TIMEOUT, SenamhiHTTP, rate_limit_delay
+except ModuleNotFoundError:
+    from update.senamhi_http import QUERY_TIMEOUT, SenamhiHTTP, rate_limit_delay
+
 BASE_URL = 'https://senab.senamhi.gob.bo/'
 QUERY_URL = BASE_URL + 'api/generateshp'
 QUERY_HEADERS = {
@@ -16,7 +21,6 @@ QUERY_HEADERS = {
     'Referer': 'https://sena.senamhi.gob.bo/public/public-geoanalisys',
     'Origin': 'https://sena.senamhi.gob.bo',
 }
-QUERY_TIMEOUT = (30, 180)
 MAX_ATTEMPTS = 3
 WINDOW = pd.Timedelta(days=3)
 OUTPUT_DIR = Path('data')
@@ -37,26 +41,13 @@ DF_COLUMNS = [
 def request_with_rate_limit(method, url, **kwargs):
     # Both ZIP generation and download count against SENAMHI's request limit.
     for attempt in range(1, MAX_ATTEMPTS + 1):
-        try:
-            response = method(url, timeout=QUERY_TIMEOUT, **kwargs)
-        except requests.Timeout as exc:
-            if attempt == MAX_ATTEMPTS:
-                raise
-            delay = 5 * attempt
-            print(f'SENAMHI {type(exc).__name__} on attempt {attempt}/{MAX_ATTEMPTS}. '
-                  f'Retrying in {delay}s.', flush=True)
-            time.sleep(delay)
-            continue
+        response = method(url, timeout=QUERY_TIMEOUT, **kwargs)
         if response.status_code != 429 or attempt == MAX_ATTEMPTS:
             response.raise_for_status()
             return response
-        retry = response.headers.get('Retry-After', '')
-        reset = response.headers.get('X-RateLimit-Reset', '')
-        delay = int(retry) if retry.isdigit() else 60
-        if not retry.isdigit() and reset.isdigit():
-            delay = max(0, int(reset) - int(time.time()))
-        print(f'SENAMHI rate limit reached. Retrying in {delay + 1}s.', flush=True)
-        time.sleep(delay + 1)
+        delay = rate_limit_delay(response.headers)
+        print(f'SENAMHI rate limit reached. Retrying in {delay}s.', flush=True)
+        time.sleep(delay)
 
 
 def download_variable(session, variable_id, start, end):
@@ -150,9 +141,10 @@ def date_windows(start_date, end_date):
 def main():
     windows = date_windows(os.getenv('START_DATE'), os.getenv('END_DATE'))
     with requests.Session() as session:
+        http = SenamhiHTTP(session)
         for start, end in windows:
             print(f'Requesting observations from {start} to {end}')
-            merge_df(format_df(download_latest(session, start, end)))
+            merge_df(format_df(download_latest(http, start, end)))
 
 
 if __name__ == '__main__':

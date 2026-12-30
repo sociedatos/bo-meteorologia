@@ -1,3 +1,4 @@
+import json
 import os
 import re
 import time
@@ -5,6 +6,11 @@ from pathlib import Path
 
 import pandas as pd
 import requests
+
+try:
+    from senamhi_http import QUERY_TIMEOUT, SenamhiHTTP, rate_limit_delay
+except ModuleNotFoundError:
+    from update.senamhi_http import QUERY_TIMEOUT, SenamhiHTTP, rate_limit_delay
 
 BASE_URL = 'https://senab.senamhi.gob.bo/api'
 STATIONS_URL = BASE_URL + '/stations/datatable'
@@ -15,8 +21,9 @@ STATIONS_DATA = {
     'order': None,
     'query': {'station': {'value': '', 'op': '*'}},
 }
-BATCH_SIZE = 150
-QUERY_TIMEOUT = 300
+# 1,266 station IDs fit in ten annual exports, SENAMHI's current quota.
+BATCH_SIZE = 127
+SMALL_BATCH = 75
 MAX_ATTEMPTS = 3
 OUTPUT_DIR = Path('data_historical')
 REQUESTER_FIELDS = {
@@ -37,6 +44,8 @@ def requester_data():
     for key, name in REQUESTER_FIELDS.items():
         if not 1 <= len(fields[key]) <= 150:
             raise ValueError(f'Set {name} to a value of 1–150 characters')
+    if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+', fields['requesterEmail']):
+        raise ValueError('Invalid SENAMHI_REQUESTER_EMAIL')
 
     return {
         **fields,
@@ -46,7 +55,14 @@ def requester_data():
     }
 
 
-def post_data(url, payload):
+class BatchTimeout(RuntimeError):
+    """A large annual export received repeated HTTP 408 responses."""
+
+
+def post_data(url, payload, http=None):
+    if url not in (STATIONS_URL, METEO_URL):
+        raise ValueError('Historical updates only support the INADHI station list and export')
+    http = http or SenamhiHTTP()
     headers = {
         'Accept': 'application/json',
         'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64)'
@@ -54,31 +70,25 @@ def post_data(url, payload):
     if url == METEO_URL:
         headers['X-SENA-Public-Request'] = 'true'
 
+    can_shrink = url == METEO_URL and len(payload['idStation']) > SMALL_BATCH
+    # Keep large exports compact on the wire without changing the form fields.
+    if can_shrink:
+        headers['Content-Type'] = 'application/json'
+        request_body = {'data': json.dumps(payload, ensure_ascii=False, separators=(',', ':')).encode()}
+    else:
+        request_body = {'json': payload}
     for attempt in range(1, MAX_ATTEMPTS + 1):
-        try:
-            response = requests.post(
-                url, json=payload, headers=headers, timeout=QUERY_TIMEOUT, allow_redirects=False
-            )
-
-        except Exception as exc:
-            if attempt == MAX_ATTEMPTS:
-                raise
-
-            delay = 5 ** attempt
-            print(f'SENAMHI {type(exc).__name__} on attempt {attempt}/{MAX_ATTEMPTS}. '
-                  f'Retrying in {delay}s.', flush=True)
-
-            time.sleep(delay)
-            continue
+        response = http.post(url, headers=headers, timeout=QUERY_TIMEOUT,
+                             return_on_408=can_shrink, **request_body)
+        if can_shrink and response.status_code == 408 and not response.headers.get('Retry-After'):
+            raise BatchTimeout('SENAMHI export timed out')
 
         if response.status_code != 429 or attempt == MAX_ATTEMPTS:
             break
 
-        delay = response.headers.get('Retry-After', '')
-        if not delay.isdigit():
-            break
-
-        time.sleep(int(delay) + 1)
+        delay = rate_limit_delay(response.headers)
+        print(f'SENAMHI rate limit reached. Retrying in {delay}s.', flush=True)
+        time.sleep(delay)
 
     # Error bodies may echo requester details. Never log the payload or response.
     if response.status_code != 200:
@@ -100,8 +110,8 @@ def post_data(url, payload):
     return body, response.headers
 
 
-def get_stations():
-    body, _ = post_data(STATIONS_URL, STATIONS_DATA)
+def get_stations(http=None):
+    body, _ = post_data(STATIONS_URL, STATIONS_DATA, http)
     rows = body['data']
     if len(rows) < int(body.get('count', len(rows))):
         raise RuntimeError('Incomplete SENAMHI station list')
@@ -123,7 +133,7 @@ def format_station_data(rows):
     return values[~values.index.duplicated()].sort_index()
 
 
-def download_stations_data(stations, requester):
+def download_stations_data(stations, requester, http=None):
     # The public form accepts daily observations through yesterday in Bolivia.
     today = pd.Timestamp.now(tz='America/La_Paz').normalize()
     dates = [today - pd.DateOffset(years=1), today - pd.Timedelta(days=1)]
@@ -134,16 +144,27 @@ def download_stations_data(stations, requester):
         'multiDim': False,
         **requester,
     }
+    http = http or SenamhiHTTP()
     rows = []
 
-    for offset in range(0, len(stations), BATCH_SIZE):
-        batch = stations[offset:offset + BATCH_SIZE]
-        body, headers = post_data(METEO_URL, {**payload, 'idStation': batch})
+    offset = 0
+    batch_size = BATCH_SIZE
+    while offset < len(stations):
+        batch = stations[offset:offset + batch_size]
+        try:
+            body, headers = post_data(METEO_URL, {**payload, 'idStation': batch}, http)
+        except BatchTimeout:
+            batch_size = SMALL_BATCH
+            print(f'SENAMHI HTTP 408 twice. Retrying from station {offset + 1} '
+                  f'in batches of {batch_size}.', flush=True)
+            continue
         rows.extend(body['data'])
-        print(f'Processed {offset + len(batch)}/{len(stations)} stations, {len(rows)} rows')
-        if offset + len(batch) < len(stations) and headers.get('X-RateLimit-Remaining') == '0':
-            reset = int(headers['X-RateLimit-Reset'])
-            time.sleep(max(0, reset - time.time() + 1))
+        offset += len(batch)
+        print(f'Processed {offset}/{len(stations)} stations, {len(rows)} rows', flush=True)
+        if offset < len(stations) and headers.get('X-RateLimit-Remaining') == '0':
+            delay = rate_limit_delay(headers)
+            print(f'SENAMHI rate limit reached. Resuming in {delay}s.', flush=True)
+            time.sleep(delay)
 
     if not rows:
         raise RuntimeError('SENAMHI returned no historical records')
@@ -169,12 +190,14 @@ def write_station_data(station_data):
         data_df.sort_index().to_csv(file_name)
 
 
-def main():
+def main(session=requests):
     requester = requester_data()
-    stations = get_stations()
-    station_data = download_stations_data(stations, requester)
+    http = SenamhiHTTP(session)
+    stations = get_stations(http)
+    station_data = download_stations_data(stations, requester, http)
     write_station_data(station_data)
 
 
 if __name__ == '__main__':
-    main()
+    with requests.Session() as session:
+        main(session)
